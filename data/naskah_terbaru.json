@@ -1,115 +1,108 @@
 {
-  "tanggal": "2026-11-30",
-  "jam": "16:15 WIB",
+  "tanggal": "2026-12-01",
+  "jam": "06:09 WIB",
   "mode": "AI Live Generation (Gemini)",
-  "kategori": "POV Warteg / Angkringan",
+  "kategori": "Tukang Bakso Kaki Lima Sultan",
   "ide": {
-    "judul": "Sultan Angkringan",
+    "judul": "Bakso Urat Berlian",
     "karakter": {
-      "protagonis": "Jono, penjaga angkringan sederhana yang memakai kaus oblong robek dan berpasrah diri saat dihina",
-      "antagonis": "Rian, pelanggan sombong yang berjas mewah dan suka pamer kekayaan palsu"
+      "protagonis": "Mang Budi (Tukang bakso keliling yang santai dan selalu memakai kaos oblong robek)",
+      "antagonis": "Doni (Manager sombong yang sering menghina pedagang kecil di kawasan perkantoran elit)"
     },
-    "situasi_penghinaan": "Rian menumpahkan teh manis Jono secara sengaja, lalu menghina Jono miskin, bau jengkol, dan tidak punya hak untuk bernapas di dekat orang kaya sepertinya sambil melempar uang lembaran kecil sebagai ganti rugi.",
-    "plot_twist": "Saat Rian menolak membayar makanan pengunjung lain karena merasa paling berkuasa, manajer bank swasta terbesar datang bersujud mencium tangan Jono karena Jono adalah pemilik mayoritas saham bank tersebut yang sedang menyamar untuk riset pasar.",
-    "ending": "Jono berdiri, menelepon leasing mobil Rian untuk menarik kendaraannya detik itu juga, lalu mengusir Rian dari angkringannya secara permanen sambil membagikan sate usus gratis ke semua pengunjung."
+    "situasi_penghinaan": "Doni menumpahkan mangkuk bakso Mang Budi dengan sengaja di depan umum, lalu menghinanya sebagai rakyat jelata miskin yang tidak tahu malu mangkal di kawasan mewah.",
+    "plot_twist": "Saat satpam gedung dan polisi datang untuk mengusir Mang Budi atas laporan Doni, mereka justru mencium tangan Mang Budi dan memanggilnya 'Pemilik Gedung Utama'.",
+    "ending": "Doni dipecat seketika karena perusahaan tempatnya bekerja adalah salah satu anak perusahaan milik Mang Budi, yang kemudian membagikan bakso gratis untuk semua karyawan."
   },
   "naskah": {
-    "hook_awal": "Dihina miskin dan dilempar uang receh, pria berkaus robek ini ternyata pemilik bank!",
-    "naskah_voiceover_lengkap": "Pernahkah kamu merendahkan seseorang hanya dari pakaiannya? Di angkringan sederhana ini, Rian, si orang kaya sombong, dengan sengaja menumpahkan teh Jono dan menghinanya habis-habisan, bahkan melempar uang receh sebagai ganti rugi. Rian merasa paling berkuasa dan menolak membayar makanan pengunjung lain. Tapi, kesombongannya langsung hancur ketika seorang manajer bank swasta datang dan bersujud mencium tangan Jono! Ternyata, Jono adalah pemilik mayoritas saham bank tersebut yang sedang menyamar. Tak butuh waktu lama, Jono langsung menelepon leasing untuk menarik mobil Rian detik itu juga dan mengusirnya, lalu mentraktir semua pengunjung sate usus gratis.",
+    "hook_awal": "Hina tukang bakso di gedung elit, berujung jadi pengangguran dalam 60 detik!",
+    "naskah_voiceover_lengkap": "Jangan pernah remehkan tukang bakso keliling. Mang Budi, penjual bakso urat yang sabar, tiba-tiba didatangi Doni, manager sombong yang sengaja menumpahkan mangkuk baksonya dan menghinanya sebagai rakyat jelata. Doni lalu memanggil satpam dan polisi untuk mengusir Mang Budi. Tapi siapa sangka, saat mereka datang, satpam dan polisi justru mencium tangan Mang Budi dan memanggilnya 'Pemilik Gedung Utama'. Seketika itu juga, Doni dipecat karena perusahaan tempatnya bekerja adalah milik Mang Budi. Karma instan yang memuaskan!",
     "timeline": [
       {
-        "detik": "00:00-00:06",
-        "dialog_narasi": "Pernahkah kamu merendahkan seseorang hanya dari pakaiannya? Di angkringan ini, kesombongan akan segera dibayar tunai.",
-        "visual_aksi": "Rian berjas mewah dengan sengaja menumpahkan teh manis Jono yang berkaus oblong robek.",
-        "teks_layar": "SULTAN ANGRKINGAN"
+        "detik": "00:00-00:10",
+        "dialog_narasi": "Jangan pernah remehkan tukang bakso keliling yang terlihat sederhana.",
+        "visual_aksi": "Mang Budi dengan kaos oblong robek mendorong gerobak baksonya di depan gedung perkantoran mewah dengan santai.",
+        "teks_layar": "JANGAN REMEHKAN TUKANG BAKSO!"
       },
       {
-        "detik": "00:06-00:18",
-        "dialog_narasi": "Rian menghina Jono habis-habisan, menyebutnya bau jengkol dan melempar uang receh sebagai ganti rugi.",
-        "visual_aksi": "Rian menunjuk-nunjuk wajah Jono dengan angkuh sambil melemparkan lembaran uang kecil ke muka Jono yang hanya tersenyum pasrah.",
-        "teks_layar": "Dihina & Dilempar Uang"
+        "detik": "00:10-00:25",
+        "dialog_narasi": "Doni, seorang manager sombong, dengan sengaja menumpahkan mangkuk bakso Mang Budi dan menghinanya habis-habisan di depan umum.",
+        "visual_aksi": "Doni menyenggol mangkuk bakso hingga jatuh pecah, lalu menunjuk-nunjuk wajah Mang Budi dengan ekspresi jijik dan merendahkan.",
+        "teks_layar": "MEMBERSIHKAN KAWASAN DARI RAKYAT JELATA!"
       },
       {
-        "detik": "00:18-00:35",
-        "dialog_narasi": "Saat Rian berulah menolak bayar makanan karena merasa paling berkuasa, hal mengejutkan terjadi!",
-        "visual_aksi": "Manajer bank swasta datang terburu-buru, lalu tiba-tiba bersujud dan mencium tangan Jono dengan gemetar.",
-        "teks_layar": "Pemilik Saham Mayoritas!"
+        "detik": "00:25-00:40",
+        "dialog_narasi": "Merasa di atas angin, Doni memanggil satpam dan polisi untuk menyeret Mang Budi keluar dari kawasan elit tersebut.",
+        "visual_aksi": "Doni memanggil satpam dan polisi, menyuruh mereka segera menangkap dan mengusir Mang Budi.",
+        "teks_layar": "USIR DIA SEKARANG!"
       },
       {
-        "detik": "00:35-00:50",
-        "dialog_narasi": "Ternyata, Jono adalah pemilik mayoritas saham bank yang sedang menyamar untuk riset pasar.",
-        "visual_aksi": "Jono berdiri dengan wibawa, sementara Rian pucat pasi dan lututnya lemas ketakutan melihat kartu identitas Jono.",
-        "teks_layar": "Skakmat Seketika!"
+        "detik": "00:40-00:50",
+        "dialog_narasi": "Tapi, dunia berputar cepat. Satpam dan polisi justru berlari, mencium tangan Mang Budi, dan memanggilnya Pemilik Gedung Utama.",
+        "visual_aksi": "Satpam dan polisi mengabaikan Doni, lalu dengan hormat mencium tangan Mang Budi sambil membungkuk, menyebutnya bos besar.",
+        "teks_layar": "PLOT TWIST! PEMILIK GEDUNG ASLI!"
       },
       {
-        "detik": "00:50-01:00",
-        "dialog_narasi": "Jono menelepon leasing untuk menarik mobil Rian detik itu juga, mengusirnya, dan membagikan sate usus gratis untuk semua!",
-        "visual_aksi": "Jono menelepon dengan santai, mengusir Rian keluar angkringan, lalu tersenyum membagikan sate usus ke pengunjung lain.",
-        "teks_layar": "Karma Instan & Sate Gratis!"
+        "detik": "00:50-00:01:00",
+        "dialog_narasi": "Doni langsung dipecat detik itu juga karena perusahaan tempatnya bekerja adalah milik Mang Budi, yang kemudian membagikan bakso gratis untuk semua.",
+        "visual_aksi": "Direktur utama datang memecat Doni yang terduduk lemas. Mang Budi tersenyum ramah dan membagikan mangkuk bakso gratis ke seluruh karyawan.",
+        "teks_layar": "DIORBITKAN JADI PENGANGGURAN. BAKSO GRATIS UNTUK SEMUA!"
       }
     ]
   },
   "visual_prompts": {
-    "character_consistency": "Consistent characters: Rian, a arrogant man in a luxurious modern business suit with sleek-backed hair; Jono, a humble-looking middle-aged man wearing a torn white t-shirt and simple sarong; Angkringan stall owner, an elderly Javanese man; and the Bank Manager, a middle-aged man in a formal dark suit.",
+    "character_consistency": "Mang Budi is a middle-aged man with weathered skin, warm eyes, wearing a simple worn-out t-shirt and dark trousers. Doni is a young, arrogant corporate manager in a sharp modern suit, slicked-back hair, and a condescending expression.",
     "shots": [
       {
         "shot": 1,
-        "timecode": "00:00-00:06",
-        "prompt_en": "Cinematic vertical 9:16 shot inside a traditional Indonesian roadside food stall (angkringan) at night. A wealthy man in a luxurious business suit arrogantly knocks over a glass of sweet tea belonging to a poor man wearing a torn t-shirt. Moody warm lighting, dramatic tension, photorealistic, 8k resolution.",
-        "camera_motion": "Slow push-in on the spilled tea and the two contrasting men.",
-        "sound_fx": "Sound of ceramic glass shattering, spilled liquid, and bustling night traffic ambiance."
+        "timecode": "00:00-00:10",
+        "prompt_en": "Vertical 9:16 cinematic shot, Mang Budi with a worn-out t-shirt casually pushing his traditional Indonesian bakso cart in front of a towering luxury glass skyscraper, realistic lighting, dramatic depth of field.",
+        "camera_motion": "Slow tracking shot moving backward in front of the cart.",
+        "sound_fx": "Ambient city traffic and the gentle sound of a wooden cart wheel."
       },
       {
         "shot": 2,
-        "timecode": "00:06-00:12",
-        "prompt_en": "Vertical 9:16 close-up shot. The arrogant man in the luxury suit angrily points his finger and insults the humble man, tossing small coins directly at his face. The humble man maintains a calm, submissive, and patient smile. Detailed facial expressions, dramatic cinematic lighting.",
-        "camera_motion": "Subtle handheld camera movement focusing on the flying coins hitting the man's face.",
-        "sound_fx": "Harsh mocking dialogue, coins clinking and hitting skin."
+        "timecode": "00:10-00:25",
+        "prompt_en": "Vertical 9:16 medium shot, an arrogant corporate manager in a suit rudely knocking over a bowl of bakso onto the ground, shattering it, pointing his finger at the humble vendor with a disgusted and mocking expression in public.",
+        "camera_motion": "Handheld camera shaking slightly to emphasize tension.",
+        "sound_fx": "Sound of a ceramic bowl shattering and angry shouting."
       },
       {
         "shot": 3,
-        "timecode": "00:12-00:18",
-        "prompt_en": "Vertical 9:16 medium shot inside the angkringan. The arrogant man refuses to pay for his food, crossing his arms with an empowered, smug expression. Other customers watch in shock and silence in the background. Warm lantern glow, highly detailed.",
-        "camera_motion": "Pan right from the arrogant man to the shocked onlookers.",
-        "sound_fx": "Muffled whispers from the crowd and tableware clatter."
+        "timecode": "00:25-00:40",
+        "prompt_en": "Vertical 9:16 dynamic shot, the arrogant manager aggressively calling security guards and police officers, gesturing to drag the humble street vendor away from the elite area.",
+        "camera_motion": "Rapid panning from the manager to the security guards.",
+        "sound_fx": "Whistles blowing and authoritative shouting."
       },
       {
         "shot": 4,
-        "timecode": "00:18-00:35",
-        "prompt_en": "Vertical 9:16 dramatic shot. A panicked man in a formal bank manager suit runs into the angkringan, immediately drops to his knees, and begins trembling as he kisses the hand of the humble man in the torn t-shirt. Astonished expressions from everyone present.",
-        "camera_motion": "Quick zoom-in on the bank manager's hands shaking as he kisses the humble man's hand.",
-        "sound_fx": "Dramatic gasp from the crowd, heavy breathing, and rustling clothes."
+        "timecode": "00:40-00:50",
+        "prompt_en": "Vertical 9:16 emotional cinematic shot, the security guards and police officers suddenly ignore the manager, running respectfully to grab Mang Budi's hand and bowing deeply to kiss it with utmost respect.",
+        "camera_motion": "Low angle dramatic push-in on Mang Budi's calm face.",
+        "sound_fx": "A dramatic musical swell indicating a plot twist."
       },
       {
         "shot": 5,
-        "timecode": "00:35-00:50",
-        "prompt_en": "Vertical 9:16 medium shot. The humble man stands up with sudden immense authority and dignity, holding a black platinum ID card. The arrogant man in the suit turns deathly pale, sweating profusely, with weak trembling knees in absolute terror.",
-        "camera_motion": "Low angle shot looking up at the humble man, emphasizing his sudden power.",
-        "sound_fx": "Suspenseful cinematic drone sound, echoing heartbeat."
-      },
-      {
-        "shot": 6,
         "timecode": "00:50-01:00",
-        "prompt_en": "Vertical 9:16 wide shot. The humble man casually makes a phone call while gesturing to kick the arrogant man out of the angkringan, then warmly smiles and hands out free skewers of chicken intestine (sate usus) to happy smiling local visitors. Warm celebratory atmosphere.",
-        "camera_motion": "Smooth crane shot rising up to show the happy crowd cheering and eating.",
-        "sound_fx": "Cheerful traditional Indonesian street music, happy cheering, and laughter."
+        "prompt_en": "Vertical 9:16 wide shot, the arrogant manager sitting defeated on the ground while a corporate executive hands him a termination letter, while Mang Budi smiles warmly and hands out free bowls of bakso to cheerful office employees.",
+        "camera_motion": "Crane shot moving upwards revealing the whole happy crowd.",
+        "sound_fx": "Cheering crowd and upbeat triumphant background music."
       }
     ]
   },
   "distribusi": {
-    "teks_thumbnail": "MIND-BLOWING! Tukang Angkringan Ini Ternyata SULTAN ASLI?!",
-    "caption_postingan": "Gila sih, dikira cuma mangkal biasa, gak tahunya punya 100 gedung di SCBD! 😱 Nasib emang gak ada yang tahu. Nonton kelanjutan kisah Sultan Angkringan cuma di sini! #SultanAngkringan #DramaIndonesia #fyp",
+    "teks_thumbnail": "BAKSO BERURIAT BERLIAN?! JUALANNYA MALAH DIKUSUTIN PREMAN!",
+    "caption_postingan": "Niatnya mau jualan bakso urat biar laris, eh malah dapet kejutan berlian di dalam dagingnya! 😱 Bukan cuma kaya mendadak, tapi malah bikin nyawa terancam karena diserbu preman pasar! Gimana kelanjutan nasib si abang bakso? Tonton sampai habis! 🍜💎👇 #BaksoUratBerlian #DramaIndonesia #KejutanMendadak",
     "hashtags": [
-      "#SultanAngkringan",
-      "#DramaIndonesia",
-      "#ShortMovie",
-      "#Trending",
-      "#FypViral",
-      "#CeritaDrama",
-      "#PlotTwist",
-      "#DramaShorts",
-      "#VideoViral",
-      "#NontonDrama"
+      "BaksoUratBerlian",
+      "DramaIndonesia",
+      "ShortsDrama",
+      "CeritaViral",
+      "DrakorLokal",
+      "Fiksimenarik",
+      "DramaTrending",
+      "NasibBerubah",
+      "NontonDrama",
+      "TikTokArtis"
     ]
   }
 }
