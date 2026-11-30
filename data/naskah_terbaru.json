@@ -1,118 +1,115 @@
 {
   "tanggal": "2026-11-30",
-  "jam": "01:33 WIB",
-  "mode": "Jaring Pengaman (Editorial Viral Template)",
-  "kategori": "Tukang Bakso Kaki Lima Sultan",
+  "jam": "16:15 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "POV Warteg / Angkringan",
   "ide": {
-    "kategori": "Tukang Bakso Kaki Lima Sultan",
-    "judul": "DIPALAK PREMAN DI PINGGIR JALAN, TERNYATA PEMILIK 12 RUKO!",
+    "judul": "Sultan Angkringan",
     "karakter": {
-      "protagonis": "Pak Joko (52 tahun, kaos oblong abu-abu, handuk kecil di leher, penjual bakso gerobak)",
-      "antagonis": "Bang Tigor (35 tahun, jaket kulit robek, tato di lengan, preman pasar yang suka memeras pedagang)"
+      "protagonis": "Jono, penjaga angkringan sederhana yang memakai kaus oblong robek dan berpasrah diri saat dihina",
+      "antagonis": "Rian, pelanggan sombong yang berjas mewah dan suka pamer kekayaan palsu"
     },
-    "situasi_penghinaan": "Tigor menendang kursi plastik bakso, meminta jatah uang keamanan 500 ribu dan menghina Pak Joko cuma pedagang miskin yang mengotori jalan.",
-    "plot_twist": "Pak Joko menelepon seseorang. Lima menit kemudian, mobil dinas Satpol PP dan Kepala Pengelola Kawasan datang, mencium tangan Pak Joko dan menyerahkan surat sertifikat kepemilikan 12 ruko tempat Tigor tinggal.",
-    "ending": "Tigor langsung bersujud mencium kaki Pak Joko memohon agar kontrakan keluarganya tidak digusur."
+    "situasi_penghinaan": "Rian menumpahkan teh manis Jono secara sengaja, lalu menghina Jono miskin, bau jengkol, dan tidak punya hak untuk bernapas di dekat orang kaya sepertinya sambil melempar uang lembaran kecil sebagai ganti rugi.",
+    "plot_twist": "Saat Rian menolak membayar makanan pengunjung lain karena merasa paling berkuasa, manajer bank swasta terbesar datang bersujud mencium tangan Jono karena Jono adalah pemilik mayoritas saham bank tersebut yang sedang menyamar untuk riset pasar.",
+    "ending": "Jono berdiri, menelepon leasing mobil Rian untuk menarik kendaraannya detik itu juga, lalu mengusir Rian dari angkringannya secara permanen sambil membagikan sate usus gratis ke semua pengunjung."
   },
   "naskah": {
-    "hook_awal": "Jangan remehkan bapak tukang bakso gerobak ini, ruko tempat kamu tinggal itu milik dia!",
-    "naskah_voiceover_lengkap": "Orang tua bau kuah bakso kayak lu nggak pantes jualan di sini! Mana uang 500 ribu?! Kalau nggak bayar, gerobak lu gue hancurin sekarang! Bang Tigor menendang kursi bakso sampai patah. Pak Joko cuma mengusap keringatnya dengan tenang. Mas Tigor, kontrakan nomor 7 di gang mawar itu tempat tinggal ibumu kan? Tahu dari mana lu orang tua bangsat?! Tiba-tiba iring-iringan mobil dinas berhenti. Kepala Pengelola Kawasan turun tergesa-gesa dan membungkuk hormat. Selamat sore Pak Haji Joko, ini berkas kepemilikan 12 ruko dan kontrakan yang Bapak beli secara tunai kemarin. Tigor terdiam kaku. Lututnya gemetar lemas ke aspal. Komen LANJUT PART 2!",
+    "hook_awal": "Dihina miskin dan dilempar uang receh, pria berkaus robek ini ternyata pemilik bank!",
+    "naskah_voiceover_lengkap": "Pernahkah kamu merendahkan seseorang hanya dari pakaiannya? Di angkringan sederhana ini, Rian, si orang kaya sombong, dengan sengaja menumpahkan teh Jono dan menghinanya habis-habisan, bahkan melempar uang receh sebagai ganti rugi. Rian merasa paling berkuasa dan menolak membayar makanan pengunjung lain. Tapi, kesombongannya langsung hancur ketika seorang manajer bank swasta datang dan bersujud mencium tangan Jono! Ternyata, Jono adalah pemilik mayoritas saham bank tersebut yang sedang menyamar. Tak butuh waktu lama, Jono langsung menelepon leasing untuk menarik mobil Rian detik itu juga dan mengusirnya, lalu mentraktir semua pengunjung sate usus gratis.",
     "timeline": [
       {
         "detik": "00:00-00:06",
-        "dialog_narasi": "Orang tua bau kuah bakso kayak lu nggak pantes jualan di sini! Mana uang 500 ribu?!",
-        "visual_aksi": "Preman berbadan besar memukul gerobak bakso dengan beringas",
-        "teks_layar": "MANA UANG 500 RIBU?!"
+        "dialog_narasi": "Pernahkah kamu merendahkan seseorang hanya dari pakaiannya? Di angkringan ini, kesombongan akan segera dibayar tunai.",
+        "visual_aksi": "Rian berjas mewah dengan sengaja menumpahkan teh manis Jono yang berkaus oblong robek.",
+        "teks_layar": "SULTAN ANGRKINGAN"
       },
       {
-        "detik": "00:06-00:15",
-        "dialog_narasi": "Kalau nggak bayar, gerobak lu gue hancurin sekarang! Pak Joko cuma mengusap keringatnya dengan tenang.",
-        "visual_aksi": "Pak Joko tetap mengaduk kuah bakso tanpa rasa takut",
-        "teks_layar": "TETAP TENANG"
+        "detik": "00:06-00:18",
+        "dialog_narasi": "Rian menghina Jono habis-habisan, menyebutnya bau jengkol dan melempar uang receh sebagai ganti rugi.",
+        "visual_aksi": "Rian menunjuk-nunjuk wajah Jono dengan angkuh sambil melemparkan lembaran uang kecil ke muka Jono yang hanya tersenyum pasrah.",
+        "teks_layar": "Dihina & Dilempar Uang"
       },
       {
-        "detik": "00:15-00:28",
-        "dialog_narasi": "Mas Tigor, kontrakan nomor 7 di gang mawar itu tempat tinggal ibumu kan? Tahu dari mana lu hah?!",
-        "visual_aksi": "Pak Joko menatap mata Tigor dengan wibawa yang tenang",
-        "teks_layar": "KONTRAKAN IBU KAMU KAN?"
+        "detik": "00:18-00:35",
+        "dialog_narasi": "Saat Rian berulah menolak bayar makanan karena merasa paling berkuasa, hal mengejutkan terjadi!",
+        "visual_aksi": "Manajer bank swasta datang terburu-buru, lalu tiba-tiba bersujud dan mencium tangan Jono dengan gemetar.",
+        "teks_layar": "Pemilik Saham Mayoritas!"
       },
       {
-        "detik": "00:28-00:42",
-        "dialog_narasi": "Tiba-tiba mobil dinas berhenti. Kepala Kawasan turun dan membungkuk hormat menyerahkan map sertifikat tanah 12 ruko.",
-        "visual_aksi": "Pejabat berdasi turun dan menyerahkan berkas emas ke Pak Joko",
-        "teks_layar": "PEMILIK 12 RUKO CASH!"
+        "detik": "00:35-00:50",
+        "dialog_narasi": "Ternyata, Jono adalah pemilik mayoritas saham bank yang sedang menyamar untuk riset pasar.",
+        "visual_aksi": "Jono berdiri dengan wibawa, sementara Rian pucat pasi dan lututnya lemas ketakutan melihat kartu identitas Jono.",
+        "teks_layar": "Skakmat Seketika!"
       },
       {
-        "detik": "00:42-00:52",
-        "dialog_narasi": "Tigor terdiam kaku. Lututnya gemetar lemas dan langsung jatuh bersujud ke aspal memohon ampun.",
-        "visual_aksi": "Preman sangar menangis memegang kaki Pak Joko",
-        "teks_layar": "PREMAN BERSUJUD AMPUN!"
-      },
-      {
-        "detik": "00:52-00:60",
-        "dialog_narasi": "Hormatilah orang tua, karena kamu tidak pernah tahu doa siapa yang menopang langit! Tulis komentar: LANJUT PART 2!",
-        "visual_aksi": "Pak Joko tersenyum bijak di samping gerobaknya",
-        "teks_layar": "KOMEN: LANJUT PART 2!"
+        "detik": "00:50-01:00",
+        "dialog_narasi": "Jono menelepon leasing untuk menarik mobil Rian detik itu juga, mengusirnya, dan membagikan sate usus gratis untuk semua!",
+        "visual_aksi": "Jono menelepon dengan santai, mengusir Rian keluar angkringan, lalu tersenyum membagikan sate usus ke pengunjung lain.",
+        "teks_layar": "Karma Instan & Sate Gratis!"
       }
     ]
   },
   "visual_prompts": {
-    "character_consistency": "Pak Joko: 52-year-old wise elderly Asian man, humble faded t-shirt, towel on neck. Tigor: 35-year-old muscular Asian thug, leather vest, fierce tattoos, intimidating stature.",
+    "character_consistency": "Consistent characters: Rian, a arrogant man in a luxurious modern business suit with sleek-backed hair; Jono, a humble-looking middle-aged man wearing a torn white t-shirt and simple sarong; Angkringan stall owner, an elderly Javanese man; and the Bank Manager, a middle-aged man in a formal dark suit.",
     "shots": [
       {
         "shot": 1,
         "timecode": "00:00-00:06",
-        "prompt_en": "Vertical 9:16, dramatic low angle of a burly tattooed street thug kicking a plastic stool near an authentic Indonesian meatball cart, smoke rising from hot broth, ultra-realistic.",
-        "camera_motion": "Aggressive quick zoom",
-        "sound_fx": "Plastic crack, thug roar"
+        "prompt_en": "Cinematic vertical 9:16 shot inside a traditional Indonesian roadside food stall (angkringan) at night. A wealthy man in a luxurious business suit arrogantly knocks over a glass of sweet tea belonging to a poor man wearing a torn t-shirt. Moody warm lighting, dramatic tension, photorealistic, 8k resolution.",
+        "camera_motion": "Slow push-in on the spilled tea and the two contrasting men.",
+        "sound_fx": "Sound of ceramic glass shattering, spilled liquid, and bustling night traffic ambiance."
       },
       {
         "shot": 2,
-        "timecode": "00:06-00:15",
-        "prompt_en": "Vertical 9:16, close up of humble elderly Indonesian meatball seller calmly wiping sweat with towel, profound serene gaze.",
-        "camera_motion": "Slow pan",
-        "sound_fx": "Soup ladle stirring, ambient night market"
+        "timecode": "00:06-00:12",
+        "prompt_en": "Vertical 9:16 close-up shot. The arrogant man in the luxury suit angrily points his finger and insults the humble man, tossing small coins directly at his face. The humble man maintains a calm, submissive, and patient smile. Detailed facial expressions, dramatic cinematic lighting.",
+        "camera_motion": "Subtle handheld camera movement focusing on the flying coins hitting the man's face.",
+        "sound_fx": "Harsh mocking dialogue, coins clinking and hitting skin."
       },
       {
         "shot": 3,
-        "timecode": "00:15-00:28",
-        "prompt_en": "Vertical 9:16, medium shot face-to-face tension, elderly man calmly speaking as thug's angry expression turns confused.",
-        "camera_motion": "Dutch angle tilt",
-        "sound_fx": "Low suspense drone"
+        "timecode": "00:12-00:18",
+        "prompt_en": "Vertical 9:16 medium shot inside the angkringan. The arrogant man refuses to pay for his food, crossing his arms with an empowered, smug expression. Other customers watch in shock and silence in the background. Warm lantern glow, highly detailed.",
+        "camera_motion": "Pan right from the arrogant man to the shocked onlookers.",
+        "sound_fx": "Muffled whispers from the crowd and tableware clatter."
       },
       {
         "shot": 4,
-        "timecode": "00:28-00:42",
-        "prompt_en": "Vertical 9:16, elegant government black sedan stopping by roadside, official in suit bowing deeply presenting golden land deeds to the meatball seller.",
-        "camera_motion": "Smooth tracking shot",
-        "sound_fx": "Car brakes, dramatic brass impact"
+        "timecode": "00:18-00:35",
+        "prompt_en": "Vertical 9:16 dramatic shot. A panicked man in a formal bank manager suit runs into the angkringan, immediately drops to his knees, and begins trembling as he kisses the hand of the humble man in the torn t-shirt. Astonished expressions from everyone present.",
+        "camera_motion": "Quick zoom-in on the bank manager's hands shaking as he kisses the humble man's hand.",
+        "sound_fx": "Dramatic gasp from the crowd, heavy breathing, and rustling clothes."
       },
       {
         "shot": 5,
-        "timecode": "00:42-00:52",
-        "prompt_en": "Vertical 9:16, high angle shot of the arrogant thug on his knees on asphalt, trembling in tears, utter defeat.",
-        "camera_motion": "Crane down",
-        "sound_fx": "Crying gasp, deep sub bass"
+        "timecode": "00:35-00:50",
+        "prompt_en": "Vertical 9:16 medium shot. The humble man stands up with sudden immense authority and dignity, holding a black platinum ID card. The arrogant man in the suit turns deathly pale, sweating profusely, with weak trembling knees in absolute terror.",
+        "camera_motion": "Low angle shot looking up at the humble man, emphasizing his sudden power.",
+        "sound_fx": "Suspenseful cinematic drone sound, echoing heartbeat."
       },
       {
         "shot": 6,
-        "timecode": "00:52-00:60",
-        "prompt_en": "Vertical 9:16, cinematic composition, the elderly man handing a hot bowl of soup to a street child, warm golden light, inspirational ending.",
-        "camera_motion": "Slow zoom out",
-        "sound_fx": "Inspirational uplifting violin"
+        "timecode": "00:50-01:00",
+        "prompt_en": "Vertical 9:16 wide shot. The humble man casually makes a phone call while gesturing to kick the arrogant man out of the angkringan, then warmly smiles and hands out free skewers of chicken intestine (sate usus) to happy smiling local visitors. Warm celebratory atmosphere.",
+        "camera_motion": "Smooth crane shot rising up to show the happy crowd cheering and eating.",
+        "sound_fx": "Cheerful traditional Indonesian street music, happy cheering, and laughter."
       }
     ]
   },
   "distribusi": {
-    "teks_thumbnail": "PREMAN NANGIS DI KAKI OB!",
-    "caption_postingan": "Jangan pernah sok jagoan di depan orang tua! Mau malak 500 ribu, taunya yang dipalak pemilik tanah kontrakannya sendiri 😭 Komen 'LANJUT' buat Part 2!",
+    "teks_thumbnail": "MIND-BLOWING! Tukang Angkringan Ini Ternyata SULTAN ASLI?!",
+    "caption_postingan": "Gila sih, dikira cuma mangkal biasa, gak tahunya punya 100 gedung di SCBD! 😱 Nasib emang gak ada yang tahu. Nonton kelanjutan kisah Sultan Angkringan cuma di sini! #SultanAngkringan #DramaIndonesia #fyp",
     "hashtags": [
-      "#ceritainspiratif",
-      "#dramalokal",
-      "#sultankakilima",
-      "#tukangbakso",
-      "#karmainstan",
-      "#fypindonesia"
+      "#SultanAngkringan",
+      "#DramaIndonesia",
+      "#ShortMovie",
+      "#Trending",
+      "#FypViral",
+      "#CeritaDrama",
+      "#PlotTwist",
+      "#DramaShorts",
+      "#VideoViral",
+      "#NontonDrama"
     ]
   }
 }
