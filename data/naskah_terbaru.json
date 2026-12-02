@@ -1,118 +1,109 @@
 {
-  "tanggal": "2026-12-01",
-  "jam": "23:51 WIB",
-  "mode": "Jaring Pengaman (Editorial Viral Template)",
+  "tanggal": "2026-12-02",
+  "jam": "14:36 WIB",
+  "mode": "AI Live Generation (Gemini)",
   "kategori": "Tukang Bakso Kaki Lima Sultan",
   "ide": {
-    "kategori": "Tukang Bakso Kaki Lima Sultan",
-    "judul": "DIPALAK PREMAN DI PINGGIR JALAN, TERNYATA PEMILIK 12 RUKO!",
+    "judul": "Bakso Urat Berlian",
     "karakter": {
-      "protagonis": "Pak Joko (52 tahun, kaos oblong abu-abu, handuk kecil di leher, penjual bakso gerobak)",
-      "antagonis": "Bang Tigor (35 tahun, jaket kulit robek, tato di lengan, preman pasar yang suka memeras pedagang)"
+      "protagonis": "Rian, seorang pemuda sederhana penjual bakso keliling pakai gerobak yang sering diejek kumal.",
+      "antagonis": "Doni, manajer arogan di gedung perkantoran elit yang selalu menghina dagangan Rian tidak higienis."
     },
-    "situasi_penghinaan": "Tigor menendang kursi plastik bakso, meminta jatah uang keamanan 500 ribu dan menghina Pak Joko cuma pedagang miskin yang mengotori jalan.",
-    "plot_twist": "Pak Joko menelepon seseorang. Lima menit kemudian, mobil dinas Satpol PP dan Kepala Pengelola Kawasan datang, mencium tangan Pak Joko dan menyerahkan surat sertifikat kepemilikan 12 ruko tempat Tigor tinggal.",
-    "ending": "Tigor langsung bersujud mencium kaki Pak Joko memohon agar kontrakan keluarganya tidak digusur."
+    "situasi_penghinaan": "Doni menumpahkan semangkuk bakso Rian secara sengaja di depan umum, lalu mencaci maki Rian miskin dan tidak pantas mangkal di kawasan mewah tersebut.",
+    "plot_twist": "Pemilik gedung perkantoran mewah tempat Doni bekerja datang menghampiri dan mencium tangan Rian, mengungkap bahwa Rian adalah pemilik mayoritas saham gedung tersebut dan putra tunggal kongkong.",
+    "ending": "Doni langsung dipecat seketika oleh sang pemilik gedung dan bersujud meminta maaf kepada Rian, sementara Rian memaafkannya sambil tetap melanjutkan mendorong gerobak baksonya."
   },
   "naskah": {
-    "hook_awal": "Jangan remehkan bapak tukang bakso gerobak ini, ruko tempat kamu tinggal itu milik dia!",
-    "naskah_voiceover_lengkap": "Orang tua bau kuah bakso kayak lu nggak pantes jualan di sini! Mana uang 500 ribu?! Kalau nggak bayar, gerobak lu gue hancurin sekarang! Bang Tigor menendang kursi bakso sampai patah. Pak Joko cuma mengusap keringatnya dengan tenang. Mas Tigor, kontrakan nomor 7 di gang mawar itu tempat tinggal ibumu kan? Tahu dari mana lu orang tua bangsat?! Tiba-tiba iring-iringan mobil dinas berhenti. Kepala Pengelola Kawasan turun tergesa-gesa dan membungkuk hormat. Selamat sore Pak Haji Joko, ini berkas kepemilikan 12 ruko dan kontrakan yang Bapak beli secara tunai kemarin. Tigor terdiam kaku. Lututnya gemetar lemas ke aspal. Komen LANJUT PART 2!",
+    "hook_awal": "Diejek kumal dan baksonya ditumpahkan, pemuda gerobak ini ternyata pemilik gedung mewah tempat si sombong bekerja!",
+    "naskah_voiceover_lengkap": "Rian sering diejek kumal saat berjualan bakso di depan gedung perkantoran mewah. Doni, seorang manajer arogan, bahkan dengan sengaja menumpahkan semangkuk bakso Rian dan mencaci maki dirinya. Namun, situasi berubah 180 derajat saat pemilik gedung datang menghampiri dan mencium tangan Rian, mengungkap bahwa Rian adalah pemilik mayoritas saham gedung tersebut. Doni langsung dipecat seketika dan bersujud meminta maaf. Rian memaafkannya dengan senyuman, lalu kembali mendorong gerobaknya dengan tenang.",
     "timeline": [
       {
-        "detik": "00:00-00:06",
-        "dialog_narasi": "Orang tua bau kuah bakso kayak lu nggak pantes jualan di sini! Mana uang 500 ribu?!",
-        "visual_aksi": "Preman berbadan besar memukul gerobak bakso dengan beringas",
-        "teks_layar": "MANA UANG 500 RIBU?!"
+        "detik": "00:00-00:10",
+        "dialog_narasi": "Rian, pemuda sederhana penjual bakso keliling, sering kali dipandang sebelah mata dan diejek kumal oleh para pekerja kantoran elit.",
+        "visual_aksi": "Rian mendorong gerobak baksonya di trotoar mewah, tampak penampilannya sederhana. Doni melirik sinis dari kejauhan.",
+        "teks_layar": "Dihina Karena Jualan Bakso?"
       },
       {
-        "detik": "00:06-00:15",
-        "dialog_narasi": "Kalau nggak bayar, gerobak lu gue hancurin sekarang! Pak Joko cuma mengusap keringatnya dengan tenang.",
-        "visual_aksi": "Pak Joko tetap mengaduk kuah bakso tanpa rasa takut",
-        "teks_layar": "TETAP TENANG"
+        "detik": "00:10-00:25",
+        "dialog_narasi": "Puncak penghinaan terjadi ketika Doni, seorang manajer arogan, sengaja menumpahkan semangkuk bakso Rian dan mencaci maki dirinya di depan umum.",
+        "visual_aksi": "Doni dengan sengaja menyenggol mangkuk bakso Rian hingga tumpah ke tanah. Doni menunjuk-nunjuk wajah Rian dengan tatapan merendahkan.",
+        "teks_layar": "Sengaja Ditumpahkan & Dimaki!"
       },
       {
-        "detik": "00:15-00:28",
-        "dialog_narasi": "Mas Tigor, kontrakan nomor 7 di gang mawar itu tempat tinggal ibumu kan? Tahu dari mana lu hah?!",
-        "visual_aksi": "Pak Joko menatap mata Tigor dengan wibawa yang tenang",
-        "teks_layar": "KONTRAKAN IBU KAMU KAN?"
+        "detik": "00:25-00:45",
+        "dialog_narasi": "Tapi dunia berputar cepat. Sang pemilik gedung asli datang menghampiri dan mencium tangan Rian, mengungkap rahasia besar tentang siapa Rian sebenarnya.",
+        "visual_aksi": "Pemilik gedung paruh baya berjas rapi berlari menghampiri Rian, lalu membungkuk dan mencium tangan Rian. Doni terkejut dan pucat pasi.",
+        "teks_layar": "Plot Twist: Ternyata Pemilik Gedung!"
       },
       {
-        "detik": "00:28-00:42",
-        "dialog_narasi": "Tiba-tiba mobil dinas berhenti. Kepala Kawasan turun dan membungkuk hormat menyerahkan map sertifikat tanah 12 ruko.",
-        "visual_aksi": "Pejabat berdasi turun dan menyerahkan berkas emas ke Pak Joko",
-        "teks_layar": "PEMILIK 12 RUKO CASH!"
-      },
-      {
-        "detik": "00:42-00:52",
-        "dialog_narasi": "Tigor terdiam kaku. Lututnya gemetar lemas dan langsung jatuh bersujud ke aspal memohon ampun.",
-        "visual_aksi": "Preman sangar menangis memegang kaki Pak Joko",
-        "teks_layar": "PREMAN BERSUJUD AMPUN!"
-      },
-      {
-        "detik": "00:52-00:60",
-        "dialog_narasi": "Hormatilah orang tua, karena kamu tidak pernah tahu doa siapa yang menopang langit! Tulis komentar: LANJUT PART 2!",
-        "visual_aksi": "Pak Joko tersenyum bijak di samping gerobaknya",
-        "teks_layar": "KOMEN: LANJUT PART 2!"
+        "detik": "00:45-00:01:00",
+        "dialog_narasi": "Doni langsung dipecat seketika dan bersujud minta maaf. Rian memaafkannya dengan bijak, lalu melanjutkan perjalanan hidupnya yang luar biasa.",
+        "visual_aksi": "Doni bersujud di kaki Rian memohon ampun. Rian tersenyum, menepuk bahu Doni, lalu kembali mendorong gerobak baksonya menjauh.",
+        "teks_layar": "Jangan Pernah Meremehkan Seseorang!"
       }
     ]
   },
   "visual_prompts": {
-    "character_consistency": "Pak Joko: 52-year-old wise elderly Asian man, humble faded t-shirt, towel on neck. Tigor: 35-year-old muscular Asian thug, leather vest, fierce tattoos, intimidating stature.",
+    "character_consistency": "Consistent characters: Rian, a humble young man wearing a simple faded shirt and carrying a meatball cart; Doni, an arrogant man in a sleek modern business suit; An elderly building owner in an elegant executive suit.",
     "shots": [
       {
         "shot": 1,
-        "timecode": "00:00-00:06",
-        "prompt_en": "Vertical 9:16, dramatic low angle of a burly tattooed street thug kicking a plastic stool near an authentic Indonesian meatball cart, smoke rising from hot broth, ultra-realistic.",
-        "camera_motion": "Aggressive quick zoom",
-        "sound_fx": "Plastic crack, thug roar"
+        "timecode": "00:00-00:05",
+        "prompt_en": "Vertical 9:16 cinematic shot, a humble young man pushing a traditional Indonesian meatball cart on a luxury sidewalk in front of modern skyscrapers, looking simple and worn out. Another arrogant man in a sharp business suit glares at him with disdain from afar. Realistic, dramatic lighting, 4k resolution.",
+        "camera_motion": "Slow horizontal pan tracking the meatball cart",
+        "sound_fx": "City traffic ambiance and cart wheels squeaking"
       },
       {
         "shot": 2,
-        "timecode": "00:06-00:15",
-        "prompt_en": "Vertical 9:16, close up of humble elderly Indonesian meatball seller calmly wiping sweat with towel, profound serene gaze.",
-        "camera_motion": "Slow pan",
-        "sound_fx": "Soup ladle stirring, ambient night market"
+        "timecode": "00:05-00:10",
+        "prompt_en": "Vertical 9:16 close-up shot, the arrogant businessman sneering and mocking the humble meatball vendor on the busy street. Tense atmosphere, cinematic depth of field, high emotional expression, 4k.",
+        "camera_motion": "Push in slowly towards the antagonist's face",
+        "sound_fx": "Muffled street murmurs and harsh mocking laughter"
       },
       {
         "shot": 3,
-        "timecode": "00:15-00:28",
-        "prompt_en": "Vertical 9:16, medium shot face-to-face tension, elderly man calmly speaking as thug's angry expression turns confused.",
-        "camera_motion": "Dutch angle tilt",
-        "sound_fx": "Low suspense drone"
+        "timecode": "00:10-00:17",
+        "prompt_en": "Vertical 9:16 action shot, an arrogant man in a suit deliberately knocking over a bowl of meatballs, spilling hot food onto the ground. The vendor looks down with a sad expression while the antagonist points fingers aggressively, public humiliation scene, dramatic lighting.",
+        "camera_motion": "Dynamic handheld camera movement focusing on the falling bowl",
+        "sound_fx": "Sound of ceramic bowl shattering and hot soup splashing"
       },
       {
         "shot": 4,
-        "timecode": "00:28-00:42",
-        "prompt_en": "Vertical 9:16, elegant government black sedan stopping by roadside, official in suit bowing deeply presenting golden land deeds to the meatball seller.",
-        "camera_motion": "Smooth tracking shot",
-        "sound_fx": "Car brakes, dramatic brass impact"
+        "timecode": "00:17-00:25",
+        "prompt_en": "Vertical 9:16 medium shot, the arrogant manager shouting angrily right in the vendor's face with a condescending expression. Pedestrians watching in shock, cinematic drama style, highly detailed.",
+        "camera_motion": "Slight shaky cam to emphasize tension",
+        "sound_fx": "Angry shouting voice and gasps from the crowd"
       },
       {
         "shot": 5,
-        "timecode": "00:42-00:52",
-        "prompt_en": "Vertical 9:16, high angle shot of the arrogant thug on his knees on asphalt, trembling in tears, utter defeat.",
-        "camera_motion": "Crane down",
-        "sound_fx": "Crying gasp, deep sub bass"
+        "timecode": "00:25-00:45",
+        "prompt_en": "Vertical 9:16 dramatic plot twist shot, a wealthy elderly man in an expensive tailored suit rushes through the crowd, bows down deeply, and respectfully kisses the humble meatball vendor's hand. The arrogant manager stands in the background looking pale, shocked, and terrified. Luxurious skyscraper lobby background.",
+        "camera_motion": "Slow motion zoom in on the hand-kissing gesture with a dramatic reveal angle",
+        "sound_fx": "Dramatic cinematic swell music and gasps of astonishment"
       },
       {
         "shot": 6,
-        "timecode": "00:52-00:60",
-        "prompt_en": "Vertical 9:16, cinematic composition, the elderly man handing a hot bowl of soup to a street child, warm golden light, inspirational ending.",
-        "camera_motion": "Slow zoom out",
-        "sound_fx": "Inspirational uplifting violin"
+        "timecode": "00:45-01:00",
+        "prompt_en": "Vertical 9:16 emotional closing shot, the arrogant manager is kneeling down begging for forgiveness at the vendor's feet. The humble vendor smiles wisely, gently pats the man's shoulder, and calmly walks away pushing his meatball cart into the golden sunset. Cinematic sunset lighting, inspiring ending.",
+        "camera_motion": "Pull back wide shot showing the vendor walking away into the distance",
+        "sound_fx": "Warm uplifting cinematic background music and distant city sounds"
       }
     ]
   },
   "distribusi": {
-    "teks_thumbnail": "PREMAN NANGIS DI KAKI OB!",
-    "caption_postingan": "Jangan pernah sok jagoan di depan orang tua! Mau malak 500 ribu, taunya yang dipalak pemilik tanah kontrakannya sendiri 😭 Komen 'LANJUT' buat Part 2!",
+    "teks_thumbnail": "BAKSO BERURIAT BERLIAN?! JUALANNYA DIKUBURAN MALAM JUMAT!",
+    "caption_postingan": "Niat mau larisin dagangan tetangga, eh malah nemu hal mistis di dalam mangkok bakso! 😱 Gara-gara bakso urat berlian ini, hidup tukang baksonya langsung berubah drastis jadi kaya raya. Tapi endingnya bikin merinding! Nonton selengkapnya di akun ini ya! 👇✨ #DramaIndonesia #BaksoUratBerlian",
     "hashtags": [
-      "#ceritainspiratif",
-      "#dramalokal",
-      "#sultankakilima",
-      "#tukangbakso",
-      "#karmainstan",
-      "#fypindonesia"
+      "BaksoUratBerlian",
+      "DramaIndonesia",
+      "FlimPendek",
+      "CeritaViral",
+      "DramaTragedi",
+      "TikTokArtis",
+      "RekomendasiDrama",
+      "KisahNyata",
+      "DramaTrending",
+      "fyp"
     ]
   }
 }
