@@ -1,109 +1,110 @@
 {
-  "tanggal": "2026-12-02",
-  "jam": "14:36 WIB",
+  "tanggal": "2026-12-03",
+  "jam": "05:14 WIB",
   "mode": "AI Live Generation (Gemini)",
-  "kategori": "Tukang Bakso Kaki Lima Sultan",
+  "kategori": "POV Warteg / Angkringan",
   "ide": {
-    "judul": "Bakso Urat Berlian",
+    "judul": "Sultan Angkringan",
     "karakter": {
-      "protagonis": "Rian, seorang pemuda sederhana penjual bakso keliling pakai gerobak yang sering diejek kumal.",
-      "antagonis": "Doni, manajer arogan di gedung perkantoran elit yang selalu menghina dagangan Rian tidak higienis."
+      "protagonis": "Mas Joko, penjaga warung angkringan sederhana yang selalu memakai kaos oblong dan celana pendek compang-camping",
+      "antagonis": "Rian, influencer sombong yang datang bersama pacarnya untuk membuat konten pamer kekayaan dan menghina makanan murah"
     },
-    "situasi_penghinaan": "Doni menumpahkan semangkuk bakso Rian secara sengaja di depan umum, lalu mencaci maki Rian miskin dan tidak pantas mangkal di kawasan mewah tersebut.",
-    "plot_twist": "Pemilik gedung perkantoran mewah tempat Doni bekerja datang menghampiri dan mencium tangan Rian, mengungkap bahwa Rian adalah pemilik mayoritas saham gedung tersebut dan putra tunggal kongkong.",
-    "ending": "Doni langsung dipecat seketika oleh sang pemilik gedung dan bersujud meminta maaf kepada Rian, sementara Rian memaafkannya sambil tetap melanjutkan mendorong gerobak baksonya."
+    "situasi_penghinaan": "Rian memesan seluruh makanan di angkringan lalu menghina Mas Joko sebagai rakyat jelata yang bau minyak jelantah. Rian bahkan menumpahkan teh tawar Mas Joko ke lantai, mengusirnya karena dianggap merusak pemandangan, dan melempar uang saweran kecil dengan nada merendahkan.",
+    "plot_twist": "Saat Rian gagal membayar tagihan kartu kreditnya yang limitnya habis karena dipakai pamer mobil sewaan, Mas Joko ternyata adalah pemilik tanah tempat ruko mewah tempat Rian tinggal dan berkantor. Datanglah manajer bank dan pengacara pribadi yang mencium tangan Mas Joko, memanggilnya 'Bapak Pemilik Saham Utama'.",
+    "ending": "Mas Joko dengan tenang menelepon pihak leasing untuk menarik mobil sewaan Rian detik itu juga, lalu mengusir Rian dan pacarnya dari angkringan sambil berkata, 'Nasi kucing gratis buat pengemis, tapi kalau pengemis harga diri, silakan pergi'."
   },
   "naskah": {
-    "hook_awal": "Diejek kumal dan baksonya ditumpahkan, pemuda gerobak ini ternyata pemilik gedung mewah tempat si sombong bekerja!",
-    "naskah_voiceover_lengkap": "Rian sering diejek kumal saat berjualan bakso di depan gedung perkantoran mewah. Doni, seorang manajer arogan, bahkan dengan sengaja menumpahkan semangkuk bakso Rian dan mencaci maki dirinya. Namun, situasi berubah 180 derajat saat pemilik gedung datang menghampiri dan mencium tangan Rian, mengungkap bahwa Rian adalah pemilik mayoritas saham gedung tersebut. Doni langsung dipecat seketika dan bersujud meminta maaf. Rian memaafkannya dengan senyuman, lalu kembali mendorong gerobaknya dengan tenang.",
+    "hook_awal": "Gaya boleh sultan, tapi bayar makan pakai kartu nyangkut? Kenalin, Sultan Angkringan!",
+    "naskah_voiceover_lengkap": "Punya gaya sultan tapi mental pengemis? Ini akibatnya kalau meremehkan penjaga angkringan sederhana. Mas Joko, si penjaga angkringan berkaos oblong, dihina habis-habisan oleh Rian, influencer sombong yang sok pamer kekayaan. Makanan diborong, teh ditumpahkan, dan uang dilempar dengan nada merendahkan. Tapi karma bekerja cepat saat kartu kredit Rian ditolak karena limit habis. Tak disangka, Mas Joko adalah pemilik tanah ruko mewah tempat Rian berkantor, sekaligus pemegang saham utama bank tersebut! Manajer bank dan pengacara datang mencium tangan Mas Joko. Detik itu juga, Mas Joko menelepon leasing untuk menarik mobil sewaan Rian, lalu mengusirnya sambil berkata pedas: Nasi kucing gratis buat pengemis, tapi kalau pengemis harga diri, silakan pergi!",
     "timeline": [
       {
-        "detik": "00:00-00:10",
-        "dialog_narasi": "Rian, pemuda sederhana penjual bakso keliling, sering kali dipandang sebelah mata dan diejek kumal oleh para pekerja kantoran elit.",
-        "visual_aksi": "Rian mendorong gerobak baksonya di trotoar mewah, tampak penampilannya sederhana. Doni melirik sinis dari kejauhan.",
-        "teks_layar": "Dihina Karena Jualan Bakso?"
+        "detik": "00:00-00:06",
+        "dialog_narasi": "Gaya boleh sultan, tapi bayar makan pakai kartu nyangkut? Kenalin, Sultan Angkringan!",
+        "visual_aksi": "Rian dan pacarnya datang dengan gaya sombong ke angkringan sederhana Mas Joko yang berkaos oblong compang-camping.",
+        "teks_layar": "SULTAN ANGKRINGAN"
       },
       {
-        "detik": "00:10-00:25",
-        "dialog_narasi": "Puncak penghinaan terjadi ketika Doni, seorang manajer arogan, sengaja menumpahkan semangkuk bakso Rian dan mencaci maki dirinya di depan umum.",
-        "visual_aksi": "Doni dengan sengaja menyenggol mangkuk bakso Rian hingga tumpah ke tanah. Doni menunjuk-nunjuk wajah Rian dengan tatapan merendahkan.",
-        "teks_layar": "Sengaja Ditumpahkan & Dimaki!"
+        "detik": "00:06-00:18",
+        "dialog_narasi": "Rian memborong semua makanan, lalu menghina Mas Joko sebagai rakyat jelata bau minyak jelantah dan menumpahkan teh tawarnya.",
+        "visual_aksi": "Rian menunjuk-nunjuk wajah Mas Joko, menumpahkan segelas teh tawar ke lantai, lalu melempar uang saweran kecil ke muka Mas Joko.",
+        "teks_layar": "Dihina Karena Sederhana"
       },
       {
-        "detik": "00:25-00:45",
-        "dialog_narasi": "Tapi dunia berputar cepat. Sang pemilik gedung asli datang menghampiri dan mencium tangan Rian, mengungkap rahasia besar tentang siapa Rian sebenarnya.",
-        "visual_aksi": "Pemilik gedung paruh baya berjas rapi berlari menghampiri Rian, lalu membungkuk dan mencium tangan Rian. Doni terkejut dan pucat pasi.",
-        "teks_layar": "Plot Twist: Ternyata Pemilik Gedung!"
+        "detik": "00:18-00:32",
+        "dialog_narasi": "Sombongnya langsung runtuh saat kartu kredit Rian ditolak kasir karena limitnya habis dipakai sewa mobil.",
+        "visual_aksi": "Rian panik saat mesin EDC mengeluarkan slip 'Declined', pacarnya menatap jijik. Mas Joko hanya tersenyum tenang.",
+        "teks_layar": "Kartu Kredit Declined!"
       },
       {
-        "detik": "00:45-00:01:00",
-        "dialog_narasi": "Doni langsung dipecat seketika dan bersujud minta maaf. Rian memaafkannya dengan bijak, lalu melanjutkan perjalanan hidupnya yang luar biasa.",
-        "visual_aksi": "Doni bersujud di kaki Rian memohon ampun. Rian tersenyum, menepuk bahu Doni, lalu kembali mendorong gerobak baksonya menjauh.",
-        "teks_layar": "Jangan Pernah Meremehkan Seseorang!"
+        "detik": "00:32-00:46",
+        "dialog_narasi": "Tiba-tiba, manajer bank dan pengacara datang terburu-buru, lalu mencium tangan Mas Joko dan memanggilnya Bapak Pemilik Saham Utama.",
+        "visual_aksi": "Mobil mewah berhenti mendadak. Dua orang pria berjas turun, menghampiri Mas Joko, membungkuk dan mencium tangan dengan takzim.",
+        "teks_layar": "Plot Twist: Pemilik Saham!"
+      },
+      {
+        "detik": "00:46-00:60",
+        "dialog_narasi": "Mas Joko menelepon leasing untuk menarik mobil Rian seketika, lalu mengusirnya: Nasi kucing gratis buat pengemis, tapi kalau pengemis harga diri, silakan pergi!",
+        "visual_aksi": "Mas Joko menelpon pihak leasing, mobil sewaan Rian diderek petugas. Rian dan pacarnya diusir pergi dengan malu dari angkringan.",
+        "teks_layar": "Jangan Remehkan Orang Sederhana!"
       }
     ]
   },
-  "visual_prompts": {
-    "character_consistency": "Consistent characters: Rian, a humble young man wearing a simple faded shirt and carrying a meatball cart; Doni, an arrogant man in a sleek modern business suit; An elderly building owner in an elegant executive suit.",
-    "shots": [
-      {
-        "shot": 1,
-        "timecode": "00:00-00:05",
-        "prompt_en": "Vertical 9:16 cinematic shot, a humble young man pushing a traditional Indonesian meatball cart on a luxury sidewalk in front of modern skyscrapers, looking simple and worn out. Another arrogant man in a sharp business suit glares at him with disdain from afar. Realistic, dramatic lighting, 4k resolution.",
-        "camera_motion": "Slow horizontal pan tracking the meatball cart",
-        "sound_fx": "City traffic ambiance and cart wheels squeaking"
-      },
-      {
-        "shot": 2,
-        "timecode": "00:05-00:10",
-        "prompt_en": "Vertical 9:16 close-up shot, the arrogant businessman sneering and mocking the humble meatball vendor on the busy street. Tense atmosphere, cinematic depth of field, high emotional expression, 4k.",
-        "camera_motion": "Push in slowly towards the antagonist's face",
-        "sound_fx": "Muffled street murmurs and harsh mocking laughter"
-      },
-      {
-        "shot": 3,
-        "timecode": "00:10-00:17",
-        "prompt_en": "Vertical 9:16 action shot, an arrogant man in a suit deliberately knocking over a bowl of meatballs, spilling hot food onto the ground. The vendor looks down with a sad expression while the antagonist points fingers aggressively, public humiliation scene, dramatic lighting.",
-        "camera_motion": "Dynamic handheld camera movement focusing on the falling bowl",
-        "sound_fx": "Sound of ceramic bowl shattering and hot soup splashing"
-      },
-      {
-        "shot": 4,
-        "timecode": "00:17-00:25",
-        "prompt_en": "Vertical 9:16 medium shot, the arrogant manager shouting angrily right in the vendor's face with a condescending expression. Pedestrians watching in shock, cinematic drama style, highly detailed.",
-        "camera_motion": "Slight shaky cam to emphasize tension",
-        "sound_fx": "Angry shouting voice and gasps from the crowd"
-      },
-      {
-        "shot": 5,
-        "timecode": "00:25-00:45",
-        "prompt_en": "Vertical 9:16 dramatic plot twist shot, a wealthy elderly man in an expensive tailored suit rushes through the crowd, bows down deeply, and respectfully kisses the humble meatball vendor's hand. The arrogant manager stands in the background looking pale, shocked, and terrified. Luxurious skyscraper lobby background.",
-        "camera_motion": "Slow motion zoom in on the hand-kissing gesture with a dramatic reveal angle",
-        "sound_fx": "Dramatic cinematic swell music and gasps of astonishment"
-      },
-      {
-        "shot": 6,
-        "timecode": "00:45-01:00",
-        "prompt_en": "Vertical 9:16 emotional closing shot, the arrogant manager is kneeling down begging for forgiveness at the vendor's feet. The humble vendor smiles wisely, gently pats the man's shoulder, and calmly walks away pushing his meatball cart into the golden sunset. Cinematic sunset lighting, inspiring ending.",
-        "camera_motion": "Pull back wide shot showing the vendor walking away into the distance",
-        "sound_fx": "Warm uplifting cinematic background music and distant city sounds"
-      }
-    ]
-  },
+  "visual_prompts": [
+    {
+      "character_consistency": "Consistent characters: Rian, a arrogant young man in flashy clothes; his girlfriend in trendy outfits; Mas Joko, a humble middle-aged man wearing a ragged t-shirt running a simple street-side food stall (angkringan).",
+      "shots": [
+        {
+          "shot": 1,
+          "timecode": "00:00-00:06",
+          "prompt_en": "Vertical 9:16 cinematic video. An arrogant young man and his stylish girlfriend arrive with a cocky attitude at a humble, traditional street food stall (angkringan) run by a simple middle-aged man wearing a ragged t-shirt. Dramatic lighting, realistic, 4k.",
+          "camera_motion": "Slow push in on the arrogant couple walking into the scene.",
+          "sound_fx": "Ambient street sounds, subtle arrogant laughter."
+        },
+        {
+          "shot": 2,
+          "timecode": "00:06-00:18",
+          "prompt_en": "Vertical 9:16 cinematic video. The arrogant young man angrily points his finger at the humble food stall owner's face, knocks a glass of plain tea onto the dirt floor, and arrogantly throws small cash onto the owner's face. Tense atmosphere, realistic, 4k.",
+          "camera_motion": "Dynamic handheld camera tracking the aggressive hand gestures.",
+          "sound_fx": "Glass shattering, splashing water, gasps from the crowd."
+        },
+        {
+          "shot": 3,
+          "timecode": "00:18-00:32",
+          "prompt_en": "Vertical 9:16 cinematic video. The arrogant young man panics looking at an EDC credit card machine showing a 'DECLINED' slip. His girlfriend looks at him with disgust and disappointment. The humble food stall owner smiles calmly in the background. Realistic, 4k.",
+          "camera_motion": "Close-up shot on the EDC machine, panning up to the man's panicked face.",
+          "sound_fx": "EDC machine error beep, awkward silence."
+        },
+        {
+          "shot": 4,
+          "timecode": "00:32-00:46",
+          "prompt_en": "Vertical 9:16 cinematic video. A luxury black sedan suddenly stops. Two men in sharp business suits rush out, approach the humble food stall owner in the ragged t-shirt, bow deeply, and respectfully kiss his hand. Shocked expressions around. Realistic, 4k.",
+          "camera_motion": "Fast pan from the stopping car to the respectful bowing action.",
+          "sound_fx": "Screeching tires, dramatic cinematic orchestral hit."
+        },
+        {
+          "shot": 5,
+          "timecode": "00:46-00:60",
+          "prompt_en": "Vertical 9:16 cinematic video. The humble food stall owner is on his phone making a call. In the background, a tow truck is hauling away the arrogant man's luxury rental car. The arrogant couple walks away in utter shame and humiliation. Realistic, 4k.",
+          "camera_motion": "Wide angle shot tracking the couple walking away defeatedly in the background.",
+          "sound_fx": "Tow truck engine roaring, melancholic background music."
+        }
+      ]
+    }
+  ],
   "distribusi": {
-    "teks_thumbnail": "BAKSO BERURIAT BERLIAN?! JUALANNYA DIKUBURAN MALAM JUMAT!",
-    "caption_postingan": "Niat mau larisin dagangan tetangga, eh malah nemu hal mistis di dalam mangkok bakso! 😱 Gara-gara bakso urat berlian ini, hidup tukang baksonya langsung berubah drastis jadi kaya raya. Tapi endingnya bikin merinding! Nonton selengkapnya di akun ini ya! 👇✨ #DramaIndonesia #BaksoUratBerlian",
+    "teks_thumbnail": "DIHINA KASAR! PEMBELI INI GA TAHU KALAU YG DILAYANI SULTAN ASLI!",
+    "caption_postingan": "Gila sih, pembeli sombong ini benar-benar ngelunjak! Padahal dia gak tahu kalau abang angkringan yang dia hina itu pemilik aslinya. 😱 Penonton setia Sultan Angkringan mana suaranya? Lanjut part berapa nih? 👇✨ #SultanAngkringan #DramaIndonesia #fyp",
     "hashtags": [
-      "BaksoUratBerlian",
+      "SultanAngkringan",
       "DramaIndonesia",
-      "FlimPendek",
-      "CeritaViral",
-      "DramaTragedi",
-      "TikTokArtis",
-      "RekomendasiDrama",
+      "FypTikTok",
+      "DramaViral",
+      "ShortsIndo",
       "KisahNyata",
-      "DramaTrending",
-      "fyp"
+      "TrendingReels",
+      "DramaKeluarga",
+      "NontonDrama",
+      "VideoViral"
     ]
   }
 }
