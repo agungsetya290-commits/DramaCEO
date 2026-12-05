@@ -1,120 +1,127 @@
 {
   "tanggal": "2026-12-05",
-  "jam": "01:46 WIB",
-  "mode": "Jaring Pengaman (Editorial Viral Template)",
-  "kategori": "POV Warteg / Angkringan",
+  "jam": "15:37 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "Tukang Bakso Kaki Lima Sultan",
   "ide": {
-    "kategori": "POV Warteg / Angkringan",
-    "judul": "MAKAN DI WARTEG BAJU KUSUT, PAS BAYAR SALDO 85 MILIAR!",
+    "judul": "Semangkuk Bakso Warisan Taipan",
     "karakter": {
-      "protagonis": "Rian (23 tahun, kaos oblong putih lusuh, celana pendek, sandal jepit)",
-      "antagonis": "Danu (30 tahun, kemeja rapi mengkilap, jam tangan emas kw, pamer kunci mobil cicilan)"
+      "protagonis": "Mang Joko, penjual bakso gerobak lusuh yang sebenarnya pemilik utama korporasi kuliner multinasional Jayantara Group.",
+      "antagonis": "Reno, manajer arogan dari restoran bintang lima di seberang jalan bersama kekasihnya yang gemar pamer kekayaan."
     },
-    "situasi_penghinaan": "Danu menyindir Rian yang cuma makan nasi setengah sama orek tempe, bilang anak muda sekarang malas dan tidak punya masa depan.",
-    "plot_twist": "Pas mau bayar, kasir bilang total 15 ribu. Rian buka m-banking BCA Prioritas untuk scan QRIS, saldo terlihat 85.420.000.000 rupiah. Rian sekalian bayarin semua orang di warteg.",
-    "ending": "Danu melotot tersedak es teh, langsung buru-buru menyembunyikan kunci mobilnya ke dalam kantong."
+    "situasi_penghinaan": "Reno menendang panci kuah bakso Mang Joko hingga tumpah karena dianggap merusak pemandangan tamunya, lalu melemparkan beberapa lembar uang receh ke muka Mang Joko sambil memakinya sebagai sampah masyarakat yang selamanya hanya akan berkutat dengan bau daging busuk.",
+    "plot_twist": "Iring-iringan mobil Rolls-Royce tiba dan puluhan pengawal berjas hitam memberi hormat kepada Mang Joko; sang CEO Jayantara Group menyerahkan dokumen kepemilikan gedung yang membuktikan Mang Joko baru saja membeli seluruh kawasan komersial termasuk restoran tempat Reno bekerja secara tunai seharga 500 miliar rupiah demi riset bumbu resep rahasia kakeknya.",
+    "ending": "Mang Joko memecat Reno seketika dan memasukkannya ke daftar hitam industri perhotelan nasional, sementara gerobak bakso sederhananya kini menjadi lokasi eksklusif yang hanya bisa dipesan oleh pejabat dan konglomerat dunia."
   },
   "naskah": {
-    "hook_awal": "Makan di warteg nasi tempe orek, tapi pas buka m-banking saldonya bikin kasir gemetar!",
-    "naskah_voiceover_lengkap": "Anak muda sekarang gayanya doang elit, tapi makan di warteg cuma kuat beli tempe orek! Gaji UMR ya mas? Sini saya traktir es teh biar nggak melas! Rian cuma tersenyum tipis sambil mengunyah kerupuk. Mbak, total semuanya berapa ya sama punya mas yang di sebelah? Lima belas ribu mas... Pas scan QRIS, layar HP Rian menyala. Saldo rekening utama: delapan puluh lima miliar rupiah. Mbak, kembaliannya ambil aja, sama tolong bungkusin 50 porsi buat warga sekitar ya. Pria yang tadi pamer mendadak pucat dan tersedak es tehnya. Jangan pernah nilai isi dompet seseorang dari sandal jepit yang dia pakai! Tulis di komentar: LANJUT PART 2!",
+    "hook_awal": "Panci bakso ditendang dan dihina gembel, pria lusuh ini ternyata pemilik seluruh kawasan komersial seharga 500 miliar!",
+    "naskah_voiceover_lengkap": "Hanya karena dianggap merusak pemandangan restoran mewah, Reno menendang panci kuah Mang Joko hingga tumpah berserakan. Lembaran receh dilempar tepat ke wajah sang pedagang tua, disertai makian bahwa ia hanyalah sampah yang selamanya berbau daging busuk. Namun, Mang Joko hanya tersenyum tenang. Tiba-tiba, suara deru mesin membungkam jalanan saat iring-iringan Rolls-Royce berhenti mendadak. Puluhan pria berjas hitam membungkuk hormat menyambut sang konglomerat sejati. CEO Jayantara Group menyerahkan map merah berisi sertifikat pembelian tunai seluruh kawasan komersial termasuk restoran tempat Reno bekerja senilai 500 miliar rupiah, yang dibeli hanya demi riset bumbu rahasia warisan sang kakek. Tanpa ragu, Mang Joko memecat Reno dan mem-blacklist namanya selamanya. Kini, gerobak lusuh itu menjadi tempat paling prestisius di negeri ini, yang hanya bisa dinikmati para pejabat dan taipan dunia.",
     "timeline": [
       {
         "detik": "00:00-00:06",
-        "dialog_narasi": "Anak muda sekarang gayanya doang elit, tapi makan di warteg cuma kuat beli tempe orek! Gaji UMR ya mas?",
-        "visual_aksi": "Pria berjas rapi menatap remeh ke arah Rian yang berbaju oblong",
-        "teks_layar": "CUMA KUAT BELI TEMPE OREK?!"
+        "dialog_narasi": "\"Sampah kayak lo bikin resto gue bau busuk!\"",
+        "visual_aksi": "Close up kaki Reno berbalut sepatu pantofel mahal menendang panci kuah bakso hingga tumpah membakar aspal. Kuah panas mengepul dramatis.",
+        "teks_layar": "JANGAN MENILAI ORANG DARI LUARNYA!"
       },
       {
         "detik": "00:06-00:15",
-        "dialog_narasi": "Sini saya traktir es teh biar nggak melas! Rian cuma tersenyum tipis sambil mengunyah kerupuk.",
-        "visual_aksi": "Rian tetap santai menyuap nasi tanpa terpancing emosi",
-        "teks_layar": "SINI SAYA TRAKTIR!"
+        "dialog_narasi": "\"Nih receh buat ganti gerobak rongsok lo! Pergi dari sini sebelum gue panggil keamanan!\"",
+        "visual_aksi": "Reno melempar segepok uang receh ke muka Mang Joko di depan pacarnya yang tertawa mencibir sembari merekam dengan ponsel mewah.",
+        "teks_layar": "DIHINA DI DEPAN RESTORAN BINTANG LIMA"
       },
       {
-        "detik": "00:15-00:28",
-        "dialog_narasi": "Mbak, total semuanya berapa ya sama punya mas yang di sebelah? Lima belas ribu mas...",
-        "visual_aksi": "Rian mengeluarkan ponsel titanium hitam dan membuka aplikasi mobile banking",
-        "teks_layar": "TOTAL LIMA BELAS RIBU"
+        "detik": "00:15-00:23",
+        "dialog_narasi": "Mang Joko tidak melawan, ia hanya menatap tenang sambil memungut centong kayu tuanya.",
+        "visual_aksi": "Mang Joko jongkok dengan tatapan mata tajam nan berwibawa, mengambil centong kayu peninggalan kakeknya tanpa sedikit pun rasa takut.",
+        "teks_layar": "KETENANGAN SANG TAIPAN"
       },
       {
-        "detik": "00:28-00:42",
-        "dialog_narasi": "Pas scan QRIS, layar HP menyala. Saldo rekening utama: 85 miliar rupiah! Mbak, sekalian tolong bungkusin 50 porsi buat warga sekitar.",
-        "visual_aksi": "Close up layar HP menampilkan saldo fantastis 85 Miliar. Ibu warteg kaget melotot.",
-        "teks_layar": "SALDO: RP 85.420.000.000"
+        "detik": "00:23-00:35",
+        "dialog_narasi": "\"Tuan Besar Joko Jayantara! Maaf kami terlambat membawa dokumen transaksi Anda!\"",
+        "visual_aksi": "Iring-iringan empat Rolls-Royce Phantom hitam berhenti serempak. Puluhan pengawal berjas rapi membentuk barikade dan membungkuk 90 derajat ke arah Mang Joko.",
+        "teks_layar": "IRING-IRINGAN ROLLS-ROYCE TIBA"
       },
       {
-        "detik": "00:42-00:52",
-        "dialog_narasi": "Pria yang tadi pamer mendadak pucat pasi dan tersedak es tehnya, buru-buru menyembunyikan kunci mobilnya.",
-        "visual_aksi": "Danu batuk-batuk syok, tangannya gemetar menaruh gelas es teh",
-        "teks_layar": "LANGSUNG KERINGAT DINGIN!"
+        "detik": "00:35-00:47",
+        "dialog_narasi": "\"Kawasan ini dan restoran tempat Anda berdiri resmi dibeli Mang Joko seharga 500 miliar tunai hari ini.\"",
+        "visual_aksi": "CEO Jayantara Group menyodorkan map dokumen sertifikat. Reno terbelalak pucat, tubuhnya gemetar, ponsel pacarnya jatuh berkeping di aspal.",
+        "teks_layar": "DIBELI TUNAI RP 500 MILIAR!"
       },
       {
-        "detik": "00:52-00:60",
-        "dialog_narasi": "Jangan pernah nilai isi dompet seseorang dari sandal jepit yang dia pakai! Tulis di komentar: LANJUT PART 2!",
-        "visual_aksi": "Rian melangkah keluar santai dijemput mobil Alphard hitam",
-        "teks_layar": "KOMEN: LANJUT PART 2!"
+        "detik": "00:47-00:54",
+        "dialog_narasi": "\"Kamu... dipecat detik ini juga. Dan pastikan namanya masuk daftar hitam seluruh jaringan Jayantara.\"",
+        "visual_aksi": "Mang Joko berdiri tegak, menyeka cipratan kuah di bajunya lalu menunjuk Reno dengan dingin. Reno bersujud memohon ampun di depan gerobak.",
+        "teks_layar": "DIPECAT & BLACKLIST TOTAL!"
+      },
+      {
+        "detik": "00:54-01:00",
+        "dialog_narasi": "Kini, semangkuk bakso gerobak sederhana itu hanya bisa dipesan oleh pejabat dan miliarder dunia.",
+        "visual_aksi": "Mang Joko menyajikan mangkuk bakso baru kepada para diplomat asing yang duduk di kursi plastik gerobaknya dengan pengawalan ketat.",
+        "teks_layar": "SEMANGKUK BAKSO RATUSAN MILIAR"
       }
     ]
   },
   "visual_prompts": {
-    "character_consistency": "Rian: 24-year-old Asian man, humble casual t-shirt and shorts, calm smile. Danu: 30-year-old Asian man, sleek combed hair, sharp collared shirt, haughty expression.",
+    "character_consistency": "Mang Joko is an elderly, humble-looking Indonesian street food vendor with a calm, wise demeanor, wearing a simple faded shirt. Reno is an arrogant young restaurant owner in an expensive tailored suit and shiny dress shoes. The girlfriend is stylish, glamorous, holding a luxury smartphone. Bodyguards wear sharp black suits and sunglasses.",
     "shots": [
       {
         "shot": 1,
         "timecode": "00:00-00:06",
-        "prompt_en": "Vertical 9:16, low angle shot inside a vibrant Indonesian warteg street food stall. An arrogant well-dressed man pointing mocking finger at a humble young customer eating simple food. Cinematic dramatic lighting, hyper-realistic, 4k.",
-        "camera_motion": "Slow zoom in",
-        "sound_fx": "Street ambiance, arrogant chuckle"
+        "prompt_en": "Vertical 9:16 cinematic close-up shot of expensive polished leather shoes kicking a street food cart's metal broth pot, spilling steaming hot soup violently onto the asphalt, dramatic lighting, highly detailed, 4k, photorealistic.",
+        "camera_motion": "Low angle rapid push in on the kicking foot and splashing broth.",
+        "sound_fx": "Loud metallic crash, splashing boiling liquid, aggressive shouting."
       },
       {
         "shot": 2,
         "timecode": "00:06-00:15",
-        "prompt_en": "Vertical 9:16, medium shot of young humble Asian man in simple white shirt calmly smiling, holding food spoon, completely unfazed. Warm soft lighting, depth of field.",
-        "camera_motion": "Static focus",
-        "sound_fx": "Chewing sound, soft background clatter"
+        "prompt_en": "Vertical 9:16 cinematic medium shot of an arrogant man throwing coins directly at the face of an elderly street vendor in front of a luxury restaurant, a stylish woman beside him laughing while recording with a smartphone, tense atmosphere, photorealistic.",
+        "camera_motion": "Static medium shot with slight handheld shake for tension.",
+        "sound_fx": "Coins clinking and scattering, mocking laughter, smartphone camera click."
       },
       {
         "shot": 3,
-        "timecode": "00:15-00:28",
-        "prompt_en": "Vertical 9:16, close up of a luxury titanium smartphone in a casual hand scanning QR code at wooden counter. Screen glowing brightly.",
-        "camera_motion": "Tracking shot",
-        "sound_fx": "QR scan beep"
+        "timecode": "00:15-00:23",
+        "prompt_en": "Vertical 9:16 cinematic close-up shot of an elderly street vendor squatting down calmly, picking up an old wooden ladle, his eyes sharp, wise, and filled with quiet authority, dramatic shadows, photorealistic.",
+        "camera_motion": "Slow motion push in on the vendor's intense and calm eyes.",
+        "sound_fx": "Subtle deep bass drop, wind blowing, quiet wood scraping sound."
       },
       {
         "shot": 4,
-        "timecode": "00:28-00:42",
-        "prompt_en": "Vertical 9:16, extreme macro close up of banking app screen showing astronomical balance 'Rp 85,420,000,000'. High-tech screen reflection in stunned female cashier's eyes.",
-        "camera_motion": "Crash zoom",
-        "sound_fx": "Dramatic bass drop horn"
+        "timecode": "00:23-00:35",
+        "prompt_en": "Vertical 9:16 cinematic wide shot of a convoy of four black Rolls-Royce Phantom cars stopping abruptly in front of a street food cart, dozens of bodyguards in sharp black suits stepping out and bowing 90 degrees in unison, cinematic lighting.",
+        "camera_motion": "Wide panning shot tracking the luxury cars arriving to a sudden halt.",
+        "sound_fx": "Screeching tires, heavy car doors closing, synchronized footsteps of guards."
       },
       {
         "shot": 5,
-        "timecode": "00:42-00:52",
-        "prompt_en": "Vertical 9:16, wide angle of arrogant man choking on his iced tea, eyes wide in absolute shock, trembling hands hiding car keys on wooden table.",
-        "camera_motion": "Slight shake",
-        "sound_fx": "Choking cough, glass thud"
+        "timecode": "00:35-00:47",
+        "prompt_en": "Vertical 9:16 cinematic medium shot of a terrified man in a suit staring in pale shock and trembling, holding a broken luxury smartphone on the ground, a corporate CEO handing him property deed documents, bright daylight, photorealistic.",
+        "camera_motion": "Rapid zoom-in on the terrified man's pale, sweaty face.",
+        "sound_fx": "Glass shattering on asphalt, rustling paper documents, ringing ears sound effect."
       },
       {
         "shot": 6,
-        "timecode": "00:52-00:60",
-        "prompt_en": "Vertical 9:16, cinematic outdoor shot of the young humble man stepping into a luxury black executive van parked outside humble street stall. Epic sunset rim lighting.",
-        "camera_motion": "Slow dolly out",
-        "sound_fx": "Car door slide, triumphant rising strings"
+        "timecode": "00:47-00:54",
+        "prompt_en": "Vertical 9:16 cinematic medium shot of an elderly vendor standing tall and straight, pointing a cold finger forward, while the arrogant man in a suit drops to his knees begging for mercy on the street, dramatic lighting, photorealistic.",
+        "camera_motion": "Slow tilt down from the vendor's cold face to the begging man on the ground.",
+        "sound_fx": "Dramatic orchestral swell, heavy thud of knees hitting the ground, muffled weeping."
       }
     ]
   },
   "distribusi": {
-    "teks_thumbnail": "SALDO 85 MILIAR DI WARTEG!",
-    "caption_postingan": "Makanya mas, jangan suka meremehkan orang dari penampilannya! Siapa sangka yang makan tempe orek ternyata pemilik kawasan ruko 😱 Komen 'LANJUT' buat Part 2!",
+    "teks_thumbnail": "DIUSIR JUALAN BAKSO, TERNYATA ANAK TERSAYANG TAIPAN KAYA RAYA?!",
+    "caption_postingan": "Gila sih ini! Tukang bakso keliling dihina habis-habisan sama orang kaya, gak disangka mangkok bakso warisannya malah bongkar identitas aslinya yang bikin semua orang langsung sujud! 😱🍜 Siapa yang udah nonton episode ini? Bikin emosi sekaligus puas banget! Tonton kelanjutannya di bio ya! 👇✨ #DramaSeries #fyp",
     "hashtags": [
-      "#ceritahidup",
-      "#sultanmenyamar",
-      "#drama",
-      "#reelsdrama",
-      "#povwarteg",
-      "#viraltiktok",
-      "#kisahnyata",
-      "#karma"
+      "#SemangkukBaksoWarisanTaipan",
+      "#DrakorLokal",
+      "#DramaIndonesia",
+      "#ShortMovie",
+      "#TrendingDrama",
+      "#RekomendasiDrama",
+      "#CeritaViral",
+      "#AnakTaipan",
+      "#DramaTrending",
+      "#FypIndonesia"
     ]
   }
 }
