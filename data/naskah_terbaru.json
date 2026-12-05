@@ -1,127 +1,121 @@
 {
-  "tanggal": "2026-12-05",
-  "jam": "15:37 WIB",
+  "tanggal": "2026-12-06",
+  "jam": "01:39 WIB",
   "mode": "AI Live Generation (Gemini)",
   "kategori": "Tukang Bakso Kaki Lima Sultan",
   "ide": {
-    "judul": "Semangkuk Bakso Warisan Taipan",
+    "judul": "Bakso Urat Berlian",
     "karakter": {
-      "protagonis": "Mang Joko, penjual bakso gerobak lusuh yang sebenarnya pemilik utama korporasi kuliner multinasional Jayantara Group.",
-      "antagonis": "Reno, manajer arogan dari restoran bintang lima di seberang jalan bersama kekasihnya yang gemar pamer kekayaan."
+      "protagonis": "Mang Budi (Tukang bakso keliling sederhana yang sering diusir satpam)",
+      "antagonis": "Doni (Manajer sombong yang selalu menghina pedagang kecil di kawasan perkantoran)"
     },
-    "situasi_penghinaan": "Reno menendang panci kuah bakso Mang Joko hingga tumpah karena dianggap merusak pemandangan tamunya, lalu melemparkan beberapa lembar uang receh ke muka Mang Joko sambil memakinya sebagai sampah masyarakat yang selamanya hanya akan berkutat dengan bau daging busuk.",
-    "plot_twist": "Iring-iringan mobil Rolls-Royce tiba dan puluhan pengawal berjas hitam memberi hormat kepada Mang Joko; sang CEO Jayantara Group menyerahkan dokumen kepemilikan gedung yang membuktikan Mang Joko baru saja membeli seluruh kawasan komersial termasuk restoran tempat Reno bekerja secara tunai seharga 500 miliar rupiah demi riset bumbu resep rahasia kakeknya.",
-    "ending": "Mang Joko memecat Reno seketika dan memasukkannya ke daftar hitam industri perhotelan nasional, sementara gerobak bakso sederhananya kini menjadi lokasi eksklusif yang hanya bisa dipesan oleh pejabat dan konglomerat dunia."
+    "situasi_penghinaan": "Doni menumpahkan mangkok bakso Mang Budi karena dianggap mengotori trotoar mewah, lalu menghinanya sebagai orang miskin yang tidak punya harga diri.",
+    "plot_twist": "Saat Doni mengadakan jamuan bisnis penting di restoran bintang lima untuk klien asing, terungkap bahwa pemilik gedung tempat restoran itu bernaung sekaligus investor utama klien tersebut adalah Mang Budi.",
+    "ending": "Doni dipecat seketika dan bersujud meminta maaf, namun Mang Budi hanya tersenyum tenang sambil berkata bahwa kesombongan tidak akan pernah bisa membeli rasa bakso buatannya."
   },
   "naskah": {
-    "hook_awal": "Panci bakso ditendang dan dihina gembel, pria lusuh ini ternyata pemilik seluruh kawasan komersial seharga 500 miliar!",
-    "naskah_voiceover_lengkap": "Hanya karena dianggap merusak pemandangan restoran mewah, Reno menendang panci kuah Mang Joko hingga tumpah berserakan. Lembaran receh dilempar tepat ke wajah sang pedagang tua, disertai makian bahwa ia hanyalah sampah yang selamanya berbau daging busuk. Namun, Mang Joko hanya tersenyum tenang. Tiba-tiba, suara deru mesin membungkam jalanan saat iring-iringan Rolls-Royce berhenti mendadak. Puluhan pria berjas hitam membungkuk hormat menyambut sang konglomerat sejati. CEO Jayantara Group menyerahkan map merah berisi sertifikat pembelian tunai seluruh kawasan komersial termasuk restoran tempat Reno bekerja senilai 500 miliar rupiah, yang dibeli hanya demi riset bumbu rahasia warisan sang kakek. Tanpa ragu, Mang Joko memecat Reno dan mem-blacklist namanya selamanya. Kini, gerobak lusuh itu menjadi tempat paling prestisius di negeri ini, yang hanya bisa dinikmati para pejabat dan taipan dunia.",
+    "hook_awal": "Menghina pedagang kecil di trotoar, manajer sombong ini tidak tahu kalau yang dihina adalah pemilik gedung tempatnya bekerja!",
+    "naskah_voiceover_lengkap": "Mang Budi cuma pedagang bakso keliling biasa. Sering diusir, bahkan ditumpahkan dagangannya oleh Doni, manajer sombong di kawasan perkantoran mewah. Doni bilang Mang Budi cuma orang miskin tanpa harga diri. Singkat cerita, ada jamuan bisnis penting di restoran bintang lima. Doni kaget bukan kepalang saat investor utama sekaligus pemilik gedung datang. Ternyata, dia adalah Mang Budi! Seketika Doni dipecat dan bersujud minta maaf. Mang Budi cuma tersenyum tenang dan berkata, 'Kesombonganmu tidak akan pernah bisa membeli rasa bakso buatanku.'",
     "timeline": [
       {
         "detik": "00:00-00:06",
-        "dialog_narasi": "\"Sampah kayak lo bikin resto gue bau busuk!\"",
-        "visual_aksi": "Close up kaki Reno berbalut sepatu pantofel mahal menendang panci kuah bakso hingga tumpah membakar aspal. Kuah panas mengepul dramatis.",
-        "teks_layar": "JANGAN MENILAI ORANG DARI LUARNYA!"
+        "dialog_narasi": "Mang Budi cuma pedagang bakso keliling sederhana.",
+        "visual_aksi": "Mang Budi mendorong gerobaknya di trotoar kawasan perkantoran mewah dengan senyum ramah.",
+        "teks_layar": "PEDAGANG KAKI LIMA VS MANAJER SOMBONG"
       },
       {
         "detik": "00:06-00:15",
-        "dialog_narasi": "\"Nih receh buat ganti gerobak rongsok lo! Pergi dari sini sebelum gue panggil keamanan!\"",
-        "visual_aksi": "Reno melempar segepok uang receh ke muka Mang Joko di depan pacarnya yang tertawa mencibir sembari merekam dengan ponsel mewah.",
-        "teks_layar": "DIHINA DI DEPAN RESTORAN BINTANG LIMA"
+        "dialog_narasi": "Sering diusir, bahkan dagangannya ditumpahkan oleh Doni, manajer yang merasa paling berkuasa.",
+        "visual_aksi": "Doni dengan setelan jas rapi sengaja menyenggol mangkuk bakso Mang Budi hingga tumpah ke lantai, lalu menatapnya meremehkan.",
+        "teks_layar": "Dihina & Ditumpahkan!"
       },
       {
-        "detik": "00:15-00:23",
-        "dialog_narasi": "Mang Joko tidak melawan, ia hanya menatap tenang sambil memungut centong kayu tuanya.",
-        "visual_aksi": "Mang Joko jongkok dengan tatapan mata tajam nan berwibawa, mengambil centong kayu peninggalan kakeknya tanpa sedikit pun rasa takut.",
-        "teks_layar": "KETENANGAN SANG TAIPAN"
+        "detik": "00:15-00:25",
+        "dialog_narasi": "Doni menghinanya habis-habisan, menganggap orang miskin tidak punya harga diri.",
+        "visual_aksi": "Doni menunjuk-nunjuk wajah Mang Budi, sementara Mang Budi hanya menunduk mengusap dada.",
+        "teks_layar": "\"Kamu cuma orang miskin!\""
       },
       {
-        "detik": "00:23-00:35",
-        "dialog_narasi": "\"Tuan Besar Joko Jayantara! Maaf kami terlambat membawa dokumen transaksi Anda!\"",
-        "visual_aksi": "Iring-iringan empat Rolls-Royce Phantom hitam berhenti serempak. Puluhan pengawal berjas rapi membentuk barikade dan membungkuk 90 derajat ke arah Mang Joko.",
-        "teks_layar": "IRING-IRINGAN ROLLS-ROYCE TIBA"
+        "detik": "00:25-00:38",
+        "dialog_narasi": "Hari berganti. Doni mengadakan jamuan bisnis penting dengan klien asing di restoran bintang lima.",
+        "visual_aksi": "Doni membungkuk hormat menyambut klien asing di restoran mewah berkelas tinggi.",
+        "teks_layar": "Jamuan Bisnis Mewah"
       },
       {
-        "detik": "00:35-00:47",
-        "dialog_narasi": "\"Kawasan ini dan restoran tempat Anda berdiri resmi dibeli Mang Joko seharga 500 miliar tunai hari ini.\"",
-        "visual_aksi": "CEO Jayantara Group menyodorkan map dokumen sertifikat. Reno terbelalak pucat, tubuhnya gemetar, ponsel pacarnya jatuh berkeping di aspal.",
-        "teks_layar": "DIBELI TUNAI RP 500 MILIAR!"
+        "detik": "00:38-00:48",
+        "dialog_narasi": "Tiba-tiba, sosok yang ditunggu datang. Betapa terkejutnya Doni saat tahu siapa tamu agung itu.",
+        "visual_aksi": "Mang Budi masuk mengenakan jas rapi didampingi asisten, berjalan menuju meja Doni. Doni pucat pasi melihatnya.",
+        "teks_layar": "PLOT TWIST!"
       },
       {
-        "detik": "00:47-00:54",
-        "dialog_narasi": "\"Kamu... dipecat detik ini juga. Dan pastikan namanya masuk daftar hitam seluruh jaringan Jayantara.\"",
-        "visual_aksi": "Mang Joko berdiri tegak, menyeka cipratan kuah di bajunya lalu menunjuk Reno dengan dingin. Reno bersujud memohon ampun di depan gerobak.",
-        "teks_layar": "DIPECAT & BLACKLIST TOTAL!"
-      },
-      {
-        "detik": "00:54-01:00",
-        "dialog_narasi": "Kini, semangkuk bakso gerobak sederhana itu hanya bisa dipesan oleh pejabat dan miliarder dunia.",
-        "visual_aksi": "Mang Joko menyajikan mangkuk bakso baru kepada para diplomat asing yang duduk di kursi plastik gerobaknya dengan pengawalan ketat.",
-        "teks_layar": "SEMANGKUK BAKSO RATUSAN MILIAR"
+        "detik": "00:48-00:60",
+        "dialog_narasi": "Mang Budi adalah pemilik gedung dan investor utama klien tersebut. Doni dipecat seketika dan bersujud, namun Mang Budi hanya berkata: Kesombongan tidak akan pernah bisa membeli rasa bakso buatanku.",
+        "visual_aksi": "Doni bersujud di kaki Mang Budi. Mang Budi menepuk pundak Doni pelan, tersenyum, lalu berlalu.",
+        "teks_layar": "Karma Instan! The Real Boss."
       }
     ]
   },
   "visual_prompts": {
-    "character_consistency": "Mang Joko is an elderly, humble-looking Indonesian street food vendor with a calm, wise demeanor, wearing a simple faded shirt. Reno is an arrogant young restaurant owner in an expensive tailored suit and shiny dress shoes. The girlfriend is stylish, glamorous, holding a luxury smartphone. Bodyguards wear sharp black suits and sunglasses.",
+    "character_consistency": "Mang Budi is an Indonesian man in his late 40s with weathered warm features, short salt-and-pepper hair, initially wearing a faded apron over a humble t-shirt and trousers, later wearing an exquisite tailored charcoal-grey Italian three-piece suit. Doni is an Indonesian man in his early 30s, slicked-back black hair, arrogant demeanor, wearing a navy slim-fit corporate business suit.",
     "shots": [
       {
         "shot": 1,
         "timecode": "00:00-00:06",
-        "prompt_en": "Vertical 9:16 cinematic close-up shot of expensive polished leather shoes kicking a street food cart's metal broth pot, spilling steaming hot soup violently onto the asphalt, dramatic lighting, highly detailed, 4k, photorealistic.",
-        "camera_motion": "Low angle rapid push in on the kicking foot and splashing broth.",
-        "sound_fx": "Loud metallic crash, splashing boiling liquid, aggressive shouting."
+        "prompt_en": "Vertical 9:16 video. Mang Budi, a humble Indonesian middle-aged street vendor with a warm smile, pushes a traditional wooden bakso cart along a modern sidewalk in front of luxurious glass skyscrapers. Bright morning sunlight, bustling city background, photorealistic, cinematic lighting, shallow depth of field.",
+        "camera_motion": "Smooth forward tracking shot leading the subject at eye level",
+        "sound_fx": "Ambient city traffic, soft clinking of noodle cart bowls, gentle footsteps"
       },
       {
         "shot": 2,
         "timecode": "00:06-00:15",
-        "prompt_en": "Vertical 9:16 cinematic medium shot of an arrogant man throwing coins directly at the face of an elderly street vendor in front of a luxury restaurant, a stylish woman beside him laughing while recording with a smartphone, tense atmosphere, photorealistic.",
-        "camera_motion": "Static medium shot with slight handheld shake for tension.",
-        "sound_fx": "Coins clinking and scattering, mocking laughter, smartphone camera click."
+        "prompt_en": "Vertical 9:16 video. Doni, an arrogant young manager in a sleek navy suit, deliberately bumps into a steaming porcelain bowl of meatball soup held by Mang Budi. The hot soup spills dramatically across the pavement in slow motion. Doni sneers with a smug, contemptuous smirk while crossing his arms, photorealistic, cinematic drama.",
+        "camera_motion": "Low-angle dramatic slow dolly push towards the spilled soup and arrogant face",
+        "sound_fx": "Harsh ceramic shattering, splash of hot liquid, sudden tense dramatic drone"
       },
       {
         "shot": 3,
-        "timecode": "00:15-00:23",
-        "prompt_en": "Vertical 9:16 cinematic close-up shot of an elderly street vendor squatting down calmly, picking up an old wooden ladle, his eyes sharp, wise, and filled with quiet authority, dramatic shadows, photorealistic.",
-        "camera_motion": "Slow motion push in on the vendor's intense and calm eyes.",
-        "sound_fx": "Subtle deep bass drop, wind blowing, quiet wood scraping sound."
+        "timecode": "00:15-00:25",
+        "prompt_en": "Vertical 9:16 video. Medium close-up of Doni aggressively pointing his index finger right in Mang Budi's face, scolding him arrogantly on the sidewalk. Mang Budi bows his head humbly, patiently holding his hand over his chest with dignity. High-contrast midday lighting, emotive cinematic realism.",
+        "camera_motion": "Subtle handheld camera shake emphasizing emotional tension",
+        "sound_fx": "Muffled harsh shouting tone, melancholic cello tone"
       },
       {
         "shot": 4,
-        "timecode": "00:23-00:35",
-        "prompt_en": "Vertical 9:16 cinematic wide shot of a convoy of four black Rolls-Royce Phantom cars stopping abruptly in front of a street food cart, dozens of bodyguards in sharp black suits stepping out and bowing 90 degrees in unison, cinematic lighting.",
-        "camera_motion": "Wide panning shot tracking the luxury cars arriving to a sudden halt.",
-        "sound_fx": "Screeching tires, heavy car doors closing, synchronized footsteps of guards."
+        "timecode": "00:25-00:38",
+        "prompt_en": "Vertical 9:16 video. Interior of a luxurious five-star restaurant at evening. Golden chandeliers, plush dining tables. Doni, wearing his navy suit, bows obsequiously and smiles nervously as he shakes hands with a Caucasian foreign executive client seated at a banquet table, elegant fine dining atmosphere.",
+        "camera_motion": "Slow orbit shot gliding around the opulent dining table",
+        "sound_fx": "Soft ambient classical piano, murmurs of elite diners, champagne glasses clinking"
       },
       {
         "shot": 5,
-        "timecode": "00:35-00:47",
-        "prompt_en": "Vertical 9:16 cinematic medium shot of a terrified man in a suit staring in pale shock and trembling, holding a broken luxury smartphone on the ground, a corporate CEO handing him property deed documents, bright daylight, photorealistic.",
-        "camera_motion": "Rapid zoom-in on the terrified man's pale, sweaty face.",
-        "sound_fx": "Glass shattering on asphalt, rustling paper documents, ringing ears sound effect."
+        "timecode": "00:38-00:48",
+        "prompt_en": "Vertical 9:16 video. Mang Budi enters the luxury restaurant transformed, wearing an impeccably tailored charcoal-grey Italian suit and polished shoes, flanked by professional bodyguards and an executive assistant. Doni's face turns pale white, jaw dropping in absolute shock and horror, cinematic reveal lighting.",
+        "camera_motion": "Dramatic whip-pan from Mang Budi's confident stride to Doni's terrified face with slow zoom-in",
+        "sound_fx": "Deep orchestral bass drop, silence of conversation, rhythmic heavy leather shoe steps"
       },
       {
         "shot": 6,
-        "timecode": "00:47-00:54",
-        "prompt_en": "Vertical 9:16 cinematic medium shot of an elderly vendor standing tall and straight, pointing a cold finger forward, while the arrogant man in a suit drops to his knees begging for mercy on the street, dramatic lighting, photorealistic.",
-        "camera_motion": "Slow tilt down from the vendor's cold face to the begging man on the ground.",
-        "sound_fx": "Dramatic orchestral swell, heavy thud of knees hitting the ground, muffled weeping."
+        "timecode": "00:48-00:60",
+        "prompt_en": "Vertical 9:16 video. Doni is on his knees, weeping and bowing in desperation on the polished marble floor at Mang Budi's feet. Mang Budi gently pats Doni's shoulder with a calm, stoic smile, turns around elegantly, and walks away into the golden light of the restaurant entrance, cinematic, emotional climax.",
+        "camera_motion": "High-angle tilting down to Doni kneeling, pulling back slowly to follow Mang Budi walking away",
+        "sound_fx": "Sobbing whimper, quiet resolving violin melody, fading reverberant footsteps"
       }
     ]
   },
   "distribusi": {
-    "teks_thumbnail": "DIUSIR JUALAN BAKSO, TERNYATA ANAK TERSAYANG TAIPAN KAYA RAYA?!",
-    "caption_postingan": "Gila sih ini! Tukang bakso keliling dihina habis-habisan sama orang kaya, gak disangka mangkok bakso warisannya malah bongkar identitas aslinya yang bikin semua orang langsung sujud! 😱🍜 Siapa yang udah nonton episode ini? Bikin emosi sekaligus puas banget! Tonton kelanjutannya di bio ya! 👇✨ #DramaSeries #fyp",
+    "teks_thumbnail": "BAKSO BERURIAT BERLIAN! 💎 ORANG KAYA MENDADAK JADI MISKIN?!",
+    "caption_postingan": "Gara-gara semangkuk bakso urat berlian, nasib keluarga ini langsung jungkir balik! 😱 Dari yang tadinya sombong minta ampun, sekarang malah nyesel 7 turunan. Emang karma itu nyata ya, guys! Nonton selengkapnya di akun ini. Jangan lupa like & share! 👇✨ #DramaIndonesia #BaksoUratBerlian",
     "hashtags": [
-      "#SemangkukBaksoWarisanTaipan",
-      "#DrakorLokal",
-      "#DramaIndonesia",
-      "#ShortMovie",
-      "#TrendingDrama",
-      "#RekomendasiDrama",
-      "#CeritaViral",
-      "#AnakTaipan",
-      "#DramaTrending",
-      "#FypIndonesia"
+      "BaksoUratBerlian",
+      "DramaIndonesia",
+      "ShortsDrama",
+      "DramaViral",
+      "FypTikTok",
+      "DramaTrending",
+      "CeritaRakyat",
+      "Karma",
+      "DramaSeru",
+      "NontonDrama"
     ]
   }
 }

@@ -1,0 +1,121 @@
+{
+  "tanggal": "2026-12-06",
+  "jam": "01:39 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "Tukang Bakso Kaki Lima Sultan",
+  "ide": {
+    "judul": "Bakso Urat Berlian",
+    "karakter": {
+      "protagonis": "Mang Budi (Tukang bakso keliling sederhana yang sering diusir satpam)",
+      "antagonis": "Doni (Manajer sombong yang selalu menghina pedagang kecil di kawasan perkantoran)"
+    },
+    "situasi_penghinaan": "Doni menumpahkan mangkok bakso Mang Budi karena dianggap mengotori trotoar mewah, lalu menghinanya sebagai orang miskin yang tidak punya harga diri.",
+    "plot_twist": "Saat Doni mengadakan jamuan bisnis penting di restoran bintang lima untuk klien asing, terungkap bahwa pemilik gedung tempat restoran itu bernaung sekaligus investor utama klien tersebut adalah Mang Budi.",
+    "ending": "Doni dipecat seketika dan bersujud meminta maaf, namun Mang Budi hanya tersenyum tenang sambil berkata bahwa kesombongan tidak akan pernah bisa membeli rasa bakso buatannya."
+  },
+  "naskah": {
+    "hook_awal": "Menghina pedagang kecil di trotoar, manajer sombong ini tidak tahu kalau yang dihina adalah pemilik gedung tempatnya bekerja!",
+    "naskah_voiceover_lengkap": "Mang Budi cuma pedagang bakso keliling biasa. Sering diusir, bahkan ditumpahkan dagangannya oleh Doni, manajer sombong di kawasan perkantoran mewah. Doni bilang Mang Budi cuma orang miskin tanpa harga diri. Singkat cerita, ada jamuan bisnis penting di restoran bintang lima. Doni kaget bukan kepalang saat investor utama sekaligus pemilik gedung datang. Ternyata, dia adalah Mang Budi! Seketika Doni dipecat dan bersujud minta maaf. Mang Budi cuma tersenyum tenang dan berkata, 'Kesombonganmu tidak akan pernah bisa membeli rasa bakso buatanku.'",
+    "timeline": [
+      {
+        "detik": "00:00-00:06",
+        "dialog_narasi": "Mang Budi cuma pedagang bakso keliling sederhana.",
+        "visual_aksi": "Mang Budi mendorong gerobaknya di trotoar kawasan perkantoran mewah dengan senyum ramah.",
+        "teks_layar": "PEDAGANG KAKI LIMA VS MANAJER SOMBONG"
+      },
+      {
+        "detik": "00:06-00:15",
+        "dialog_narasi": "Sering diusir, bahkan dagangannya ditumpahkan oleh Doni, manajer yang merasa paling berkuasa.",
+        "visual_aksi": "Doni dengan setelan jas rapi sengaja menyenggol mangkuk bakso Mang Budi hingga tumpah ke lantai, lalu menatapnya meremehkan.",
+        "teks_layar": "Dihina & Ditumpahkan!"
+      },
+      {
+        "detik": "00:15-00:25",
+        "dialog_narasi": "Doni menghinanya habis-habisan, menganggap orang miskin tidak punya harga diri.",
+        "visual_aksi": "Doni menunjuk-nunjuk wajah Mang Budi, sementara Mang Budi hanya menunduk mengusap dada.",
+        "teks_layar": "\"Kamu cuma orang miskin!\""
+      },
+      {
+        "detik": "00:25-00:38",
+        "dialog_narasi": "Hari berganti. Doni mengadakan jamuan bisnis penting dengan klien asing di restoran bintang lima.",
+        "visual_aksi": "Doni membungkuk hormat menyambut klien asing di restoran mewah berkelas tinggi.",
+        "teks_layar": "Jamuan Bisnis Mewah"
+      },
+      {
+        "detik": "00:38-00:48",
+        "dialog_narasi": "Tiba-tiba, sosok yang ditunggu datang. Betapa terkejutnya Doni saat tahu siapa tamu agung itu.",
+        "visual_aksi": "Mang Budi masuk mengenakan jas rapi didampingi asisten, berjalan menuju meja Doni. Doni pucat pasi melihatnya.",
+        "teks_layar": "PLOT TWIST!"
+      },
+      {
+        "detik": "00:48-00:60",
+        "dialog_narasi": "Mang Budi adalah pemilik gedung dan investor utama klien tersebut. Doni dipecat seketika dan bersujud, namun Mang Budi hanya berkata: Kesombongan tidak akan pernah bisa membeli rasa bakso buatanku.",
+        "visual_aksi": "Doni bersujud di kaki Mang Budi. Mang Budi menepuk pundak Doni pelan, tersenyum, lalu berlalu.",
+        "teks_layar": "Karma Instan! The Real Boss."
+      }
+    ]
+  },
+  "visual_prompts": {
+    "character_consistency": "Mang Budi is an Indonesian man in his late 40s with weathered warm features, short salt-and-pepper hair, initially wearing a faded apron over a humble t-shirt and trousers, later wearing an exquisite tailored charcoal-grey Italian three-piece suit. Doni is an Indonesian man in his early 30s, slicked-back black hair, arrogant demeanor, wearing a navy slim-fit corporate business suit.",
+    "shots": [
+      {
+        "shot": 1,
+        "timecode": "00:00-00:06",
+        "prompt_en": "Vertical 9:16 video. Mang Budi, a humble Indonesian middle-aged street vendor with a warm smile, pushes a traditional wooden bakso cart along a modern sidewalk in front of luxurious glass skyscrapers. Bright morning sunlight, bustling city background, photorealistic, cinematic lighting, shallow depth of field.",
+        "camera_motion": "Smooth forward tracking shot leading the subject at eye level",
+        "sound_fx": "Ambient city traffic, soft clinking of noodle cart bowls, gentle footsteps"
+      },
+      {
+        "shot": 2,
+        "timecode": "00:06-00:15",
+        "prompt_en": "Vertical 9:16 video. Doni, an arrogant young manager in a sleek navy suit, deliberately bumps into a steaming porcelain bowl of meatball soup held by Mang Budi. The hot soup spills dramatically across the pavement in slow motion. Doni sneers with a smug, contemptuous smirk while crossing his arms, photorealistic, cinematic drama.",
+        "camera_motion": "Low-angle dramatic slow dolly push towards the spilled soup and arrogant face",
+        "sound_fx": "Harsh ceramic shattering, splash of hot liquid, sudden tense dramatic drone"
+      },
+      {
+        "shot": 3,
+        "timecode": "00:15-00:25",
+        "prompt_en": "Vertical 9:16 video. Medium close-up of Doni aggressively pointing his index finger right in Mang Budi's face, scolding him arrogantly on the sidewalk. Mang Budi bows his head humbly, patiently holding his hand over his chest with dignity. High-contrast midday lighting, emotive cinematic realism.",
+        "camera_motion": "Subtle handheld camera shake emphasizing emotional tension",
+        "sound_fx": "Muffled harsh shouting tone, melancholic cello tone"
+      },
+      {
+        "shot": 4,
+        "timecode": "00:25-00:38",
+        "prompt_en": "Vertical 9:16 video. Interior of a luxurious five-star restaurant at evening. Golden chandeliers, plush dining tables. Doni, wearing his navy suit, bows obsequiously and smiles nervously as he shakes hands with a Caucasian foreign executive client seated at a banquet table, elegant fine dining atmosphere.",
+        "camera_motion": "Slow orbit shot gliding around the opulent dining table",
+        "sound_fx": "Soft ambient classical piano, murmurs of elite diners, champagne glasses clinking"
+      },
+      {
+        "shot": 5,
+        "timecode": "00:38-00:48",
+        "prompt_en": "Vertical 9:16 video. Mang Budi enters the luxury restaurant transformed, wearing an impeccably tailored charcoal-grey Italian suit and polished shoes, flanked by professional bodyguards and an executive assistant. Doni's face turns pale white, jaw dropping in absolute shock and horror, cinematic reveal lighting.",
+        "camera_motion": "Dramatic whip-pan from Mang Budi's confident stride to Doni's terrified face with slow zoom-in",
+        "sound_fx": "Deep orchestral bass drop, silence of conversation, rhythmic heavy leather shoe steps"
+      },
+      {
+        "shot": 6,
+        "timecode": "00:48-00:60",
+        "prompt_en": "Vertical 9:16 video. Doni is on his knees, weeping and bowing in desperation on the polished marble floor at Mang Budi's feet. Mang Budi gently pats Doni's shoulder with a calm, stoic smile, turns around elegantly, and walks away into the golden light of the restaurant entrance, cinematic, emotional climax.",
+        "camera_motion": "High-angle tilting down to Doni kneeling, pulling back slowly to follow Mang Budi walking away",
+        "sound_fx": "Sobbing whimper, quiet resolving violin melody, fading reverberant footsteps"
+      }
+    ]
+  },
+  "distribusi": {
+    "teks_thumbnail": "BAKSO BERURIAT BERLIAN! 💎 ORANG KAYA MENDADAK JADI MISKIN?!",
+    "caption_postingan": "Gara-gara semangkuk bakso urat berlian, nasib keluarga ini langsung jungkir balik! 😱 Dari yang tadinya sombong minta ampun, sekarang malah nyesel 7 turunan. Emang karma itu nyata ya, guys! Nonton selengkapnya di akun ini. Jangan lupa like & share! 👇✨ #DramaIndonesia #BaksoUratBerlian",
+    "hashtags": [
+      "BaksoUratBerlian",
+      "DramaIndonesia",
+      "ShortsDrama",
+      "DramaViral",
+      "FypTikTok",
+      "DramaTrending",
+      "CeritaRakyat",
+      "Karma",
+      "DramaSeru",
+      "NontonDrama"
+    ]
+  }
+}
