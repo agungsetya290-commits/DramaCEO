@@ -1,0 +1,108 @@
+{
+  "tanggal": "2026-12-07",
+  "jam": "01:34 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "Tukang Bakso Kaki Lima Sultan",
+  "ide": {
+    "judul": "Bakso Urat Berlian",
+    "karakter": {
+      "protagonis": "Mang Budi (Tukang bakso keliling sederhana yang sebenarnya pemilik mal tempat mangkal)",
+      "antagonis": "Doni (Pelanggan arogan yang juga manajer sombong di mal tersebut)"
+    },
+    "situasi_penghinaan": "Doni menumpahkan mangkok bakso Mang Budi karena tidak sengaja menyenggol gerobaknya, lalu mencaci maki dan menuduh Mang Budi miskin serta menyuruhnya ganti rugi dengan harga selangit di hadapan orang banyak.",
+    "plot_twist": "Saat Doni hendak menelepon satpam untuk mengusir Mang Budi, direktur utama mal datang membungkuk hormat kepada Mang Budi dan memanggilnya 'Pemilik Sah' seluruh gedung.",
+    "ending": "Doni langsung dipecat seketika itu juga oleh direktur, sementara Mang Budi membagikan bakso gratis ke semua orang yang ada di mal."
+  },
+  "naskah": {
+    "hook_awal": "JANGAN LIHAT DARI SERAGAMNYA! Tukang bakso keliling ini ternyata pemilik sah mal mewah!",
+    "naskah_voiceover_lengkap": "Mang Budi cuma mangkal di depan mal mewah. Tapi kesombongan manajer mal bernama Doni mengubah segalanya. Saat mangkok tumpah dan Doni mencaci maki serta menuntut ganti rugi selangit, karmanya langsung datang detik itu juga. Direktur utama datang, membungkuk hormat, dan memanggil Mang Budi sang pemilik mal! Doni langsung dipecat seketika, dan Mang Budi malah traktir satu mal bakso gratis!",
+    "timeline": [
+      {
+        "detik": "00:00-00:06",
+        "dialog_narasi": "JANGAN LIHAT DARI SERAGAMNYA! Tukang bakso keliling ini ternyata pemilik sah mal mewah!",
+        "visual_aksi": "Mang Budi tersenyum ramah di samping gerobak baksonya berlatar belakang mal mewah.",
+        "teks_layar": "TUKANG BAKSO KAYA RAYA?!"
+      },
+      {
+        "detik": "00:06-00:18",
+        "dialog_narasi": "Kesombongan manajer mal bernama Doni membuat situasi memanas saat mangkok bakso tumpah karena disenggol.",
+        "visual_aksi": "Doni dengan setelan jas rapi sengaja menyenggol gerobak hingga mangkok pecah, lalu menunjuk-nunjuk wajah Mang Budi dengan arogan.",
+        "teks_layar": "Ganti rugi! Kamu miskin!"
+      },
+      {
+        "detik": "00:18-00:35",
+        "dialog_narasi": "Di hadapan banyak orang, Doni mencaci maki Mang Budi dan mengancam akan memanggil satpam untuk mengusirnya.",
+        "visual_aksi": "Doni mengeluarkan ponsel dengan marah, sementara orang-orang sekitar melihat dengan tegang. Mang Budi tetap tenang.",
+        "teks_layar": "Akan kuusir kamu dari sini!"
+      },
+      {
+        "detik": "00:35-00:48",
+        "dialog_narasi": "Tapi sebelum telepon tersambung, direktur utama mal datang berlari dan membungkuk hormat kepada Mang Budi!",
+        "visual_aksi": "Direktur utama berjas rapi datang terburu-buru, mengabaikan Doni, lalu membungkuk 90 derajat di depan Mang Budi dan mencium tangannya.",
+        "teks_layar": "Selamat siang, Pemilik Sah!"
+      },
+      {
+        "detik": "00:48-00:01:00",
+        "dialog_narasi": "Doni seketika dipecat di tempat, dan Mang Budi menutup hari dengan mentraktir semua orang di mal bakso gratis!",
+        "visual_aksi": "Doni terduduk lemas menjatuhkan ponselnya, wajah pucat. Cut ke Mang Budi tertawa lebar sambil membagikan mangkok bakso ke pengunjung mal.",
+        "teks_layar": "DI-PECAT SEKETIKA! Bakso Gratis untuk Semua!"
+      }
+    ]
+  },
+  "visual_prompts": {
+    "character_consistency": "Mang Budi is a friendly middle-aged man with a mustache, wearing a simple faded shirt and a traditional Indonesian meatball (bakso) cart. Doni is an arrogant young man in a sharp modern business suit with slicked hair. The Director is an older, well-dressed executive in a premium black suit.",
+    "shots": [
+      {
+        "shot": 1,
+        "timecode": "00:00-00:06",
+        "prompt_en": "Vertical 9:16 video, cinematic shot of a friendly Indonesian meatball vendor smiling warmly next to his stainless steel cart, background features a towering luxurious modern shopping mall, dramatic lighting, highly detailed, photorealistic.",
+        "camera_motion": "Slow static shot with a slight push-in on the vendor.",
+        "sound_fx": "Upbeat street ambiance with distant traffic and cheerful cart bell."
+      },
+      {
+        "shot": 2,
+        "timecode": "00:06-00:18",
+        "prompt_en": "Vertical 9:16 video, an arrogant man in a sleek business suit knocks over a bowl of meatballs from a cart, spilling soup on the ground, then aggressively points his finger at the calm vendor's face inside a bright mall lobby.",
+        "camera_motion": "Dynamic handheld camera movement tracking the spilled bowl and panning up to the angry face.",
+        "sound_fx": "Sound of ceramic breaking, splashing soup, and an angry shouting voice."
+      },
+      {
+        "shot": 3,
+        "timecode": "00:18-00:35",
+        "prompt_en": "Vertical 9:16 video, a furious man in a suit holds up his smartphone to make a call while yelling, surrounded by a tense crowd of mall shoppers staring in shock, the vendor stands completely calm and unfazed.",
+        "camera_motion": "Circular tracking shot around the main characters to emphasize the tension.",
+        "sound_fx": "Muffled crowd murmurs and tense cinematic background strings."
+      },
+      {
+        "shot": 4,
+        "timecode": "00:35-00:48",
+        "prompt_en": "Vertical 9:16 video, a senior executive in an expensive tailored suit rushes into the frame, completely ignores the arrogant man, and bows deeply at a 90-degree angle respectfully kissing the vendor's hand inside a luxury mall.",
+        "camera_motion": "Fast pan following the director running in, ending in a stable medium close-up of the bow.",
+        "sound_fx": "Sudden dramatic musical swell and gasp from the crowd."
+      },
+      {
+        "shot": 5,
+        "timecode": "00:48-01:00",
+        "prompt_en": "Vertical 9:16 video, split scene or quick cut: an arrogant man sits defeated on the floor dropping his phone with a pale face, transitioning to the smiling vendor laughing joyfully while handing out free bowls of meatballs to cheerful mall visitors.",
+        "camera_motion": "Quick jump cut from the depressed man on the floor to a wide joyful shot of the vendor serving food.",
+        "sound_fx": "A heavy thud of a dropped phone, followed by cheerful celebratory music and happy crowd cheers."
+      }
+    ]
+  },
+  "distribusi": {
+    "teks_thumbnail": "BAKSO BERLIAN ASLI ATAU PENGHIANATAN?!",
+    "caption_postingan": "Gara-gara sebutir bakso urat, rahasia besar akhirnya terbongkar! 😱 Siapa sangka di balik gurihnya kuah bakso ini ada air mata dan intrik keluarga yang bikin emosi jiwa! Nonton selengkapnya di akun ini ya! Jangan lupa like dan komen siapa dalang sebenarnya! 👇✨ #DramaIndonesia #BaksoUratBerlian",
+    "hashtags": [
+      "BaksoUratBerlian",
+      "DramaIndo",
+      "FlimPendek",
+      "DramaViral",
+      "CeritaKeluarga",
+      "TikTokDrama",
+      "ReelsIndonesia",
+      "DramaTrending",
+      "PlotTwist",
+      "NontonDrama"
+    ]
+  }
+}
