@@ -1,121 +1,115 @@
 {
   "tanggal": "2026-12-06",
-  "jam": "01:39 WIB",
+  "jam": "15:23 WIB",
   "mode": "AI Live Generation (Gemini)",
-  "kategori": "Tukang Bakso Kaki Lima Sultan",
+  "kategori": "POV Warteg / Angkringan",
   "ide": {
-    "judul": "Bakso Urat Berlian",
+    "judul": "Sultan Sewaktu Sruput Kopi",
     "karakter": {
-      "protagonis": "Mang Budi (Tukang bakso keliling sederhana yang sering diusir satpam)",
-      "antagonis": "Doni (Manajer sombong yang selalu menghina pedagang kecil di kawasan perkantoran)"
+      "protagonis": "Mang Ujang (penjaga angkringan sederhana berkaos oblong dekil)",
+      "antagonis": "Doni (pelanggan sombong, tukang pamer mobil sport sewaan)"
     },
-    "situasi_penghinaan": "Doni menumpahkan mangkok bakso Mang Budi karena dianggap mengotori trotoar mewah, lalu menghinanya sebagai orang miskin yang tidak punya harga diri.",
-    "plot_twist": "Saat Doni mengadakan jamuan bisnis penting di restoran bintang lima untuk klien asing, terungkap bahwa pemilik gedung tempat restoran itu bernaung sekaligus investor utama klien tersebut adalah Mang Budi.",
-    "ending": "Doni dipecat seketika dan bersujud meminta maaf, namun Mang Budi hanya tersenyum tenang sambil berkata bahwa kesombongan tidak akan pernah bisa membeli rasa bakso buatannya."
+    "situasi_penghinaan": "Doni datang bersama pacarnya ke angkringan, memesan makanan ala kadarnya lalu menghina Mang Ujang miskin, bau comberan, dan mengusir Mang Ujang saat diminta bayar karena Doni merasa mangkir dengan alasan dompetnya ketinggalan di mobil.",
+    "plot_twist": "Saat Doni berlagak kaya dan menantang untuk menutup angkringan tersebut, datang iring-iringan 5 mobil mewah (Alphard & Rolls Royce) turun para direktur bank dan investor asing yang langsung mencium tangan Mang Ujang. Ternyata, tanah tempat mal mewah milik keluarga Doni berdiri adalah milik Mang Ujang, dan angkringan itu hanya hobi masa kecilnya.",
+    "ending": "Mang Ujang membeli seluruh mall tempat Doni bekerja di hari itu juga, memecat Doni seketika, lalu menyuruh Doni cuci piring di angkringannya sebagai syarat cicilan utang makan."
   },
   "naskah": {
-    "hook_awal": "Menghina pedagang kecil di trotoar, manajer sombong ini tidak tahu kalau yang dihina adalah pemilik gedung tempatnya bekerja!",
-    "naskah_voiceover_lengkap": "Mang Budi cuma pedagang bakso keliling biasa. Sering diusir, bahkan ditumpahkan dagangannya oleh Doni, manajer sombong di kawasan perkantoran mewah. Doni bilang Mang Budi cuma orang miskin tanpa harga diri. Singkat cerita, ada jamuan bisnis penting di restoran bintang lima. Doni kaget bukan kepalang saat investor utama sekaligus pemilik gedung datang. Ternyata, dia adalah Mang Budi! Seketika Doni dipecat dan bersujud minta maaf. Mang Budi cuma tersenyum tenang dan berkata, 'Kesombonganmu tidak akan pernah bisa membeli rasa bakso buatanku.'",
+    "hook_awal": "Jangan pernah remehkan penjaga angkringan berkaos oblong, karena bisa jadi dia pemilik tanah mall tempat kamu sombong!",
+    "naskah_voiceover_lengkap": "Mang Ujang cuma mangkir di angkringan sederhana, tapi diremehkan sama Doni yang pamer mobil sport sewaan. Pas ditagih bayar, Doni malah ngaku dompet ketinggalan dan ngusir Mang Ujang. Nggak disangka, rombongan investor asing dan direktur bank datang nyium tangan Mang Ujang! Ternyata, tanah mall keluarga Doni itu milik Mang Ujang. Seketika itu juga, Mang Ujang beli mall-nya, pecat Doni, dan jadikan Doni tukang cuci piring buat bayar utang makannya.",
     "timeline": [
       {
         "detik": "00:00-00:06",
-        "dialog_narasi": "Mang Budi cuma pedagang bakso keliling sederhana.",
-        "visual_aksi": "Mang Budi mendorong gerobaknya di trotoar kawasan perkantoran mewah dengan senyum ramah.",
-        "teks_layar": "PEDAGANG KAKI LIMA VS MANAJER SOMBONG"
+        "dialog_narasi": "Jangan pernah remehkan bapak-bapak berkaos oblong di pinggir jalan.",
+        "visual_aksi": "Doni bersama pacarnya datang dengan gaya sombong ke angkringan sederhana Mang Ujang.",
+        "teks_layar": "SULTAN SEWAKTU SRUPUT KOPI"
       },
       {
-        "detik": "00:06-00:15",
-        "dialog_narasi": "Sering diusir, bahkan dagangannya ditumpahkan oleh Doni, manajer yang merasa paling berkuasa.",
-        "visual_aksi": "Doni dengan setelan jas rapi sengaja menyenggol mangkuk bakso Mang Budi hingga tumpah ke lantai, lalu menatapnya meremehkan.",
-        "teks_layar": "Dihina & Ditumpahkan!"
+        "detik": "00:06-00:20",
+        "dialog_narasi": "Doni makan ala kadarnya, lalu menghina Mang Ujang bau comberan dan miskin.",
+        "visual_aksi": "Doni melempar uang ke meja, menghina Mang Ujang, lalu pura-pura dompetnya ketinggalan di mobil saat diminta bayar.",
+        "teks_layar": "Hina Orang Miskin"
       },
       {
-        "detik": "00:15-00:25",
-        "dialog_narasi": "Doni menghinanya habis-habisan, menganggap orang miskin tidak punya harga diri.",
-        "visual_aksi": "Doni menunjuk-nunjuk wajah Mang Budi, sementara Mang Budi hanya menunduk mengusap dada.",
-        "teks_layar": "\"Kamu cuma orang miskin!\""
+        "detik": "00:20-00:38",
+        "dialog_narasi": "Pas Doni nantang mau beli dan gusur angkringan ini, tiba-tiba keajaiban datang.",
+        "visual_aksi": "Iring-iringan 5 mobil mewah Alphard dan Rolls Royce berhenti. Para investor asing dan direktur bank turun lalu mencium tangan Mang Ujang.",
+        "teks_layar": "Plot Twist Maut!"
       },
       {
-        "detik": "00:25-00:38",
-        "dialog_narasi": "Hari berganti. Doni mengadakan jamuan bisnis penting dengan klien asing di restoran bintang lima.",
-        "visual_aksi": "Doni membungkuk hormat menyambut klien asing di restoran mewah berkelas tinggi.",
-        "teks_layar": "Jamuan Bisnis Mewah"
+        "detik": "00:38-00:50",
+        "dialog_narasi": "Ternyata, tanah tempat mal mewah keluarga Doni berdiri adalah milik Mang Ujang!",
+        "visual_aksi": "Mang Ujang berdiri tegak, melepaskan kaos oblongnya diganti jas, sementara Doni pucat pasi ketakutan.",
+        "teks_layar": "Tanah Mall Ini Milik Mang Ujang!"
       },
       {
-        "detik": "00:38-00:48",
-        "dialog_narasi": "Tiba-tiba, sosok yang ditunggu datang. Betapa terkejutnya Doni saat tahu siapa tamu agung itu.",
-        "visual_aksi": "Mang Budi masuk mengenakan jas rapi didampingi asisten, berjalan menuju meja Doni. Doni pucat pasi melihatnya.",
-        "teks_layar": "PLOT TWIST!"
-      },
-      {
-        "detik": "00:48-00:60",
-        "dialog_narasi": "Mang Budi adalah pemilik gedung dan investor utama klien tersebut. Doni dipecat seketika dan bersujud, namun Mang Budi hanya berkata: Kesombongan tidak akan pernah bisa membeli rasa bakso buatanku.",
-        "visual_aksi": "Doni bersujud di kaki Mang Budi. Mang Budi menepuk pundak Doni pelan, tersenyum, lalu berlalu.",
-        "teks_layar": "Karma Instan! The Real Boss."
+        "detik": "00:50-01:00",
+        "dialog_narasi": "Hari itu juga Mang Ujang beli mall tempat Doni kerja, pecat dia, dan suruh cuci piring!",
+        "visual_aksi": "Doni yang ketakutan dan menangis terpaksa pakai apron cuci piring di angkringan buat bayar utangnya.",
+        "teks_layar": "The Real Sultan!"
       }
     ]
   },
   "visual_prompts": {
-    "character_consistency": "Mang Budi is an Indonesian man in his late 40s with weathered warm features, short salt-and-pepper hair, initially wearing a faded apron over a humble t-shirt and trousers, later wearing an exquisite tailored charcoal-grey Italian three-piece suit. Doni is an Indonesian man in his early 30s, slicked-back black hair, arrogant demeanor, wearing a navy slim-fit corporate business suit.",
+    "character_consistency": "Mang Ujang: 50-year-old Indonesian man with weathered facial features, wise calm expression, wearing a faded white cotton t-shirt and sarong, transitioning into a billionaire in a bespoke navy tailored suit. Doni: Arrogant 25-year-old Indonesian man with slicked-back undercut hair, flashy branded designer polo shirt, gold watch, sneering expression, becoming panicked and humiliated. Doni's Girlfriend: 23-year-old woman with heavy glamorous makeup, sunglasses, and high-end streetwear.",
     "shots": [
       {
         "shot": 1,
         "timecode": "00:00-00:06",
-        "prompt_en": "Vertical 9:16 video. Mang Budi, a humble Indonesian middle-aged street vendor with a warm smile, pushes a traditional wooden bakso cart along a modern sidewalk in front of luxurious glass skyscrapers. Bright morning sunlight, bustling city background, photorealistic, cinematic lighting, shallow depth of field.",
-        "camera_motion": "Smooth forward tracking shot leading the subject at eye level",
-        "sound_fx": "Ambient city traffic, soft clinking of noodle cart bowls, gentle footsteps"
+        "prompt_en": "Vertical 9:16 cinematic video. An arrogant young Indonesian man in flashy designer clothes walks smugly with his glamorous girlfriend into a humble, dimly lit traditional Indonesian roadside food stall (angkringan) at night. In the background, a middle-aged humble man in a faded white t-shirt quietly pours hot water into a glass. Warm incandescent tungsten lantern lighting, contrast with city night lights, photorealistic, 8k resolution.",
+        "camera_motion": "Slow forward tracking shot following the arrogant couple entering the stall.",
+        "sound_fx": "Night street ambient noise, motorcycle passing by, sizzling street food sound, footsteps."
       },
       {
         "shot": 2,
-        "timecode": "00:06-00:15",
-        "prompt_en": "Vertical 9:16 video. Doni, an arrogant young manager in a sleek navy suit, deliberately bumps into a steaming porcelain bowl of meatball soup held by Mang Budi. The hot soup spills dramatically across the pavement in slow motion. Doni sneers with a smug, contemptuous smirk while crossing his arms, photorealistic, cinematic drama.",
-        "camera_motion": "Low-angle dramatic slow dolly push towards the spilled soup and arrogant face",
-        "sound_fx": "Harsh ceramic shattering, splash of hot liquid, sudden tense dramatic drone"
+        "timecode": "00:06-00:13",
+        "prompt_en": "Vertical 9:16 medium close-up. Doni slaps a few crumpled small rupiah bills arrogantly onto the wooden angkringan table. He covers his nose with a disgusted grimace, mockingly pointing and sneering at Mang Ujang. Mang Ujang maintains a tranquil, composed gaze. Gritty realistic lighting, shallow depth of field, dramatic facial expressions, 4k.",
+        "camera_motion": "Subtle handheld Dutch angle tilting up towards Doni's condescending face.",
+        "sound_fx": "Crumpled paper money slapped onto wood, Doni scoffing, girlfriend giggling arrogantly."
       },
       {
         "shot": 3,
-        "timecode": "00:15-00:25",
-        "prompt_en": "Vertical 9:16 video. Medium close-up of Doni aggressively pointing his index finger right in Mang Budi's face, scolding him arrogantly on the sidewalk. Mang Budi bows his head humbly, patiently holding his hand over his chest with dignity. High-contrast midday lighting, emotive cinematic realism.",
-        "camera_motion": "Subtle handheld camera shake emphasizing emotional tension",
-        "sound_fx": "Muffled harsh shouting tone, melancholic cello tone"
+        "timecode": "00:13-00:20",
+        "prompt_en": "Vertical 9:16 medium shot. When Mang Ujang calmly gestures towards the unpaid bill, Doni aggressively pats his empty pockets, laughs mockingly, and points his finger aggressively into the stall owner's face, claiming his wallet is in his luxury car and boasting he will tear this whole stall down. Tension building, dramatic cinematic lighting, hyper-realistic.",
+        "camera_motion": "Quick dynamic zoom in to Doni's aggressive gesturing, then panning to Mang Ujang's impassive eyes.",
+        "sound_fx": "Aggressive vocal scoffing, sharp dramatic tension riser sound effect."
       },
       {
         "shot": 4,
-        "timecode": "00:25-00:38",
-        "prompt_en": "Vertical 9:16 video. Interior of a luxurious five-star restaurant at evening. Golden chandeliers, plush dining tables. Doni, wearing his navy suit, bows obsequiously and smiles nervously as he shakes hands with a Caucasian foreign executive client seated at a banquet table, elegant fine dining atmosphere.",
-        "camera_motion": "Slow orbit shot gliding around the opulent dining table",
-        "sound_fx": "Soft ambient classical piano, murmurs of elite diners, champagne glasses clinking"
+        "timecode": "00:20-00:38",
+        "prompt_en": "Vertical 9:16 wide establishing shot. A convoy of five gleaming black luxury Rolls-Royce and Alphard vehicles suddenly screech to a halt beside the modest roadside stall. Headlights illuminate the misty night. High-ranking foreign corporate investors and bank directors in immaculate black tuxedos rush out and respectfully bow low, kissing Mang Ujang's hand in deep reverence. Doni and his girlfriend freeze in pure shock.",
+        "camera_motion": "Dramatic low-angle crane shot swooping up as luxury car doors open simultaneously.",
+        "sound_fx": "Car tires screeching, heavy luxury car doors slamming, respectful murmurs, deep bass drop."
       },
       {
         "shot": 5,
-        "timecode": "00:38-00:48",
-        "prompt_en": "Vertical 9:16 video. Mang Budi enters the luxury restaurant transformed, wearing an impeccably tailored charcoal-grey Italian suit and polished shoes, flanked by professional bodyguards and an executive assistant. Doni's face turns pale white, jaw dropping in absolute shock and horror, cinematic reveal lighting.",
-        "camera_motion": "Dramatic whip-pan from Mang Budi's confident stride to Doni's terrified face with slow zoom-in",
-        "sound_fx": "Deep orchestral bass drop, silence of conversation, rhythmic heavy leather shoe steps"
+        "timecode": "00:38-00:50",
+        "prompt_en": "Vertical 9:16 cinematic portrait shot. An executive assistant respectfully drapes an ultra-luxurious bespoke tailored Italian suit jacket over Mang Ujang's shoulders, handing him a gold pen and land deed documents. Mang Ujang stands tall with unmatched kingpin authority. On the side, Doni turns pale as a ghost, jaw dropped, knees visibly shaking in absolute terror. Volumetric lighting, anamorphic lens flare.",
+        "camera_motion": "Smooth 360-degree rotational hero shot around Mang Ujang ending on Doni's terrified face.",
+        "sound_fx": "Rustle of expensive fabric, whoosh transition sound, heavy cinematic orchestral swelling."
       },
       {
         "shot": 6,
-        "timecode": "00:48-00:60",
-        "prompt_en": "Vertical 9:16 video. Doni is on his knees, weeping and bowing in desperation on the polished marble floor at Mang Budi's feet. Mang Budi gently pats Doni's shoulder with a calm, stoic smile, turns around elegantly, and walks away into the golden light of the restaurant entrance, cinematic, emotional climax.",
-        "camera_motion": "High-angle tilting down to Doni kneeling, pulling back slowly to follow Mang Budi walking away",
-        "sound_fx": "Sobbing whimper, quiet resolving violin melody, fading reverberant footsteps"
+        "timecode": "00:50-01:00",
+        "prompt_en": "Vertical 9:16 full shot. Doni, now in tears, sweating profusely and completely humiliated, is forced to kneel beside the angkringan cart wearing a dirty wet apron, vigorously scrubbing greasy plates in a plastic tub. In the background, Mang Ujang calmly sips black coffee like a true billionaire sultan inside the open-door luxury vehicle. Cinematic dark humor, gritty realism, 8k.",
+        "camera_motion": "Slow tilt down from Mang Ujang sipping coffee in luxury to Doni crying and washing dishes on the ground.",
+        "sound_fx": "Sloshing soapy dishwater, plates clinking, muffled whimpering, warm coffee sip sound."
       }
     ]
   },
   "distribusi": {
-    "teks_thumbnail": "BAKSO BERURIAT BERLIAN! 💎 ORANG KAYA MENDADAK JADI MISKIN?!",
-    "caption_postingan": "Gara-gara semangkuk bakso urat berlian, nasib keluarga ini langsung jungkir balik! 😱 Dari yang tadinya sombong minta ampun, sekarang malah nyesel 7 turunan. Emang karma itu nyata ya, guys! Nonton selengkapnya di akun ini. Jangan lupa like & share! 👇✨ #DramaIndonesia #BaksoUratBerlian",
+    "teks_thumbnail": "DIHINA MISKIN, SEKALI SRUPUT LANGSUNG BELI KAFENYA?!",
+    "caption_postingan": "Niatnya cuma mau ngopi santai, eh malah diremehin dan dituduh gak mampu bayar! Belum tahu aja, sekali sruput kopi langsung auto beli saham kafenya secara tunai ☕🔥 Jangan pernah nilai orang dari luarannya aja ya! Tonton sampai habis, endingnya bikin puas banget!",
     "hashtags": [
-      "BaksoUratBerlian",
-      "DramaIndonesia",
-      "ShortsDrama",
-      "DramaViral",
-      "FypTikTok",
-      "DramaTrending",
-      "CeritaRakyat",
-      "Karma",
-      "DramaSeru",
-      "NontonDrama"
+      "#SultanSewaktuSruputKopi",
+      "#DramaPendek",
+      "#DramaTikTok",
+      "#SultanMenyamar",
+      "#CrazyRich",
+      "#Dramaindo",
+      "#DramaReels",
+      "#FYP",
+      "#ViralIndonesia",
+      "#Trending"
     ]
   }
 }

@@ -1,0 +1,115 @@
+{
+  "tanggal": "2026-12-06",
+  "jam": "15:23 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "POV Warteg / Angkringan",
+  "ide": {
+    "judul": "Sultan Sewaktu Sruput Kopi",
+    "karakter": {
+      "protagonis": "Mang Ujang (penjaga angkringan sederhana berkaos oblong dekil)",
+      "antagonis": "Doni (pelanggan sombong, tukang pamer mobil sport sewaan)"
+    },
+    "situasi_penghinaan": "Doni datang bersama pacarnya ke angkringan, memesan makanan ala kadarnya lalu menghina Mang Ujang miskin, bau comberan, dan mengusir Mang Ujang saat diminta bayar karena Doni merasa mangkir dengan alasan dompetnya ketinggalan di mobil.",
+    "plot_twist": "Saat Doni berlagak kaya dan menantang untuk menutup angkringan tersebut, datang iring-iringan 5 mobil mewah (Alphard & Rolls Royce) turun para direktur bank dan investor asing yang langsung mencium tangan Mang Ujang. Ternyata, tanah tempat mal mewah milik keluarga Doni berdiri adalah milik Mang Ujang, dan angkringan itu hanya hobi masa kecilnya.",
+    "ending": "Mang Ujang membeli seluruh mall tempat Doni bekerja di hari itu juga, memecat Doni seketika, lalu menyuruh Doni cuci piring di angkringannya sebagai syarat cicilan utang makan."
+  },
+  "naskah": {
+    "hook_awal": "Jangan pernah remehkan penjaga angkringan berkaos oblong, karena bisa jadi dia pemilik tanah mall tempat kamu sombong!",
+    "naskah_voiceover_lengkap": "Mang Ujang cuma mangkir di angkringan sederhana, tapi diremehkan sama Doni yang pamer mobil sport sewaan. Pas ditagih bayar, Doni malah ngaku dompet ketinggalan dan ngusir Mang Ujang. Nggak disangka, rombongan investor asing dan direktur bank datang nyium tangan Mang Ujang! Ternyata, tanah mall keluarga Doni itu milik Mang Ujang. Seketika itu juga, Mang Ujang beli mall-nya, pecat Doni, dan jadikan Doni tukang cuci piring buat bayar utang makannya.",
+    "timeline": [
+      {
+        "detik": "00:00-00:06",
+        "dialog_narasi": "Jangan pernah remehkan bapak-bapak berkaos oblong di pinggir jalan.",
+        "visual_aksi": "Doni bersama pacarnya datang dengan gaya sombong ke angkringan sederhana Mang Ujang.",
+        "teks_layar": "SULTAN SEWAKTU SRUPUT KOPI"
+      },
+      {
+        "detik": "00:06-00:20",
+        "dialog_narasi": "Doni makan ala kadarnya, lalu menghina Mang Ujang bau comberan dan miskin.",
+        "visual_aksi": "Doni melempar uang ke meja, menghina Mang Ujang, lalu pura-pura dompetnya ketinggalan di mobil saat diminta bayar.",
+        "teks_layar": "Hina Orang Miskin"
+      },
+      {
+        "detik": "00:20-00:38",
+        "dialog_narasi": "Pas Doni nantang mau beli dan gusur angkringan ini, tiba-tiba keajaiban datang.",
+        "visual_aksi": "Iring-iringan 5 mobil mewah Alphard dan Rolls Royce berhenti. Para investor asing dan direktur bank turun lalu mencium tangan Mang Ujang.",
+        "teks_layar": "Plot Twist Maut!"
+      },
+      {
+        "detik": "00:38-00:50",
+        "dialog_narasi": "Ternyata, tanah tempat mal mewah keluarga Doni berdiri adalah milik Mang Ujang!",
+        "visual_aksi": "Mang Ujang berdiri tegak, melepaskan kaos oblongnya diganti jas, sementara Doni pucat pasi ketakutan.",
+        "teks_layar": "Tanah Mall Ini Milik Mang Ujang!"
+      },
+      {
+        "detik": "00:50-01:00",
+        "dialog_narasi": "Hari itu juga Mang Ujang beli mall tempat Doni kerja, pecat dia, dan suruh cuci piring!",
+        "visual_aksi": "Doni yang ketakutan dan menangis terpaksa pakai apron cuci piring di angkringan buat bayar utangnya.",
+        "teks_layar": "The Real Sultan!"
+      }
+    ]
+  },
+  "visual_prompts": {
+    "character_consistency": "Mang Ujang: 50-year-old Indonesian man with weathered facial features, wise calm expression, wearing a faded white cotton t-shirt and sarong, transitioning into a billionaire in a bespoke navy tailored suit. Doni: Arrogant 25-year-old Indonesian man with slicked-back undercut hair, flashy branded designer polo shirt, gold watch, sneering expression, becoming panicked and humiliated. Doni's Girlfriend: 23-year-old woman with heavy glamorous makeup, sunglasses, and high-end streetwear.",
+    "shots": [
+      {
+        "shot": 1,
+        "timecode": "00:00-00:06",
+        "prompt_en": "Vertical 9:16 cinematic video. An arrogant young Indonesian man in flashy designer clothes walks smugly with his glamorous girlfriend into a humble, dimly lit traditional Indonesian roadside food stall (angkringan) at night. In the background, a middle-aged humble man in a faded white t-shirt quietly pours hot water into a glass. Warm incandescent tungsten lantern lighting, contrast with city night lights, photorealistic, 8k resolution.",
+        "camera_motion": "Slow forward tracking shot following the arrogant couple entering the stall.",
+        "sound_fx": "Night street ambient noise, motorcycle passing by, sizzling street food sound, footsteps."
+      },
+      {
+        "shot": 2,
+        "timecode": "00:06-00:13",
+        "prompt_en": "Vertical 9:16 medium close-up. Doni slaps a few crumpled small rupiah bills arrogantly onto the wooden angkringan table. He covers his nose with a disgusted grimace, mockingly pointing and sneering at Mang Ujang. Mang Ujang maintains a tranquil, composed gaze. Gritty realistic lighting, shallow depth of field, dramatic facial expressions, 4k.",
+        "camera_motion": "Subtle handheld Dutch angle tilting up towards Doni's condescending face.",
+        "sound_fx": "Crumpled paper money slapped onto wood, Doni scoffing, girlfriend giggling arrogantly."
+      },
+      {
+        "shot": 3,
+        "timecode": "00:13-00:20",
+        "prompt_en": "Vertical 9:16 medium shot. When Mang Ujang calmly gestures towards the unpaid bill, Doni aggressively pats his empty pockets, laughs mockingly, and points his finger aggressively into the stall owner's face, claiming his wallet is in his luxury car and boasting he will tear this whole stall down. Tension building, dramatic cinematic lighting, hyper-realistic.",
+        "camera_motion": "Quick dynamic zoom in to Doni's aggressive gesturing, then panning to Mang Ujang's impassive eyes.",
+        "sound_fx": "Aggressive vocal scoffing, sharp dramatic tension riser sound effect."
+      },
+      {
+        "shot": 4,
+        "timecode": "00:20-00:38",
+        "prompt_en": "Vertical 9:16 wide establishing shot. A convoy of five gleaming black luxury Rolls-Royce and Alphard vehicles suddenly screech to a halt beside the modest roadside stall. Headlights illuminate the misty night. High-ranking foreign corporate investors and bank directors in immaculate black tuxedos rush out and respectfully bow low, kissing Mang Ujang's hand in deep reverence. Doni and his girlfriend freeze in pure shock.",
+        "camera_motion": "Dramatic low-angle crane shot swooping up as luxury car doors open simultaneously.",
+        "sound_fx": "Car tires screeching, heavy luxury car doors slamming, respectful murmurs, deep bass drop."
+      },
+      {
+        "shot": 5,
+        "timecode": "00:38-00:50",
+        "prompt_en": "Vertical 9:16 cinematic portrait shot. An executive assistant respectfully drapes an ultra-luxurious bespoke tailored Italian suit jacket over Mang Ujang's shoulders, handing him a gold pen and land deed documents. Mang Ujang stands tall with unmatched kingpin authority. On the side, Doni turns pale as a ghost, jaw dropped, knees visibly shaking in absolute terror. Volumetric lighting, anamorphic lens flare.",
+        "camera_motion": "Smooth 360-degree rotational hero shot around Mang Ujang ending on Doni's terrified face.",
+        "sound_fx": "Rustle of expensive fabric, whoosh transition sound, heavy cinematic orchestral swelling."
+      },
+      {
+        "shot": 6,
+        "timecode": "00:50-01:00",
+        "prompt_en": "Vertical 9:16 full shot. Doni, now in tears, sweating profusely and completely humiliated, is forced to kneel beside the angkringan cart wearing a dirty wet apron, vigorously scrubbing greasy plates in a plastic tub. In the background, Mang Ujang calmly sips black coffee like a true billionaire sultan inside the open-door luxury vehicle. Cinematic dark humor, gritty realism, 8k.",
+        "camera_motion": "Slow tilt down from Mang Ujang sipping coffee in luxury to Doni crying and washing dishes on the ground.",
+        "sound_fx": "Sloshing soapy dishwater, plates clinking, muffled whimpering, warm coffee sip sound."
+      }
+    ]
+  },
+  "distribusi": {
+    "teks_thumbnail": "DIHINA MISKIN, SEKALI SRUPUT LANGSUNG BELI KAFENYA?!",
+    "caption_postingan": "Niatnya cuma mau ngopi santai, eh malah diremehin dan dituduh gak mampu bayar! Belum tahu aja, sekali sruput kopi langsung auto beli saham kafenya secara tunai ☕🔥 Jangan pernah nilai orang dari luarannya aja ya! Tonton sampai habis, endingnya bikin puas banget!",
+    "hashtags": [
+      "#SultanSewaktuSruputKopi",
+      "#DramaPendek",
+      "#DramaTikTok",
+      "#SultanMenyamar",
+      "#CrazyRich",
+      "#Dramaindo",
+      "#DramaReels",
+      "#FYP",
+      "#ViralIndonesia",
+      "#Trending"
+    ]
+  }
+}
