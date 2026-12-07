@@ -1,0 +1,109 @@
+{
+  "tanggal": "2026-12-08",
+  "jam": "06:38 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "POV Warteg / Angkringan",
+  "ide": {
+    "judul": "Sultan Angkringan",
+    "karakter": {
+      "protagonis": "Jono, penjaga angkringan sederhana berpenampilan compang-camping",
+      "antagonis": "Rian, pelanggan sombong yang sok kaya dan suka pamer"
+    },
+    "situasi_penghinaan": "Rian mengejek Jono habis-habisan karena hanya bisa melayani nasi kucing dan es teh, bahkan menghina pakaian Jono yang robek dan mengusirnya dari ruko sebelah yang mau disewa.",
+    "plot_twist": "Saat manajer bank dan notaris datang membawakan kunci ruko dan gepokan uang tunai untuk memperluas lahan angkringan, terungkap bahwa Jono adalah pemilik tanah seluas 5 hektar di kawasan tersebut dan juragan properti asli.",
+    "ending": "Rian mendadak pucat, memohon-mohon ampun, dan diusir secara permanen dari angkringan sementara Jono tetap melayani pembeli lain dengan senyuman santai."
+  },
+  "naskah": {
+    "hook_awal": "Dihina miskin dan diusir dari ruko, penjaga angkringan ini ternyata pemilik tanah aslinya!",
+    "naskah_voiceover_lengkap": "Jangan pernah menilai seseorang dari penampilannya. Jono, penjaga angkringan sederhana, sering diremehkan pelanggan sombong bernama Rian. Rian mengejek pakaian Jono yang compang-camping dan mengusirnya saat tahu ruko sebelah mau disewa. Tapi tawa Rian langsung terhenti saat manajer bank dan notaris datang membawakan kunci ruko dan gepokan uang tunai. Terungkaplah bahwa Jono adalah pemilik tanah 5 hektar dan juragan properti di kawasan itu. Rian yang tadinya sombong langsung pucat ketakutan dan memohon ampun, sementara Jono tetap melayani pembeli lain dengan senyuman santai.",
+    "timeline": [
+      {
+        "detik": "00:00-00:10",
+        "dialog_narasi": "Jono cuma penjaga angkringan sederhana. Tapi penampilannya yang compang-camping sering jadi bahan tertawaan.",
+        "visual_aksi": "Jono melayani nasi kucing dengan pakaian robek, sementara Rian menatapnya sinis.",
+        "teks_layar": "JANGAN NILAI DARI PENAMPILAN!"
+      },
+      {
+        "detik": "00:10-00:25",
+        "dialog_narasi": "Rian, pelanggan sok kaya, mengejek habis-habisan dan mengusir Jono dari ruko sebelah yang mau disewa.",
+        "visual_aksi": "Rian melempar uang receh, menunjuk-nunjuk baju Jono, lalu mendorong bahunya dengan sombong.",
+        "teks_layar": "DISERBUK & DIHINA!"
+      },
+      {
+        "detik": "00:25-00:45",
+        "dialog_narasi": "Tiba-tiba, manajer bank dan notaris datang membawa kunci ruko dan gepokan uang tunai untuk Jono!",
+        "visual_aksi": "Pria berjas membawa koper uang dan dokumen, membungkuk hormat kepada Jono dan menyerahkan kunci.",
+        "teks_layar": "PLOT TWIST: SULTAN ASLI!"
+      },
+      {
+        "detik": "00:45-01:00",
+        "dialog_narasi": "Terungkap Jono adalah pemilik tanah 5 hektar! Rian pucat ketakutan dan diusir, sementara Jono tetap tersenyum ramah.",
+        "visual_aksi": "Rian gemetar memohon ampun sambil bersimpuh. Jono tersenyum santai sambil menyeduh es teh.",
+        "teks_layar": "KARMA DIBAYAR TUNAI!"
+      }
+    ]
+  },
+  "visual_prompts": {
+    "character_consistency": "Consistent characters: Jono, a humble middle-aged man with a friendly smile, messy hair, wearing worn-out ragged clothes. Rian, an arrogant young man in a flashy modern outfit with slicked-back hair. Bank Manager in a sharp black suit.",
+    "shots": [
+      {
+        "shot": 1,
+        "timecode": "00:00-00:05",
+        "prompt_en": "Vertical 9:16 video, cinematic lighting. Jono, wearing ragged clothes, is serving food at a simple traditional Indonesian street food cart (angkringan) at night, looking humble.",
+        "camera_motion": "Slow static shot focusing on Jono's face",
+        "sound_fx": "Ambient street noise, sizzling food"
+      },
+      {
+        "shot": 2,
+        "timecode": "00:05-00:10",
+        "prompt_en": "Vertical 9:16 video, close-up shot. Rian, a wealthy arrogant man in a stylish shirt, is giving a sneering, mocking look and laughing at Jono.",
+        "camera_motion": "Push in towards Rian's cynical face",
+        "sound_fx": "Sarcastic laughter, sharp synth hit"
+      },
+      {
+        "shot": 3,
+        "timecode": "00:10-00:17",
+        "prompt_en": "Vertical 9:16 video, medium shot. Rian arrogantly throws loose coins onto the table, points mockingly at Jono's torn clothes, and rudely pushes his shoulder.",
+        "camera_motion": "Handheld camera shaking slightly to show tension",
+        "sound_fx": "Coins clattering on the wooden table, aggressive push sound"
+      },
+      {
+        "shot": 4,
+        "timecode": "00:17-00:25",
+        "prompt_en": "Vertical 9:16 video, wide shot. Rian aggressively points at a nearby empty commercial building, gesturing for Jono to get away from the area.",
+        "camera_motion": "Pan right following Rian's hand gesture",
+        "sound_fx": "Arrogant shouting muffled in the background"
+      },
+      {
+        "shot": 5,
+        "timecode": "00:25-00:35",
+        "prompt_en": "Vertical 9:16 video, dramatic medium shot. A professional bank manager in a sharp suit arrives, respectfully bowing to Jono and opening a briefcase full of cash and property keys.",
+        "camera_motion": "Slow cinematic zoom in on the briefcase opening",
+        "sound_fx": "Suspenseful orchestral swell, briefcase latch click"
+      },
+      {
+        "shot": 6,
+        "timecode": "00:35-00:45",
+        "prompt_en": "Vertical 9:16 video, emotional wide shot. Rian is now pale and terrified, kneeling and begging for forgiveness on the street. Jono remains calm, smiling gently while pouring iced tea.",
+        "camera_motion": "Pull back to reveal the dramatic contrast between the two men",
+        "sound_fx": "Dramatic resolution chord, pouring liquid sound, wind blowing"
+      }
+    ]
+  },
+  "distribusi": {
+    "teks_thumbnail": "DIHINA KASAR! Penjual Angkringan Ini Ternyata Pemilik Asli Mall!",
+    "caption_postingan": "Gila sih ini! Niat hati mau ngelayani pembeli sombong, eh malah ketahuan kalau dia owner asli dari mall tempat mangkal. Mampus kan, langsung pucat pasi! 😱 Jangan nilai orang dari penampilannya ya guys. Tonton sampai habis biar puas lihat endingnya! 🔥\n\n#SultanAngkringan #DramaIndonesia #KisahNyata #PlotTwist",
+    "hashtags": [
+      "SultanAngkringan",
+      "DramaIndonesia",
+      "ShortMovie",
+      "PlotTwist",
+      "TrendingTikTok",
+      "FYP",
+      "KisahNyata",
+      "DramaViral",
+      "VideoMenarik",
+      "NihBukanSembarang"
+    ]
+  }
+}
