@@ -1,0 +1,117 @@
+{
+  "tanggal": "2026-12-09",
+  "jam": "19:10 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "POV Warteg / Angkringan",
+  "ide": {
+    "judul": "Sultan Sewaktu Sruput Kopi Jos",
+    "karakter": {
+      "protagonis": "Mas Joyo (penjaga angkringan sederhana)",
+      "antagonis": "Doni (pelanggan sombong, pamer mobil sport pinjaman)"
+    },
+    "situasi_penghinaan": "Doni datang ke angkringan dengan gaya songong, memesan makanan ala kadarnya lalu menghina Mas Joyo habis-habisan karena dianggap miskin, bau asap, dan tidak punya masa depan hanya karena memakai celana pendek dan sandal jepit jadoel.",
+    "plot_twist": "Saat Doni ingin membayar, kartunya ditolak karena saldo habis untuk cicilan mobil. Tiba-tiba datang rombongan investor asing dan direktur bank besar yang langsung mencium tangan Mas Joyo, memanggilnya 'Owner Utama' dari seluruh lahan ruko elit di kawasan tersebut termasuk tempat angkringan mangkal.",
+    "ending": "Mas Joyo dengan tenang melunasi semua tagihan Doni pakai uang pecahan seratus ribuan segepok, lalu mengusir Doni secara halus dengan berkata 'Lain kali kalau numpang ngopi, adabnya dipakai dulu, Mas'."
+  },
+  "naskah": {
+    "hook_awal": "Gaya boleh kaya sewaan, tapi giliran bayar kopi malah bikin malu!",
+    "naskah_voiceover_lengkap": "Sore itu, angkringan Mas Joyo kedatangan tamu songong bernama Doni. Pamer mobil sport pinjaman, Doni langsung menghina Mas Joyo habis-habisan karena dianggap miskin dan bau asap. Puncaknya saat mau bayar, kartu Doni ditolak karena saldo habis buat cicilan! Seketika, suasana berubah drastis saat rombongan investor asing datang dan mencium tangan Mas Joyo, memanggilnya 'Owner Utama' kawasan elit ini. Dengan tenang, Mas Joyo menaruh segepok uang buat melunasi tagihan Doni dan berkata: 'Lain kali kalau numpang ngopi, adabnya dipakai dulu, Mas.'",
+    "timeline": [
+      {
+        "detik": "00:00-00:06",
+        "dialog_narasi": "Gaya boleh kaya sewaan, tapi giliran bayar kopi malah bikin malu!",
+        "visual_aksi": "Doni turun dari mobil sport dengan sombong memakai jas mahal, sementara Mas Joyo santai pakai celana pendek dan sandal jepit melayani di angkringan.",
+        "teks_layar": "SULTAN SEWAKTU SRUPUT KOPI JOS"
+      },
+      {
+        "detik": "00:06-00:20",
+        "dialog_narasi": "Sore itu Doni menghina Mas Joyo habis-habisan, mengira sang penjaga angkringan adalah orang miskin tanpa masa depan.",
+        "visual_aksi": "Doni menunjuk-nunjuk muka Mas Joyo sambil tertawa meremehkan, memesan kopi jos, lalu melempar dompet di atas meja.",
+        "teks_layar": "Pamer Mobil, Hina Penjaga Angkringan"
+      },
+      {
+        "detik": "00:20-00:35",
+        "dialog_narasi": "Puncaknya tiba. Saat mau bayar, kartu Doni ditolak karena saldonya ludes buat cicilan mobil.",
+        "visual_aksi": "Mesin EDC berbunyi 'TRANSAKSI DITOLAK'. Wajah Doni mendadak pucat pasi, keringat dingin mengucur.",
+        "teks_layar": "Kartu Ditolak! Saldo Ludes!"
+      },
+      {
+        "detik": "00:35-00:50",
+        "dialog_narasi": "Tiba-tiba, rombongan investor asing dan direktur bank datang, lalu mencium tangan Mas Joyo sebagai Owner Utama kawasan elit!",
+        "visual_aksi": "Beberapa pria berjas rapi membungkuk hormat dan mencium tangan Mas Joyo, menyebutnya pemilik sah seluruh ruko di kawasan itu.",
+        "teks_layar": "Plot Twist: Pemilik Asli Kawasan Elit!"
+      },
+      {
+        "detik": "00:50-01:00",
+        "dialog_narasi": "Mas Joyo melunasi tagihan Doni dengan segepok uang cash, lalu mengusirnya secara halus.",
+        "visual_aksi": "Mas Joyo melempar segepok uang seratus ribuan di depan Doni yang tertunduk malu, lalu tersenyum dingin.",
+        "teks_layar": "Adab Lebih Mahal Dari Mobil Sport"
+      }
+    ]
+  },
+  "visual_prompts": [
+    {
+      "character_consistency": "Consistent characters: Doni, an arrogant young man in an expensive tailored suit and slicked-back hair; Mas Joyo, a humble middle-aged man with a friendly face, wearing casual shorts and flip-flops at a traditional Indonesian street food stall (angkringan).",
+      "shots": [
+        {
+          "shot": 1,
+          "timecode": "00:00-00:06",
+          "prompt_en": "Vertical 9:16 cinematic shot. An arrogant young man in an expensive suit steps out of a sleek sports car with a smug expression. In the background, a humble middle-aged man in shorts and flip-flops calmly serves drinks at a traditional roadside food cart (angkringan). Dramatic lighting, photorealistic, 4k.",
+          "camera_motion": "Slow pan down from the luxury car to the street stall.",
+          "sound_fx": "Sound of sports car door closing and bustling street ambiance."
+        },
+        {
+          "shot": 2,
+          "timecode": "00:06-00:13",
+          "prompt_en": "Vertical 9:16 cinematic shot. The arrogant man in the suit points his finger mockingly and laughs condescendingly at the humble food stall owner, who remains calm and unimpressed. Neon lights of the street stall glowing at dusk, hyper-detailed, dramatic shadows.",
+          "camera_motion": "Push in slowly on the arrogant man's face.",
+          "sound_fx": "Mocking laughter and ambient street sounds."
+        },
+        {
+          "shot": 3,
+          "timecode": "00:13-00:20",
+          "prompt_en": "Vertical 9:16 close-up shot. The arrogant man throws a thick leather wallet aggressively onto the wooden table of the food stall, demanding a cup of traditional charcoal coffee (kopi jos). Cinematic lighting, shallow depth of field, 4k resolution.",
+          "camera_motion": "Fast zoom in on the wallet hitting the wooden table.",
+          "sound_fx": "Thud sound of the wallet hitting the table."
+        },
+        {
+          "shot": 4,
+          "timecode": "00:20-00:35",
+          "prompt_en": "Vertical 9:16 medium shot. A portable EDC credit card machine displays a bright red screen with 'DECLINED'. The arrogant man's face turns pale white, cold sweat dripping down his forehead, looking extremely shocked and embarrassed. Cinematic tension, dramatic expression.",
+          "camera_motion": "Static shot with a sudden digital glitch effect on the screen.",
+          "sound_fx": "Electronic buzzer sound of a declined transaction."
+        },
+        {
+          "shot": 5,
+          "timecode": "00:35-00:50",
+          "prompt_en": "Vertical 9:16 wide cinematic shot. A group of wealthy foreign investors and bank directors in sharp business suits suddenly arrive, bowing deeply and respectfully kissing the hand of the humble food stall owner. The background reveals upscale modern commercial buildings. Cinematic lighting, grand atmosphere.",
+          "camera_motion": "Pan right following the investors bowing to the humble owner.",
+          "sound_fx": "Respectful murmurs and ambient upscale city noise."
+        },
+        {
+          "shot": 6,
+          "timecode": "00:50-01:00",
+          "prompt_en": "Vertical 9:16 medium close-up shot. The humble food stall owner casually drops a thick stack of Indonesian Rupiah cash onto the table in front of the arrogant man, who is now bowing his head in deep shame. The owner gives a cold, confident smile. Cinematic dramatic lighting, 4k.",
+          "camera_motion": "Slow zoom out revealing the defeated arrogant man.",
+          "sound_fx": "Thud of cash stack landing on the table and a cold wind blowing."
+        }
+      ]
+    }
+  ],
+  "distribusi": {
+    "teks_thumbnail": "NGOBROL DI WARKOP, TERNYATA YANG DUDUK SULTAN ASLI?!",
+    "caption_postingan": "Cuma ngeteh & seruput kopi jos, gak nyangka bakal berurusan sama pemilik tanah seluas kota! 😱 Dari cengkerisan pinggir jalan langsung jadi sultan dadakan. Emang boleh sekeberuntungan ini?! Nonton selengkapnya di bio ya! ✨☕️ #DramaIndonesia #KopiJos",
+    "hashtags": [
+      "#SultanKopiJos",
+      "#DramaWarkop",
+      "#KisahSultan",
+      "#FilmPendek",
+      "#DramaViral",
+      "#RekomendasiFilm",
+      "#TikTokArtis",
+      "#PlotTwist",
+      "#SultanDadakan",
+      "#fyp"
+    ]
+  }
+}
