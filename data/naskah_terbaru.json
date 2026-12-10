@@ -1,121 +1,120 @@
 {
   "tanggal": "2026-12-10",
-  "jam": "07:38 WIB",
-  "mode": "AI Live Generation (Gemini)",
-  "kategori": "Tukang Bakso Kaki Lima Sultan",
+  "jam": "21:56 WIB",
+  "mode": "Jaring Pengaman (Editorial Viral Template)",
+  "kategori": "POV Warteg / Angkringan",
   "ide": {
-    "judul": "Semangkuk Bakso Sang Pewaris Tunggal",
+    "kategori": "POV Warteg / Angkringan",
+    "judul": "MAKAN DI WARTEG BAJU KUSUT, PAS BAYAR SALDO 85 MILIAR!",
     "karakter": {
-      "protagonis": "Arya, pemuda sederhana berkaus oblong yang berjualan bakso gerobak kaki lima, sebenarnya adalah pewaris tunggal konsorsium Adhitama Group yang sedang riset pasar langsung.",
-      "antagonis": "Riko, manajer cabang arogan yang suka pamer mobil sport cicilan dan gemar merendahkan rakyat jelata demi memikat kekasih barunya."
+      "protagonis": "Rian (23 tahun, kaos oblong putih lusuh, celana pendek, sandal jepit)",
+      "antagonis": "Danu (30 tahun, kemeja rapi mengkilap, jam tangan emas kw, pamer kunci mobil cicilan)"
     },
-    "situasi_penghinaan": "Riko menabrak gerobak bakso Arya hingga kuahnya tumpah mengotori sepatunya. Bukannya minta maaf, Riko malah menendang panci bakso Arya, melempar uang seratus ribu ke comberan, dan memaksa Arya memungutnya sambil menghina bahwa harga diri Arya lebih murah dari semangkuk tetelan.",
-    "plot_twist": "Malam harinya, Riko menghadiri gala dinner penyambutan Direktur Utama Adhitama Group untuk cari muka, namun ia terkejut setengah mati saat melihat Arya naik ke podium utama memakai setelan jas Armani senilai miliaran rupiah dan memegang 80 persen saham perusahaan.",
-    "ending": "Arya memecat Riko di depan seluruh dewan direksi, mencabut fasilitas kreditnya seketika hingga jatuh miskin, lalu memborong seluruh dagangan pedagang kaki lima di sekitar kantor untuk menggelar pesta makan gratis bagi masyarakat kecil."
+    "situasi_penghinaan": "Danu menyindir Rian yang cuma makan nasi setengah sama orek tempe, bilang anak muda sekarang malas dan tidak punya masa depan.",
+    "plot_twist": "Pas mau bayar, kasir bilang total 15 ribu. Rian buka m-banking BCA Prioritas untuk scan QRIS, saldo terlihat 85.420.000.000 rupiah. Rian sekalian bayarin semua orang di warteg.",
+    "ending": "Danu melotot tersedak es teh, langsung buru-buru menyembunyikan kunci mobilnya ke dalam kantong."
   },
   "naskah": {
-    "hook_awal": "Menendang panci bakso dan melempar uang ke comberan? Manajer arogan ini tak sadar baru saja menghancurkan hidupnya sendiri di depan bos pemilik 80% saham perusahaannya!",
-    "naskah_voiceover_lengkap": "Brak! Mobil sport merah menabrak gerobak bakso Arya hingga kuah panas tumpah mengenai sepatu kulit Riko, seorang manajer arogan. Bukannya minta maaf, Riko malah menendang panci bakso Arya hingga berserakan. 'Sepatu gue jutaan, sampah kayak lo nggak bakal mampu ganti! Nih, seratus ribu ambil di comberan. Harga diri lo lebih murah dari semangkuk tetelan!' bentak Riko sambil tertawa bersama pacarnya. Arya hanya tersenyum tipis, menatap tajam plat mobil cicilan Riko tanpa memungut uang itu. Malam harinya di ballroom bintang lima, Riko hadir dengan busana termewah demi cari muka di hadapan Direktur Utama baru Adhitama Group. Namun saat lampu sorot menyala, napas Riko tercekat. Arya berdiri gagah di podium utama dengan setelan jas Armani senilai miliaran rupiah! Sang pembawa acara mengumumkan Arya sebagai pewaris tunggal pemilik 80 persen saham konsorsium. Di hadapan seluruh dewan direksi, Arya menunjuk Riko: 'Riko Pratama, kamu dipecat malam ini juga, dan seluruh fasilitas kredit mobil cicilanmu resmi dicabut!' Sekuriti menyeret Riko yang histeris memohon ampun hingga tersungkur miskin. Sementara itu, Arya memborong seluruh gerobak pedagang kaki lima di sekitar kantor untuk menggelar pesta makan gratis bagi rakyat kecil.",
+    "hook_awal": "Makan di warteg nasi tempe orek, tapi pas buka m-banking saldonya bikin kasir gemetar!",
+    "naskah_voiceover_lengkap": "Anak muda sekarang gayanya doang elit, tapi makan di warteg cuma kuat beli tempe orek! Gaji UMR ya mas? Sini saya traktir es teh biar nggak melas! Rian cuma tersenyum tipis sambil mengunyah kerupuk. Mbak, total semuanya berapa ya sama punya mas yang di sebelah? Lima belas ribu mas... Pas scan QRIS, layar HP Rian menyala. Saldo rekening utama: delapan puluh lima miliar rupiah. Mbak, kembaliannya ambil aja, sama tolong bungkusin 50 porsi buat warga sekitar ya. Pria yang tadi pamer mendadak pucat dan tersedak es tehnya. Jangan pernah nilai isi dompet seseorang dari sandal jepit yang dia pakai! Tulis di komentar: LANJUT PART 2!",
     "timeline": [
       {
-        "detik": "00:00-00:07",
-        "dialog_narasi": "Brak! Mobil sport merah menabrak gerobak bakso Arya hingga kuah panas tumpah mengenai sepatu kulit Riko, seorang manajer arogan.",
-        "visual_aksi": "Close-up bumper mobil sport merah menghantam gerobak bakso. Kuah bakso panas muncrat mengotori sepatu kulit hitam mengkilap.",
-        "teks_layar": "TUKANG BAKSO DITABRAK MANAJER AROGAN!"
+        "detik": "00:00-00:06",
+        "dialog_narasi": "Anak muda sekarang gayanya doang elit, tapi makan di warteg cuma kuat beli tempe orek! Gaji UMR ya mas?",
+        "visual_aksi": "Pria berjas rapi menatap remeh ke arah Rian yang berbaju oblong",
+        "teks_layar": "CUMA KUAT BELI TEMPE OREK?!"
       },
       {
-        "detik": "00:07-00:18",
-        "dialog_narasi": "Bukannya minta maaf, Riko malah menendang panci bakso Arya. 'Ambil seratus ribu ini di comberan! Harga diri lo lebih murah dari semangkuk tetelan!'",
-        "visual_aksi": "Riko menendang panci bakso hingga terguling, lalu melempar uang seratus ribu ke selokan kotor sambil tertawa mengejek. Arya berdiri tenang menatap dingin.",
-        "teks_layar": "'HARGA DIRIMU LEBIH MURAH DARI TETELAN!'"
+        "detik": "00:06-00:15",
+        "dialog_narasi": "Sini saya traktir es teh biar nggak melas! Rian cuma tersenyum tipis sambil mengunyah kerupuk.",
+        "visual_aksi": "Rian tetap santai menyuap nasi tanpa terpancing emosi",
+        "teks_layar": "SINI SAYA TRAKTIR!"
       },
       {
-        "detik": "00:18-00:30",
-        "dialog_narasi": "Arya hanya menatap tajam tanpa memungut uang itu. Malam harinya di ballroom bintang lima, Riko bersiap cari muka menyambut Dirut baru Adhitama Group.",
-        "visual_aksi": "Arya mencatat plat nomor mobil Riko dengan senyum dingin. Transisi cepat ke kemewahan Gala Dinner, Riko memegang segelas sampanye penuh percaya diri.",
-        "teks_layar": "MALAM GALA DINNER ADHITAMA GROUP"
+        "detik": "00:15-00:28",
+        "dialog_narasi": "Mbak, total semuanya berapa ya sama punya mas yang di sebelah? Lima belas ribu mas...",
+        "visual_aksi": "Rian mengeluarkan ponsel titanium hitam dan membuka aplikasi mobile banking",
+        "teks_layar": "TOTAL LIMA BELAS RIBU"
       },
       {
-        "detik": "00:30-00:43",
-        "dialog_narasi": "Lampu sorot menyala, napas Riko tercekat! Arya naik ke podium utama mengenakan setelan jas Armani miliaran rupiah sebagai pewaris tunggal 80 persen saham!",
-        "visual_aksi": "Lampu panggung menyorot Arya yang tampil sangat elegan dengan jas mewah dan jam tangan berlian. Gelas sampanye di tangan Riko jatuh pecah ke lantai.",
-        "teks_layar": "PLOT TWIST: TUKANG BAKSO TERNYATA SANG DIRUT UTAMA!"
+        "detik": "00:28-00:42",
+        "dialog_narasi": "Pas scan QRIS, layar HP menyala. Saldo rekening utama: 85 miliar rupiah! Mbak, sekalian tolong bungkusin 50 porsi buat warga sekitar.",
+        "visual_aksi": "Close up layar HP menampilkan saldo fantastis 85 Miliar. Ibu warteg kaget melotot.",
+        "teks_layar": "SALDO: RP 85.420.000.000"
       },
       {
-        "detik": "00:43-00:53",
-        "dialog_narasi": "Di depan para petinggi, Arya menunjuk Riko: 'Riko Pratama, kamu dipecat malam ini, dan seluruh fasilitas kredit cicilanmu resmi dicabut!'",
-        "visual_aksi": "Arya memegang mikrofon dan menatap dingin ke arah Riko. Satpam langsung meringkus Riko yang berlutut menangis histeris memohon ampun.",
-        "teks_layar": "DIPECAT & MISKIN SEKETIKA!"
+        "detik": "00:42-00:52",
+        "dialog_narasi": "Pria yang tadi pamer mendadak pucat pasi dan tersedak es tehnya, buru-buru menyembunyikan kunci mobilnya.",
+        "visual_aksi": "Danu batuk-batuk syok, tangannya gemetar menaruh gelas es teh",
+        "teks_layar": "LANGSUNG KERINGAT DINGIN!"
       },
       {
-        "detik": "00:53-01:00",
-        "dialog_narasi": "Saat Riko diseret keluar, Arya memborong seluruh gerobak PKL di sekitar kantor untuk menggelar pesta makan gratis bagi masyarakat kecil.",
-        "visual_aksi": "Riko diseret satpam ke luar gedung. Scene beralih ke halaman kantor yang dipenuhi gerobak kaki lima, Arya tersenyum hangat makan bakso bersama rakyat jelata.",
-        "teks_layar": "PEWARIS SEJATI MERANGKUL RAKYAT KECIL"
+        "detik": "00:52-00:60",
+        "dialog_narasi": "Jangan pernah nilai isi dompet seseorang dari sandal jepit yang dia pakai! Tulis di komentar: LANJUT PART 2!",
+        "visual_aksi": "Rian melangkah keluar santai dijemput mobil Alphard hitam",
+        "teks_layar": "KOMEN: LANJUT PART 2!"
       }
     ]
   },
   "visual_prompts": {
-    "character_consistency": "Arya: 24-year-old Indonesian male, sharp handsome jawline, piercing dark eyes, athletic build, short textured black hair; transitions from humble street vendor in a simple faded dark t-shirt and apron to a commanding billionaire heir in a bespoke midnight-blue Armani tuxedo with a luxury diamond timepiece. Riko: 30-year-old arrogant corporate manager, slicked-back undercut hair, sharp sneering features, wearing a flashy designer grey suit and glossy black leather dress shoes.",
+    "character_consistency": "Rian: 24-year-old Asian man, humble casual t-shirt and shorts, calm smile. Danu: 30-year-old Asian man, sleek combed hair, sharp collared shirt, haughty expression.",
     "shots": [
       {
         "shot": 1,
-        "timecode": "00:00-00:07",
-        "prompt_en": "Cinematic vertical 9:16 low-angle shot. The gleaming front bumper of a red exotic sports car violently collides with a traditional wooden bakso noodle cart on an urban street. Flying broken glass, bouncing meatballs, and a cascade of steaming hot, oily broth splash violently across polished black Italian leather dress shoes on wet pavement. Ultra-realistic, slow-motion impact, dramatic street lighting.",
-        "camera_motion": "Low-angle whip pan followed by slow-motion crash impact zoom",
-        "sound_fx": "Loud screeching tires, violent wooden crash, sizzling liquid splatter, hissing steam"
+        "timecode": "00:00-00:06",
+        "prompt_en": "Vertical 9:16, low angle shot inside a vibrant Indonesian warteg street food stall. An arrogant well-dressed man pointing mocking finger at a humble young customer eating simple food. Cinematic dramatic lighting, hyper-realistic, 4k.",
+        "camera_motion": "Slow zoom in",
+        "sound_fx": "Street ambiance, arrogant chuckle"
       },
       {
         "shot": 2,
-        "timecode": "00:07-00:18",
-        "prompt_en": "Vertical 9:16 medium shot. Riko, an arrogant businessman with slicked-back hair, viciously kicks over a dented stainless steel broth pot, sending boiling soup across the asphalt. He sneers condescendingly, tossing a crumpled hundred-thousand rupiah banknote into a muddy roadside gutter. In the background, Arya stands motionless in a vendor apron, projecting an aura of lethal composure with cold, calculating eyes.",
-        "camera_motion": "Dynamic low tracking shot following the kick, tilting up to Arya's stoic face",
-        "sound_fx": "Metallic clang of kicked pot, splashing gutter water, haughty mocking laughter, ambient city rumble"
+        "timecode": "00:06-00:15",
+        "prompt_en": "Vertical 9:16, medium shot of young humble Asian man in simple white shirt calmly smiling, holding food spoon, completely unfazed. Warm soft lighting, depth of field.",
+        "camera_motion": "Static focus",
+        "sound_fx": "Chewing sound, soft background clatter"
       },
       {
         "shot": 3,
-        "timecode": "00:18-00:30",
-        "prompt_en": "Vertical 9:16 dual-sequence shot. Close-up on Arya looking at the sports car's license plate, a chilling smirk appearing on his lips. Rapid seamless whip-pan transition into an opulent five-star hotel ballroom illuminated by crystal chandeliers. Riko, clad in a sleek grey suit, stands confidently holding a glass of champagne, schmoozing and laughing with elite corporate executives under warm golden lights.",
-        "camera_motion": "Quick zoom into Arya's eyes, whip-pan transition, smooth dolly glide around Riko",
-        "sound_fx": "Whoosh transition, clinking champagne glasses, classical string quartet, muffled elite chatter"
+        "timecode": "00:15-00:28",
+        "prompt_en": "Vertical 9:16, close up of a luxury titanium smartphone in a casual hand scanning QR code at wooden counter. Screen glowing brightly.",
+        "camera_motion": "Tracking shot",
+        "sound_fx": "QR scan beep"
       },
       {
         "shot": 4,
-        "timecode": "00:30-00:43",
-        "prompt_en": "Vertical 9:16 dramatic reveal. Blinding theatrical spotlights converge onto the central grand podium. Arya steps out majestically, completely transformed in a multimillion-dollar bespoke midnight-blue Armani tuxedo, a glistening diamond wristwatch, and an aura of pure billionaire authority. Rapid cut to Riko's face draining of color, jaw dropping in horror as his fingers go limp, his champagne flute crashing and shattering on the polished marble floor.",
-        "camera_motion": "Dramatic upward tilt revealing Arya, sudden snap-zoom into Riko's terrified eyes",
-        "sound_fx": "Dramatic bass drop boom, brilliant spotlight buzz, crystal glass shattering loudly on marble, sharp gasp"
+        "timecode": "00:28-00:42",
+        "prompt_en": "Vertical 9:16, extreme macro close up of banking app screen showing astronomical balance 'Rp 85,420,000,000'. High-tech screen reflection in stunned female cashier's eyes.",
+        "camera_motion": "Crash zoom",
+        "sound_fx": "Dramatic bass drop horn"
       },
       {
         "shot": 5,
-        "timecode": "00:43-00:53",
-        "prompt_en": "Vertical 9:16 high-tension medium shot. Standing behind the grand corporate rostrum, Arya holds a golden microphone, his piercing gaze locked directly onto Riko as he points an authoritative finger forward. Two burly black-suited security guards instantly overpower Riko, pinning him down as he drops to his knees on the plush red carpet, weeping hysterically and clasping his hands together in desperate plea.",
-        "camera_motion": "Slow forward push-in toward Arya's stern command, quick pan down to Riko kneeling in disgrace",
-        "sound_fx": "Deep commanding voice reverberating through audio speakers, frantic crying, scuffling footsteps, crowd murmurs of shock"
+        "timecode": "00:42-00:52",
+        "prompt_en": "Vertical 9:16, wide angle of arrogant man choking on his iced tea, eyes wide in absolute shock, trembling hands hiding car keys on wooden table.",
+        "camera_motion": "Slight shake",
+        "sound_fx": "Choking cough, glass thud"
       },
       {
         "shot": 6,
-        "timecode": "00:53-01:00",
-        "prompt_en": "Vertical 9:16 warm cinematic wide shot. In the blurred background, security guards drag the humiliated Riko out through grand revolving glass doors into the rainy night. In the bright foreground courtyard, dozens of colorful traditional street food carts line the corporate plaza. Arya, with loosened silk tie and rolled-up tuxedo sleeves, smiles warmly as he eats a bowl of bakso together with smiling everyday workers and street children under festive string lights.",
-        "camera_motion": "Smooth crane shot rising gently while pulling back over the joyful night gathering",
-        "sound_fx": "Muffled desperate shouts fading away, cheerful communal chatter, lively street food sizzling, heartwarming orchestral swell"
+        "timecode": "00:52-00:60",
+        "prompt_en": "Vertical 9:16, cinematic outdoor shot of the young humble man stepping into a luxury black executive van parked outside humble street stall. Epic sunset rim lighting.",
+        "camera_motion": "Slow dolly out",
+        "sound_fx": "Car door slide, triumphant rising strings"
       }
     ]
   },
   "distribusi": {
-    "teks_thumbnail": "DIHINA CUMA TUKANG BAKSO?! 😱 BEGITU BUKA IDENTITAS ASLI, SEMUA LANGSUNG SUJUD! 💸🔥",
-    "caption_postingan": "Jangan pernah menilai seseorang hanya dari semangkuk bakso! 🍜 Pria yang dihina dan diremehkan ini ternyata bukan orang sembarangan, melainkan Pewaris Tunggal tahta konglomerat terbesar! 😱💸 Tonton aksinya saat membungkam orang-orang sombong yang dulu menindasnya. Puas banget liat endingnya! Menurut kalian, pelajaran apa yang bisa diambil dari kisah ini? Tulis di kolom komentar ya! 👇🔥",
+    "teks_thumbnail": "SALDO 85 MILIAR DI WARTEG!",
+    "caption_postingan": "Makanya mas, jangan suka meremehkan orang dari penampilannya! Siapa sangka yang makan tempe orek ternyata pemilik kawasan ruko 😱 Komen 'LANJUT' buat Part 2!",
     "hashtags": [
-      "#SemangkukBaksoSangPewarisTunggal",
-      "#DramaPendek",
-      "#DramaTikTok",
-      "#PewarisTunggal",
-      "#DramaViral",
-      "#PlotTwist",
-      "#DramaSeru",
-      "#TrendingTikTok",
-      "#ReelsDrama",
-      "#KisahNyata"
+      "#ceritahidup",
+      "#sultanmenyamar",
+      "#drama",
+      "#reelsdrama",
+      "#povwarteg",
+      "#viraltiktok",
+      "#kisahnyata",
+      "#karma"
     ]
   }
 }
