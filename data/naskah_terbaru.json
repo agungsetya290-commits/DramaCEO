@@ -1,120 +1,121 @@
 {
-  "tanggal": "2026-12-10",
-  "jam": "21:56 WIB",
-  "mode": "Jaring Pengaman (Editorial Viral Template)",
-  "kategori": "POV Warteg / Angkringan",
+  "tanggal": "2026-12-11",
+  "jam": "10:04 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "Tukang Bakso Kaki Lima Sultan",
   "ide": {
-    "kategori": "POV Warteg / Angkringan",
-    "judul": "MAKAN DI WARTEG BAJU KUSUT, PAS BAYAR SALDO 85 MILIAR!",
+    "judul": "Semangkuk Bakso Pewaris Tahta",
     "karakter": {
-      "protagonis": "Rian (23 tahun, kaos oblong putih lusuh, celana pendek, sandal jepit)",
-      "antagonis": "Danu (30 tahun, kemeja rapi mengkilap, jam tangan emas kw, pamer kunci mobil cicilan)"
+      "protagonis": "Arya, pemuda sederhana penjual bakso kaki lima yang ternyata pewaris tunggal konglomerat Adhitama Group yang sedang menjalani ujian penyamaran.",
+      "antagonis": "Reno, teman lama Arya yang arogan dan kini menjabat sebagai manajer di sebuah perusahaan elit."
     },
-    "situasi_penghinaan": "Danu menyindir Rian yang cuma makan nasi setengah sama orek tempe, bilang anak muda sekarang malas dan tidak punya masa depan.",
-    "plot_twist": "Pas mau bayar, kasir bilang total 15 ribu. Rian buka m-banking BCA Prioritas untuk scan QRIS, saldo terlihat 85.420.000.000 rupiah. Rian sekalian bayarin semua orang di warteg.",
-    "ending": "Danu melotot tersedak es teh, langsung buru-buru menyembunyikan kunci mobilnya ke dalam kantong."
+    "situasi_penghinaan": "Reno dan kekasihnya sengaja mampir ke warung bakso Arya, menumpahkan kuah panas ke celemek Arya, mencemooh masa depannya yang dianggap suram, lalu melempar uang ke tanah sambil menyuruh Arya membersihkan sepatunya yang terkena cipratan.",
+    "plot_twist": "Iring-iringan mobil mewah Rolls-Royce tiba di pinggir jalan, para pengawal berjas hitam membungkuk hormat kepada Arya, dan sekretaris utama mengumumkan masa ujian kerendahan hati Arya telah selesai serta menyerahkan dokumen kepemilikan gedung perkantoran tempat Reno bekerja kepadanya.",
+    "ending": "Reno syok dan bersujud memohon ampun saat tahu bos tertinggi barunya adalah tukang bakso yang ia hina, namun Arya dengan tenang memecat Reno di tempat dan memborong bakso untuk dibagikan gratis kepada warga sekitar."
   },
   "naskah": {
-    "hook_awal": "Makan di warteg nasi tempe orek, tapi pas buka m-banking saldonya bikin kasir gemetar!",
-    "naskah_voiceover_lengkap": "Anak muda sekarang gayanya doang elit, tapi makan di warteg cuma kuat beli tempe orek! Gaji UMR ya mas? Sini saya traktir es teh biar nggak melas! Rian cuma tersenyum tipis sambil mengunyah kerupuk. Mbak, total semuanya berapa ya sama punya mas yang di sebelah? Lima belas ribu mas... Pas scan QRIS, layar HP Rian menyala. Saldo rekening utama: delapan puluh lima miliar rupiah. Mbak, kembaliannya ambil aja, sama tolong bungkusin 50 porsi buat warga sekitar ya. Pria yang tadi pamer mendadak pucat dan tersedak es tehnya. Jangan pernah nilai isi dompet seseorang dari sandal jepit yang dia pakai! Tulis di komentar: LANJUT PART 2!",
+    "hook_awal": "Menghina tukang bakso kaki lima, pria sombong ini tidak sadar bos tertinggi perusahaannya ada di depannya!",
+    "naskah_voiceover_lengkap": "Jangan pernah menilai seseorang hanya dari pakaiannya. Hari ini Reno merasa di atas angin, menyiram kuah panas dan melempar uang ke tanah untuk menghina Arya, sahabat lamanya yang berjualan bakso. Reno menuntut Arya bersujud membersihkan sepatunya. Namun, roda nasib berputar lebih cepat dari dugaan. Tiga mobil Rolls-Royce hitam tiba-tiba berhenti. Puluhan pria berjas membungkuk hormat kepada sang penjual bakso. Ujian kerendahan hati pewaris tunggal Adhitama Group telah usai, dan gedung tempat Reno bekerja kini resmi berpindah tangan ke Arya. Saat Reno berlutut memohon ampun, segalanya sudah terlambat. Kesombongan hanya mengantarkannya pada kehancuran.",
     "timeline": [
       {
-        "detik": "00:00-00:06",
-        "dialog_narasi": "Anak muda sekarang gayanya doang elit, tapi makan di warteg cuma kuat beli tempe orek! Gaji UMR ya mas?",
-        "visual_aksi": "Pria berjas rapi menatap remeh ke arah Rian yang berbaju oblong",
-        "teks_layar": "CUMA KUAT BELI TEMPE OREK?!"
+        "detik": "00:00-00:08",
+        "dialog_narasi": "Reno: 'Ups, tumpah! Lagian jadi orang kok nasibnya cuma mentok di gerobak bakso, Arya!'",
+        "visual_aksi": "Close-up dramatis mangkuk bakso dimiringkan, kuah panas mengguyur celemek lusuh Arya. Reno menyeringai puas didampingi pacarnya yang tertawa sinis.",
+        "teks_layar": "DIHINA DAN DISIRAM KUAH PANAS"
       },
       {
-        "detik": "00:06-00:15",
-        "dialog_narasi": "Sini saya traktir es teh biar nggak melas! Rian cuma tersenyum tipis sambil mengunyah kerupuk.",
-        "visual_aksi": "Rian tetap santai menyuap nasi tanpa terpancing emosi",
-        "teks_layar": "SINI SAYA TRAKTIR!"
+        "detik": "00:08-00:18",
+        "dialog_narasi": "Reno: 'Nih, sejuta buat ganti celemek lo. Tapi bersihin dulu sepatu gue pakai tangan lo sekarang!'",
+        "visual_aksi": "Reno melempar beberapa lembar uang seratus ribuan ke tanah berlumpur, lalu menunjuk ujung sepatunya yang terkena cipratan.",
+        "teks_layar": "DISURUH BERSUJUD DEMI UANG"
       },
       {
-        "detik": "00:15-00:28",
-        "dialog_narasi": "Mbak, total semuanya berapa ya sama punya mas yang di sebelah? Lima belas ribu mas...",
-        "visual_aksi": "Rian mengeluarkan ponsel titanium hitam dan membuka aplikasi mobile banking",
-        "teks_layar": "TOTAL LIMA BELAS RIBU"
+        "detik": "00:18-00:26",
+        "dialog_narasi": "Arya: 'Uang tidak bisa membeli martabat, Reno.'",
+        "visual_aksi": "Arya menatap Reno dengan tatapan tenang dan dingin, sama sekali tidak berniat mengambil uang di tanah.",
+        "teks_layar": "TETAP TENANG MESKI DIINJAK"
       },
       {
-        "detik": "00:28-00:42",
-        "dialog_narasi": "Pas scan QRIS, layar HP menyala. Saldo rekening utama: 85 miliar rupiah! Mbak, sekalian tolong bungkusin 50 porsi buat warga sekitar.",
-        "visual_aksi": "Close up layar HP menampilkan saldo fantastis 85 Miliar. Ibu warteg kaget melotot.",
-        "teks_layar": "SALDO: RP 85.420.000.000"
+        "detik": "00:26-00:38",
+        "dialog_narasi": "VO: 'Namun kesombongan Reno langsung terbungkam oleh deru mesin yang membelah jalanan.'",
+        "visual_aksi": "Iring-iringan tiga mobil mewah Rolls-Royce hitam berhenti mendadak di depan gerobak. Pengawal berjas hitam bergegas turun dan membuat barisan barikade.",
+        "teks_layar": "IRING-IRINGAN MOBIL MEWAH TIBA"
       },
       {
-        "detik": "00:42-00:52",
-        "dialog_narasi": "Pria yang tadi pamer mendadak pucat pasi dan tersedak es tehnya, buru-buru menyembunyikan kunci mobilnya.",
-        "visual_aksi": "Danu batuk-batuk syok, tangannya gemetar menaruh gelas es teh",
-        "teks_layar": "LANGSUNG KERINGAT DINGIN!"
+        "detik": "00:38-00:48",
+        "dialog_narasi": "Sekretaris: 'Hormat kami, Tuan Muda Arya. Ujian penyamaran Anda selesai. Gedung Menara Elit tempat kantor pria ini bekerja, kini 100% milik Anda.'",
+        "visual_aksi": "Seorang sekretaris wanita elegan membungkuk 90 derajat di depan Arya, menyerahkan map berlambang emas Adhitama Group ke tangan Arya.",
+        "teks_layar": "PEWARIS TUNGGAL ADHITAMA GROUP"
       },
       {
-        "detik": "00:52-00:60",
-        "dialog_narasi": "Jangan pernah nilai isi dompet seseorang dari sandal jepit yang dia pakai! Tulis di komentar: LANJUT PART 2!",
-        "visual_aksi": "Rian melangkah keluar santai dijemput mobil Alphard hitam",
-        "teks_layar": "KOMEN: LANJUT PART 2!"
+        "detik": "00:48-00:60",
+        "dialog_narasi": "Arya: 'Mulai detik ini, kamu dipecat. Dan untuk warga sekitar, hari ini semua bakso gratis!'",
+        "visual_aksi": "Reno jatuh berlutut memegangi kaki Arya sambil memohon histeris. Arya melangkah melewatinya dengan wibawa, tersenyum membagikan mangkuk bakso ke warga sekitar.",
+        "teks_layar": "DIPECAT DI TEMPAT! JANGAN HINA ORANG KECIL"
       }
     ]
   },
   "visual_prompts": {
-    "character_consistency": "Rian: 24-year-old Asian man, humble casual t-shirt and shorts, calm smile. Danu: 30-year-old Asian man, sleek combed hair, sharp collared shirt, haughty expression.",
+    "character_consistency": "Arya: Indonesian male, late 20s, sharp stoic facial features, athletic lean build, wearing a faded casual t-shirt and worn canvas apron, later revealing an aura of powerful elite royalty. Reno: Indonesian male, late 20s, slicked-back hairstyle, trendy branded luxury streetwear, snobbish and expressive arrogant face. Secretary: Indonesian female, early 30s, impeccable black executive pant-suit, sleek hair bun, authoritative yet deeply respectful posture.",
     "shots": [
       {
         "shot": 1,
-        "timecode": "00:00-00:06",
-        "prompt_en": "Vertical 9:16, low angle shot inside a vibrant Indonesian warteg street food stall. An arrogant well-dressed man pointing mocking finger at a humble young customer eating simple food. Cinematic dramatic lighting, hyper-realistic, 4k.",
-        "camera_motion": "Slow zoom in",
-        "sound_fx": "Street ambiance, arrogant chuckle"
+        "timecode": "00:00-00:08",
+        "prompt_en": "Vertical 9:16 video. Dramatic close-up high-speed slow motion of a tilted ceramic bowl dumping hot steaming meatball broth directly onto Arya's worn canvas apron. Steam rises vividly against the street cart background. In the foreground, Reno smirks with cruel satisfaction, his glamorous girlfriend laughing mockingly beside him under harsh daylight.",
+        "camera_motion": "Low-angle dynamic push-in with slight Dutch tilt",
+        "sound_fx": "Sizzling hot broth splashing onto wet fabric, cruel mocking laughter, subtle roadside ambient drone"
       },
       {
         "shot": 2,
-        "timecode": "00:06-00:15",
-        "prompt_en": "Vertical 9:16, medium shot of young humble Asian man in simple white shirt calmly smiling, holding food spoon, completely unfazed. Warm soft lighting, depth of field.",
-        "camera_motion": "Static focus",
-        "sound_fx": "Chewing sound, soft background clatter"
+        "timecode": "00:08-00:18",
+        "prompt_en": "Vertical 9:16 video. Reno arrogantly flicking several Indonesian 100,000 rupiah red banknotes down onto a muddy gravel puddle. The camera captures the money floating in dirty water before tilting up to Reno rudely pointing his splashed designer Italian leather shoe toward Arya, gesturing demandingly for him to kneel.",
+        "camera_motion": "High-angle tilt down following the falling bills, then snapping back up to Reno's sneering face",
+        "sound_fx": "Paper bills rustling and splashing into wet mud, aggressive snapping of fingers, muffled street murmurs"
       },
       {
         "shot": 3,
-        "timecode": "00:15-00:28",
-        "prompt_en": "Vertical 9:16, close up of a luxury titanium smartphone in a casual hand scanning QR code at wooden counter. Screen glowing brightly.",
-        "camera_motion": "Tracking shot",
-        "sound_fx": "QR scan beep"
+        "timecode": "00:18-00:26",
+        "prompt_en": "Vertical 9:16 video. Tight cinematic portrait shot of Arya standing completely motionless, ignoring the money at his feet. His expression is cold, unflinching, and intensely regal despite the stained apron. Cinematic golden rim lighting outlines his dignified profile with extreme shallow depth of field.",
+        "camera_motion": "Slow, steady push-in to Arya's piercing, unblinking eyes",
+        "sound_fx": "Tense low-frequency bass drone, sudden ambient quietness, deep heavy heartbeat pulse"
       },
       {
         "shot": 4,
-        "timecode": "00:28-00:42",
-        "prompt_en": "Vertical 9:16, extreme macro close up of banking app screen showing astronomical balance 'Rp 85,420,000,000'. High-tech screen reflection in stunned female cashier's eyes.",
-        "camera_motion": "Crash zoom",
-        "sound_fx": "Dramatic bass drop horn"
+        "timecode": "00:26-00:38",
+        "prompt_en": "Vertical 9:16 video. A dramatic motorcade of three gleaming black Rolls-Royce Phantoms screeches to an abrupt halt directly in front of the modest street meatball stall. Men in matching tailored black suits and earpieces swiftly disembark in synchronized motion, instantly forming a tight, formidable human security barricade facing Arya.",
+        "camera_motion": "Fast ground-level tracking shot rising into a wide panoramic upward sweep",
+        "sound_fx": "Heavy V12 engine roar, sharp tire screech on asphalt, simultaneous heavy car doors slamming shut, rhythmic tactical footsteps"
       },
       {
         "shot": 5,
-        "timecode": "00:42-00:52",
-        "prompt_en": "Vertical 9:16, wide angle of arrogant man choking on his iced tea, eyes wide in absolute shock, trembling hands hiding car keys on wooden table.",
-        "camera_motion": "Slight shake",
-        "sound_fx": "Choking cough, glass thud"
+        "timecode": "00:38-00:48",
+        "prompt_en": "Vertical 9:16 video. An elegant corporate female secretary performing a profound 90-degree bow before the humble cart vendor Arya. She respectfully presents a sleek black leather portfolio embossed with a gleaming gold 'Adhitama Group' emblem into Arya's hands. In the out-of-focus background, Reno freezes with wide, bloodshot eyes and an open mouth in sheer horror.",
+        "camera_motion": "Low-angle smooth pedestal pan moving up from the bow to Arya receiving the folder",
+        "sound_fx": "Crisp leather folder opening, rustle of fine suit fabric, sharp gasp of shock, grand swelling orchestral swell"
       },
       {
         "shot": 6,
-        "timecode": "00:52-00:60",
-        "prompt_en": "Vertical 9:16, cinematic outdoor shot of the young humble man stepping into a luxury black executive van parked outside humble street stall. Epic sunset rim lighting.",
-        "camera_motion": "Slow dolly out",
-        "sound_fx": "Car door slide, triumphant rising strings"
+        "timecode": "00:48-01:00",
+        "prompt_en": "Vertical 9:16 video. Reno falls to his knees in the mud, crying hysterically and clutching Arya's trousers in desperate pleading. Arya coldly pulls his leg away and strides forward with commanding aristocratic stature, turning to warmly ladle steaming meatballs for a gathering crowd of smiling local residents who celebrate.",
+        "camera_motion": "Elevated jib crane rising high and pulling back to reveal the contrast between groveling Reno and Arya surrounded by joyful people",
+        "sound_fx": "Desperate weeping and pleading, metal ladle clanking against pot, spontaneous crowd cheers and applause, triumphant cinematic climax music"
       }
     ]
   },
   "distribusi": {
-    "teks_thumbnail": "SALDO 85 MILIAR DI WARTEG!",
-    "caption_postingan": "Makanya mas, jangan suka meremehkan orang dari penampilannya! Siapa sangka yang makan tempe orek ternyata pemilik kawasan ruko 😱 Komen 'LANJUT' buat Part 2!",
+    "teks_thumbnail": "Makan Bakso Dihina Miskin, Tak Disangka Pemiliknya Kakek Kandung Sendiri!",
+    "caption_postingan": "Gara-gara seporsi bakso, identitas aslinya terbongkar! 😱 Siapa sangka cowok yang disangka kere dan dihina habis-habisan ini ternyata pewaris tunggal kekayaan triliunan rupiah! Kakeknya sampai turun tangan bikin si sombong langsung jantungan! 🍜✨ Nonton selengkapnya di aplikasi streaming kesayangan kamu! #DramaTranding #PewarisTahta",
     "hashtags": [
-      "#ceritahidup",
-      "#sultanmenyamar",
-      "#drama",
-      "#reelsdrama",
-      "#povwarteg",
-      "#viraltiktok",
-      "#kisahnyata",
-      "#karma"
+      "#SemangkukBaksoPewarisTahta",
+      "#DramaTrending",
+      "#ShortsDrama",
+      "#DramaViral",
+      "#PewarisKaya",
+      "#BalasDendam",
+      "#CintaDanRahasia",
+      "#FypTikTok",
+      "#RekomendasiDrama",
+      "#NontonDrama"
     ]
   }
 }
