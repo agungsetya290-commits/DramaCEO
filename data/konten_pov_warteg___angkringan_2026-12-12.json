@@ -1,0 +1,121 @@
+{
+  "tanggal": "2026-12-12",
+  "jam": "10:04 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "POV Warteg / Angkringan",
+  "ide": {
+    "judul": "Sultan Berkaos Oblong di Warteg Bahari",
+    "karakter": {
+      "protagonis": "Pak Bram, pria paruh baya bersandal jepit dan berkaos oblong lusuh yang sedang menikmati nasi bungkus orek tempe.",
+      "antagonis": "Rendy, CEO startup muda yang arogan, memakai setelan jas mahal dan jam tangan mewah."
+    },
+    "situasi_penghinaan": "Rendy terpaksa menepi ke warteg karena mobil mewahnya mogok. Ia mencaci Pak Bram yang duduk di sebelahnya, menyebutnya parasit masyarakat miskin yang bau keringat, serta menuntut pemilik warteg mengusir Pak Bram karena dianggap menjatuhkan selera makannya selagi ia bersiap rapat investasi bernilai miliaran rupiah.",
+    "plot_twist": "Rendy menerima telepon dari asisten investor konglomerat yang hendak mendanai perusahaannya, mengabarkan bahwa sang investor sudah berada di warteg tersebut. Bersamaan dengan itu, ponsel jadul Pak Bram bordering; ia mengangkatnya, menyebut nama Rendy, dan membuka identitasnya sebagai pemilik konsorsium venture capital raksasa sekaligus pemilik tanah seluruh kawasan ruko tersebut.",
+    "ending": "Rendy gemetar dan bersujud meminta maaf demi menyelamatkan nasib perusahaannya. Pak Bram menolak mentah-mentah kerja sama tersebut, membayar seluruh makanan pengunjung warteg untuk satu minggu ke depan, lalu pergi dijemput iring-iringan mobil dinas pengawal pribadi, meninggalkan Rendy yang terancam bangkrut."
+  },
+  "naskah": {
+    "hook_awal": "Penampilan boleh kusut, tapi jangan pernah remehkan orang di warteg sebelahmu!",
+    "naskah_voiceover_lengkap": "Mobil mewah boleh mogok, tapi kesombongan justru bikin masa depan hancur seketika. Berkaos oblong dan bersandal jepit, Pak Bram menikmati orek tempe di Warteg Bahari. Tiba-tiba, Rendy, CEO startup muda berjas mahal, datang dengan arogan dan mencaci Pak Bram habis-habisan karena dianggap merusak selera makannya yang mau rapat miliaran rupiah. Tapi plot twist terjadi saat ponsel Rendy berdering dari investor, dan di saat bersamaan, ponsel jadul Pak Bram berbunyi. Pak Bram ternyata adalah pemilik konsorsium venture capital raksasa yang mau ditemui Rendy! Seketika Rendy bersujud minta maaf, tapi semuanya sudah terlambat. Pak Bram menolak kerja sama, mentraktir seluruh warteg, lalu pergi dengan mobil mewah berawal.",
+    "timeline": [
+      {
+        "detik": "00:00-00:06",
+        "dialog_narasi": "Penampilan boleh kusut, tapi jangan pernah remehkan orang di warteg sebelahmu!",
+        "visual_aksi": "Pak Bram berkaos oblong lusuh dan bersandal jepit makan nasi bungkus orek tempe dengan santai di warteg.",
+        "teks_layar": "SULTAN BERKAOS OBLONG!"
+      },
+      {
+        "detik": "00:06-00:18",
+        "dialog_narasi": "Rendy, CEO startup arogan yang mobilnya mogok, jijik melihat kehadiran Pak Bram.",
+        "visual_aksi": "Rendy berjas mahal masuk dengan wajah geram, menunjuk Pak Bram dan mencaci maki karena bau keringat dan dianggap parasit masyarakat.",
+        "teks_layar": "CEO Sombong Hina Pengunjung Warteg"
+      },
+      {
+        "detik": "00:18-00:30",
+        "dialog_narasi": "Rendy menuntut pemilik warteg mengusir Pak Bram demi menjaga selera makannya jelang rapat investasi miliaran rupiah.",
+        "visual_aksi": "Rendy mendesak pemilik warteg sambil merapikan jas mahalnya dengan angkuh, sementara Pak Bram tetap tenang menyantap makanannya.",
+        "teks_layar": "Mau Rapat Miliaran Rupiah"
+      },
+      {
+        "detik": "00:30-00:45",
+        "dialog_narasi": "Tiba-tiba ponsel Rendy berdering dari asisten investor, mengabarkan sang investor sudah di warteg ini.",
+        "visual_aksi": "Rendy panik mengangkat telepon. Bersamaan itu, ponsel jadul Pak Bram berdering. Pak Bram mengangkatnya dan menyebut nama Rendy.",
+        "teks_layar": "PLOT TWIST: Investor Misterius!"
+      },
+      {
+        "detik": "00:45-00:54",
+        "dialog_narasi": "Terungkap! Pak Bram adalah pemilik konsorsium venture capital raksasa sekaligus pemilik tanah seluruh kawasan ini.",
+        "visual_aksi": "Rendy gemetar ketakutan, menjatuhkan ponselnya, lalu bersujud di lantai warteg memohon ampun kepada Pak Bram.",
+        "teks_layar": "Bos Besar Asli!"
+      },
+      {
+        "detik": "00:54-01:00",
+        "dialog_narasi": "Kerja sama ditolak mentah-mentah! Pak Bram mentraktir seminggu penuh lalu pergi dijemput pengawal.",
+        "visual_aksi": "Pak Bram melempar kartu nama, membayar seluruh makanan pengunjung warteg, lalu masuk ke mobil dinas mewah meninggalkan Rendy yang bangkrut.",
+        "teks_layar": "Karma Instan!"
+      }
+    ]
+  },
+  "visual_prompts": {
+    "character_consistency": "Consistent characters: Pak Bram, an elderly man with humble appearance, wearing a worn-out t-shirt and flip-flops, calm demeanor. Rendy, an arrogant young man in an expensive modern business suit, slicked hair. Local warteg owner, middle-aged Indonesian man.",
+    "shots": [
+      {
+        "shot": 1,
+        "timecode": "00:00-00:06",
+        "prompt_en": "Vertical 9:16 cinematic video. An elderly man in a worn-out t-shirt and flip-flops is eating rice with tempe orek casually inside a modest local Indonesian food stall (warteg). Cinematic lighting, highly detailed, 4k resolution.",
+        "camera_motion": "Static medium close-up shot focusing on the man eating calmly.",
+        "sound_fx": "Ambient sounds of a busy local food stall, clinking spoons and plates."
+      },
+      {
+        "shot": 2,
+        "timecode": "00:06-00:18",
+        "prompt_en": "Vertical 9:16 cinematic video. An arrogant young CEO in an expensive luxury business suit enters the modest warteg with a disgusted expression, pointing angrily at the elderly man eating. Dramatic lighting, tense atmosphere.",
+        "camera_motion": "Dynamic tracking shot pushing in on the CEO's angry face.",
+        "sound_fx": "Door squeaking open, harsh footsteps, angry shouting."
+      },
+      {
+        "shot": 3,
+        "timecode": "00:18-00:30",
+        "prompt_en": "Vertical 9:16 cinematic video. The arrogant CEO arrogantly demands the warteg owner to kick out the elderly man, adjusting his expensive suit. The elderly man remains calm and continues eating his meal. Realistic, dramatic expression.",
+        "camera_motion": "Over-the-shoulder medium shot panning slowly between the CEO and the calm elderly man.",
+        "sound_fx": "Fabric rustling of the expensive suit, murmurs of complaint."
+      },
+      {
+        "shot": 4,
+        "timecode": "00:30-00:45",
+        "prompt_en": "Vertical 9:16 cinematic video. The arrogant CEO panics while answering his ringing smartphone. Simultaneously, the elderly man answers an old-fashioned vintage mobile phone and calls the CEO by name. Suspenseful close-up shots.",
+        "camera_motion": "Quick split-screen style alternating close-ups of both characters receiving phone calls.",
+        "sound_fx": "Two different phone ringtones ringing simultaneously, click of a call answered."
+      },
+      {
+        "shot": 5,
+        "timecode": "00:45-00:54",
+        "prompt_en": "Vertical 9:16 cinematic video. The arrogant CEO is shaking in absolute fear, dropping his smartphone, and kneeling down on the dirty warteg floor begging for forgiveness from the elderly man. Dramatic cinematic lighting.",
+        "camera_motion": "Low-angle tracking shot pulling back as the CEO falls to his knees.",
+        "sound_fx": "Sound of a phone dropping and clattering on the floor, heavy breathing, dramatic music swell."
+      },
+      {
+        "shot": 6,
+        "timecode": "00:54-01:00",
+        "prompt_en": "Vertical 9:16 cinematic video. The elderly man casually drops a business card on the table, pays for everyone's food, and walks out of the warteg to enter a luxurious modern black limousine. The CEO watches in utter despair.",
+        "camera_motion": "Wide exterior shot tracking the elderly man walking out to the luxury car while the camera tilts up.",
+        "sound_fx": "Engine roaring of a luxury car, cheering and clapping from warteg patrons, triumphant cinematic music."
+      }
+    ]
+  },
+  "distribusi": {
+    "teks_thumbnail": "DIUSIR KARENA KAOS OBLONG, PAS BAYAR BIKIN KASIR WARTEG PUCAT!",
+    "caption_postingan": "Jangan pernah menilai orang dari luar penampilannya! Dikira pengangguran gara-gara cuma pakai kaos oblong lusuh di Warteg Bahari, pas mau bayar seisi warung langsung dibuat gemetar. Endingnya super puas! 😱🔥 Tonton sampai habis!",
+    "hashtags": [
+      "#dramatiktok",
+      "#sultanmenyamar",
+      "#wartegbahari",
+      "#dramaindonesia",
+      "#janganmenilaidariluarnya",
+      "#fyp",
+      "#reelsdrama",
+      "#shortdrama",
+      "#trending",
+      "#videoviral"
+    ]
+  }
+}
