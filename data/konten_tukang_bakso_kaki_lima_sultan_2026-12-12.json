@@ -1,0 +1,115 @@
+{
+  "tanggal": "2026-12-12",
+  "jam": "22:12 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "Tukang Bakso Kaki Lima Sultan",
+  "ide": {
+    "judul": "Bakso Urat Berlian",
+    "karakter": {
+      "protagonis": "Bram, seorang tukang bakso keliling sederhana yang selalu memakai kaos oblong dan sandal jepit, namun sebenarnya adalah pewaris tunggal grup properti raksasa.",
+      "antagonis": "Doni, manajer sombong di gedung perkantoran elit yang sering mengusir Bram dan menghinanya sebagai pengemis berkedok pedagang."
+    },
+    "situasi_penghinaan": "Doni menumpahkan mangkuk bakso Bram secara sengaja di depan para klien pentingnya karena menganggap bau bakso mencemari area gedung mewah, lalu menyuruh Bram memunguti baksonya sambil menginjak tangan Bram dan mencaci maki kemiskinannya.",
+    "plot_twist": "Pemilik gedung perkantoran tersebut datang mendadak untuk inspeksi dan langsung sujud serta mencium tangan Bram, memanggilnya 'Direktur Utama', karena ternyata gedung tersebut adalah salah satu dari ratusan aset milik Bram.",
+    "ending": "Doni dipecat seketika dan diseret oleh satpam, sementara Bram dengan santai menutup gerobak baksonya, meninggalkan cek senilai miliaran rupiah untuk renovasi lobi gedung sebagai hadiah karena lantai tersebut kini 'kotor'."
+  },
+  "naskah": {
+    "hook_awal": "Hina tukang bakso keliling, berujung sujud di kaki sang pewaris miliarder!",
+    "naskah_voiceover_lengkap": "Bram, penjual bakso sederhana, sering dihina oleh Doni, manajer sombong yang mengusirnya dari gedung mewah. Puncaknya, Doni dengan sengaja menumpahkan mangkuk bakso Bram dan menginjak tangannya di depan para klien. Tapi, seketika wajah Doni pucat pasi saat sang pemilik gedung datang, langsung sujud mencium tangan Bram dan memanggilnya Direktur Utama! Doni langsung dipecat dan diseret keluar, sementara Bram dengan santai meninggalkan cek miliaran rupiah untuk renovasi lobi.",
+    "timeline": [
+      {
+        "detik": "00:00-00:06",
+        "dialog_narasi": "Tukang bakso sederhana ini sering dianggap remeh dan diusir dari area perkantoran elit.",
+        "visual_aksi": "Bram mendorong gerobak baksonya di depan gedung mewah mengenakan kaos oblong dan sandal jepit.",
+        "teks_layar": "Dihina Karena Miskin?"
+      },
+      {
+        "detik": "00:06-00:20",
+        "dialog_narasi": "Doni, manajer sombong, dengan sengaja menumpahkan mangkuk bakso Bram di depan para klien pentingnya.",
+        "visual_aksi": "Doni menyenggol mangkuk hingga tumpah, lalu menginjak tangan Bram sambil mencaci maki kemiskinannya.",
+        "teks_layar": "Manajer Sombong Berulah!"
+      },
+      {
+        "detik": "00:20-00:40",
+        "dialog_narasi": "Suasana langsung mencekam saat pemilik gedung datang mendadak untuk melakukan inspeksi.",
+        "visual_aksi": "Pemilik gedung berlari panik ke arah mereka, melewati Doni yang tersenyum meremehkan.",
+        "teks_layar": "Pemilik Gedung Datang!"
+      },
+      {
+        "detik": "00:40-00:50",
+        "dialog_narasi": "Tanpa diduga, sang pemilik gedung langsung bersujud dan mencium tangan Bram, memanggilnya Direktur Utama.",
+        "visual_aksi": "Pemilik gedung sujud di hadapan Bram yang berdiri tenang. Doni terkejut, pucat, dan lututnya lemas.",
+        "teks_layar": "Plot Twist: Dia Pewaris Tunggal!"
+      },
+      {
+        "detik": "00:50-01:00",
+        "dialog_narasi": "Doni diseret keluar, sementara Bram meninggalkan cek miliaran rupiah karena lobinya kotor.",
+        "visual_aksi": "Satpam menyeret Doni pergi. Bram menulis cek besar, menaruhnya di meja, lalu menutup gerobaknya dengan santai.",
+        "teks_layar": "Karma Dibayar Kontan!"
+      }
+    ]
+  },
+  "visual_prompts": {
+    "character_consistency": "Consistent characters: Bram, a humble street food vendor in his late 20s with short black hair, wearing a worn-out t-shirt and flip-flops; Doni, an arrogant corporate manager in a sharp modern suit; The building owner, an elderly wealthy man in an expensive tailored suit.",
+    "shots": [
+      {
+        "shot": 1,
+        "timecode": "00:00-00:06",
+        "prompt_en": "Vertical 9:16 cinematic shot of a humble street food vendor pushing his metal meatball cart in front of a towering luxury corporate glass skyscraper. He wears a simple t-shirt and flip-flops, looking determined yet weary. Photorealistic, dramatic lighting, 4k resolution.",
+        "camera_motion": "Slow tracking shot moving backward ahead of the vendor, emphasizing the contrast between him and the luxury building.",
+        "sound_fx": "The squeaky wheel of a pushcart mixed with distant city traffic."
+      },
+      {
+        "shot": 2,
+        "timecode": "00:06-00:13",
+        "prompt_en": "Vertical 9:16 close-up shot of an arrogant manager in a sharp suit deliberately bumping into a bowl of meatballs, sending it crashing to the polished marble floor. High-end office lobby background with shocked clients watching.",
+        "camera_motion": "Handheld dynamic camera movement focusing on the spilling broth and shattered ceramic.",
+        "sound_fx": "A loud crash of a breaking bowl and splashing liquid."
+      },
+      {
+        "shot": 3,
+        "timecode": "00:13-00:20",
+        "prompt_en": "Vertical 9:16 medium shot of the arrogant manager stepping mockingly close to the vendor, shouting angrily while pointing a finger down at him in the luxury lobby. Cinematic lighting, dramatic expressions.",
+        "camera_motion": "Push-in camera shot intensifying the tension between the two men.",
+        "sound_fx": "Harsh shouting voices and tense dramatic orchestral strings."
+      },
+      {
+        "shot": 4,
+        "timecode": "00:20-00:40",
+        "prompt_en": "Vertical 9:16 wide shot of the luxury office lobby as an elderly billionaire building owner rushes out of a private elevator in panic, running past the arrogant manager who smiles condescendingly.",
+        "camera_motion": "Fast pan following the rushing elderly owner across the marble floor.",
+        "sound_fx": "Rapid footsteps echoing in a large hall with rising suspenseful music."
+      },
+      {
+        "shot": 5,
+        "timecode": "00:40-00:50",
+        "prompt_en": "Vertical 9:16 dramatic shot of the wealthy building owner kneeling and kissing the hand of the humble vendor who stands calmly. The arrogant manager in the background looks pale, shocked, and weak-kneed.",
+        "camera_motion": "Low angle slow motion shot focusing on the shocking gesture of respect.",
+        "sound_fx": "A sharp cinematic impact sound effect for the plot twist moment."
+      },
+      {
+        "shot": 6,
+        "timecode": "00:50-01:00",
+        "prompt_en": "Vertical 9:16 cinematic shot of security guards dragging the crying manager away, while the vendor calmly writes a huge check on a luxury desk, tosses it down, and casually walks away to his cart. Epic ending.",
+        "camera_motion": "Slow pull-back revealing the vast luxury lobby as justice is served.",
+        "sound_fx": "Sigh of relief, satisfying piano chords, and ambient lobby murmur fading out."
+      }
+    ]
+  },
+  "distribusi": {
+    "teks_thumbnail": "GIGIT BAKSO 15 RIBU, ISINYA BERLIAN 2 MILIAR?! 😱💎",
+    "caption_postingan": "Lagi enak-enak makan bakso urat di pinggir jalan, tiba-tiba ada benda keras yang nyaris bikin gigi patah! 😭 Pas dicek, ternyata bukan tulang, tapi BERLIAN ASLI?! Kira-kira kalau kamu di posisi ini, bakal dibalikin ke abang tukang baksonya atau disimpen sendiri? Tonton sampai habis, plot twist akhirnya bikin merinding! 😱👇",
+    "hashtags": [
+      "#BaksoUratBerlian",
+      "#DramaTikTok",
+      "#PlotTwist",
+      "#DramaPendek",
+      "#ViralDiTikTok",
+      "#KisahViral",
+      "#FYP",
+      "#Trending",
+      "#ReelsViral",
+      "#CeritaMisteri"
+    ]
+  }
+}
