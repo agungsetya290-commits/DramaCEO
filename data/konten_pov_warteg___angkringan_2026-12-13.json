@@ -1,0 +1,115 @@
+{
+  "tanggal": "2026-12-13",
+  "jam": "08:50 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "POV Warteg / Angkringan",
+  "ide": {
+    "judul": "Nasi Orek Sang Triliuner",
+    "karakter": {
+      "protagonis": "Bram (35 tahun, berpakaian kaos oblong lusuh dan bersandal jepit, sedang menikmati nasi orek tempe dan es teh tawar)",
+      "antagonis": "Rendy (28 tahun, manajer startup arogan bersetelan jas necis yang terpaksa mampir karena mobilnya mogok)"
+    },
+    "situasi_penghinaan": "Rendy memaki Bram karena tempat duduk sempit di warteg, mengejek menu makanan Bram yang murah, lalu melempar uang Rp20.000 ke atas piring Bram sambil menyuruhnya pergi agar ia tidak perlu berdekatan dengan 'orang berbau kemiskinan'.",
+    "plot_twist": "CEO tempat Rendy bekerja tiba-tiba masuk ke warteg dengan tergesa-gesa, lalu membungkuk hormat kepada Bram untuk menyerahkan laporan akuisisi gedung kantor, mengungkap bahwa Bram adalah investor tunggal perusahaan mereka sekaligus pemilik lahan seluruh blok ruko tersebut.",
+    "ending": "Rendy dipecat di tempat dan memohon maaf sambil bersujud, sementara Bram dengan santai melunasi seluruh utang sewa ibu pemilik warteg dan mentraktir makan gratis semua pengunjung hari itu."
+  },
+  "naskah": {
+    "hook_awal": "Direkturnya arogan, ngehina orang di warteg, eh ternyata yang dihina itu pemilik perusahaan!",
+    "naskah_voiceover_lengkap": "Bram berpakaian lusuh sedang menikmati nasi orek tempe di warteg. Tiba-tiba Rendy, manajer startup necis, datang dengan arogan karena mobilnya mogok. Rendy memaki Bram, mengejek menunya, dan melempar uang dua puluh ribu rupiah ke piring Bram sambil menyuruhnya pergi karena jijik. Saat itulah CEO tempat Rendy bekerja masuk dengan tergesa-gesa dan membungkuk hormat pada Bram untuk menyerahkan laporan akuisisi. Terungkaplah bahwa Bram adalah investor tunggal dan pemilik seluruh blok ruko itu. Rendy langsung dipecat di tempat dan bersujud meminta maaf. Dengan santai, Bram melunasi utang ibu pemilik warteg dan mentraktir semua orang hari itu.",
+    "timeline": [
+      {
+        "detik": "00:00-00:06",
+        "dialog_narasi": "Punya harta triliunan tapi penampilannya kayak gelandangan? Ini akibatnya kalau sok ngatur di warteg!",
+        "visual_aksi": "Bram (35) berkaos oblong lusuh dan bersandal jepit, makan nasi orek tempe dengan nikmat di warteg sederhana.",
+        "teks_layار": "DIREKTUR SOMBONG VS TRILIUNER LUSUH"
+      },
+      {
+        "detik": "00:06-00:18",
+        "dialog_narasi": "Rendy, seorang manajer startup yang arogan, terpaksa mampir karena mobil mewahnya mogok di depan.",
+        "visual_aksi": "Rendy (28) berpakaian jas rapi masuk dengan wajah jijik, mengibas-ngibas udara karena gerah.",
+        "teks_layار": "Manajer Startup Arogan"
+      },
+      {
+        "detik": "00:18-00:30",
+        "dialog_narasi": "Tanpa basa-basi, Rendy langsung memaki Bram karena tempat duduk yang sempit dan mengejek menu murahannya.",
+        "visual_aksi": "Rendy menunjuk piring Bram, lalu melempar uang Rp20.000 ke atas nasi orek Bram sambil mengusirnya.",
+        "teks_layار": "Hina Makanan Orang!"
+      },
+      {
+        "detik": "00:30-00:45",
+        "dialog_narasi": "Tapi, kesombongan Rendy mendadak hancur saat CEO perusahaannya datang dan membungkuk hormat kepada Bram!",
+        "visual_aksi": "CEO datang tergesa-gesa, membungkuk 90 derajat menyerahkan dokumen akuisisi gedung kepada Bram.",
+        "teks_layار": "PLOT TWIST: Dia Pemilik Perusahaan!"
+      },
+      {
+        "detik": "00:45-00:60",
+        "dialog_narasi": "Rendy dipecat seketika dan bersujud minta ampun. Bram dengan santainya melunasi utang warteg dan mentraktir semua pengunjung.",
+        "visual_aksi": "Rendy bersujud nangis di lantai. Bram tersenyum, memberi segepok uang ke ibu warteg, lalu tos dengan pengunjung lain.",
+        "teks_layار": "Jangan Pernah Menilai Orang dari Penampilan!"
+      }
+    ]
+  },
+  "visual_prompts": {
+    "character_consistency": "Bram: 35-year-old Southeast Asian male, scruffy stubble, messy hair, wearing a faded oversized gray t-shirt and rubber flip-flops, deeply calm demeanor hiding immense wealth. Rendy: 28-year-old Southeast Asian male, sleek parted hair, slim-fit navy blue business suit, luxury golden wristwatch, snobbish and expressive facial features. Warteg Owner: 55-year-old friendly Southeast Asian woman wearing a simple floral apron. CEO: 50-year-old dignified Southeast Asian gentleman in a bespoke charcoal three-piece suit.",
+    "shots": [
+      {
+        "shot": 1,
+        "timecode": "00:00-00:06",
+        "prompt_en": "Vertical 9:16 close-up to medium shot. Bram, a 35-year-old humble-looking Indonesian man wearing a worn-out gray t-shirt, sits on a rustic wooden bench inside a small roadside Warteg diner, peacefully enjoying rice with tempeh orek. Warm fluorescent lighting, glass food cabinet with dishes in the background.",
+        "camera_motion": "Slow push in toward Bram's relaxed face",
+        "sound_fx": "Gentle ceramic plate clinking, chewing sound, faint outdoor traffic noise"
+      },
+      {
+        "shot": 2,
+        "timecode": "00:06-00:18",
+        "prompt_en": "Vertical 9:16 medium shot. Rendy, a snobbish 28-year-old corporate manager in a sharp navy suit, enters the narrow Warteg diner doorway with an expression of intense disgust, waving his hand to fan away the heat, visibly annoyed at having to enter such a humble place.",
+        "camera_motion": "Pan following Rendy as he steps inside",
+        "sound_fx": "Crisp leather shoe clicks on ceramic tile, irritated deep sigh, street ambience"
+      },
+      {
+        "shot": 3,
+        "timecode": "00:18-00:30",
+        "prompt_en": "Vertical 9:16 over-the-shoulder medium shot. Rendy angrily points his finger at Bram, shouting, then aggressively tosses a blue 20,000 Rupiah banknote right onto Bram's plate of food to chase him away. Bram looks up with a piercing, unshaken, calm gaze.",
+        "camera_motion": "Quick tilt down to the food plate, then sharp tilt up to Bram's calm face",
+        "sound_fx": "Aggressive vocal scoff, banknote slapping onto wet rice and ceramic"
+      },
+      {
+        "shot": 4,
+        "timecode": "00:30-00:38",
+        "prompt_en": "Vertical 9:16 medium shot. An elderly distinguished CEO in an expensive charcoal three-piece suit rushes through the diner entrance in a panic, clutching a sleek black leather document folder, eyes urgently scanning the room until spotting Bram.",
+        "camera_motion": "Fast forward dolly towards the entrance",
+        "sound_fx": "Rushed footsteps, panting breath, sudden dramatic orchestral swell"
+      },
+      {
+        "shot": 5,
+        "timecode": "00:38-00:45",
+        "prompt_en": "Vertical 9:16 wide composition. The CEO formally bows 90 degrees with deep reverence, offering the acquisition document folder with both hands to Bram. In the foreground, Rendy stands paralyzed, his eyes bulging wide and jaw dropped in absolute shock and horror.",
+        "camera_motion": "Slow pedestal down revealing Rendy's terrified face in foreground",
+        "sound_fx": "Sudden dramatic bass drop, paper rustling, audible choked gasp"
+      },
+      {
+        "shot": 6,
+        "timecode": "00:45-00:60",
+        "prompt_en": "Vertical 9:16 wide shot. Rendy is weeping on his knees on the diner floor, begging for mercy. In contrast, Bram smiles effortlessly, handing a thick stack of red 100,000 Rupiah banknotes to the stunned elderly Warteg lady owner, then enthusiastically gives a fist bump to a cheerful diner beside him.",
+        "camera_motion": "Smooth crane movement up from Rendy groveling to Bram smiling and treating the diners",
+        "sound_fx": "Muffled weeping, cash rustling, cheerful diner laughter and clapping, uplifting melodic outro"
+      }
+    ]
+  },
+  "distribusi": {
+    "teks_thumbnail": "DIHINA KERE KARENA MAKAN NASI OREK, PAS TAHU ASLINYA MERTUA LANGSUNG SUJUD! 😱💸",
+    "caption_postingan": "Jangan pernah nilai orang cuma dari apa yang dia makan! 😤 Dikira gembel cuma gara-gara makan nasi orek di warteg, calon mertua tega ngebuang dan ngehina dia. Pas rahasianya kebongkar kalau dia pemilik gedung 50 lantai tempat mereka kerja, langsung minta maaf sambil sujud! 💸🔥 Nyesel kan lo sekarang? Tonton sampai habis buat liat wajah syok mereka! 👇",
+    "hashtags": [
+      "#NasiOrekSangTriliuner",
+      "#DramaTikTok",
+      "#DramaPendek",
+      "#SinetronTikTok",
+      "#DramaReels",
+      "#PlotTwist",
+      "#OrangKayaMenyamar",
+      "#DramaCEO",
+      "#TikTokSeries",
+      "#FYP"
+    ]
+  }
+}
