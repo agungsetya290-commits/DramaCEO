@@ -1,115 +1,121 @@
 {
   "tanggal": "2026-12-13",
-  "jam": "08:50 WIB",
+  "jam": "20:59 WIB",
   "mode": "AI Live Generation (Gemini)",
   "kategori": "POV Warteg / Angkringan",
   "ide": {
-    "judul": "Nasi Orek Sang Triliuner",
+    "judul": "Sultan Angkringan",
     "karakter": {
-      "protagonis": "Bram (35 tahun, berpakaian kaos oblong lusuh dan bersandal jepit, sedang menikmati nasi orek tempe dan es teh tawar)",
-      "antagonis": "Rendy (28 tahun, manajer startup arogan bersetelan jas necis yang terpaksa mampir karena mobilnya mogok)"
+      "protagonis": "Mas Joko, penjaga angkringan sederhana berpenampilan lusuh dan pendiam",
+      "antagonis": "Rian, pelanggan sombong yang sok kaya dan suka pamer mobil mewah"
     },
-    "situasi_penghinaan": "Rendy memaki Bram karena tempat duduk sempit di warteg, mengejek menu makanan Bram yang murah, lalu melempar uang Rp20.000 ke atas piring Bram sambil menyuruhnya pergi agar ia tidak perlu berdekatan dengan 'orang berbau kemiskinan'.",
-    "plot_twist": "CEO tempat Rendy bekerja tiba-tiba masuk ke warteg dengan tergesa-gesa, lalu membungkuk hormat kepada Bram untuk menyerahkan laporan akuisisi gedung kantor, mengungkap bahwa Bram adalah investor tunggal perusahaan mereka sekaligus pemilik lahan seluruh blok ruko tersebut.",
-    "ending": "Rendy dipecat di tempat dan memohon maaf sambil bersujud, sementara Bram dengan santai melunasi seluruh utang sewa ibu pemilik warteg dan mentraktir makan gratis semua pengunjung hari itu."
+    "situasi_penghinaan": "Rian datang dengan mobil sport, memesan banyak makanan mahal di angkringan, lalu menghina Mas Joko miskin dan bau arang karena meminta bayaran di awal, bahkan melempar uang receh ke lantai.",
+    "plot_twist": "Saat Rian hampir mengusir Mas Joko karena mengira angkringan itu milik orang lain, datang manajer bank dan notaris yang bersujud mencium tangan Mas Joko, menyerahkan sertifikat kepemilikan seluruh tanah ruko elit tempat Rian biasa nongkrong.",
+    "ending": "Mas Joko dengan tenang mengambil uang receh lemparan Rian, lalu membeli mobil sport Rian secara tunai saat itu juga hanya untuk dijadikan tempat menaruh gerobak angkringannya yang baru."
   },
   "naskah": {
-    "hook_awal": "Direkturnya arogan, ngehina orang di warteg, eh ternyata yang dihina itu pemilik perusahaan!",
-    "naskah_voiceover_lengkap": "Bram berpakaian lusuh sedang menikmati nasi orek tempe di warteg. Tiba-tiba Rendy, manajer startup necis, datang dengan arogan karena mobilnya mogok. Rendy memaki Bram, mengejek menunya, dan melempar uang dua puluh ribu rupiah ke piring Bram sambil menyuruhnya pergi karena jijik. Saat itulah CEO tempat Rendy bekerja masuk dengan tergesa-gesa dan membungkuk hormat pada Bram untuk menyerahkan laporan akuisisi. Terungkaplah bahwa Bram adalah investor tunggal dan pemilik seluruh blok ruko itu. Rendy langsung dipecat di tempat dan bersujud meminta maaf. Dengan santai, Bram melunasi utang ibu pemilik warteg dan mentraktir semua orang hari itu.",
+    "hook_awal": "Sopan santun itu penting, jangan pernah remehkan orang pendiam!",
+    "naskah_voiceover_lengkap": "Kenalin Mas Joko, penjaga angkringan sederhana yang sering diremehkan. Hari itu, Rian si pelanggan sombong datang pakai mobil sport, memesan banyak makanan, lalu menghina Mas Joko miskin dan bau arang hanya karena diminta bayaran di awal. Rian bahkan melempar uang receh ke lantai dan mengusir Mas Joko dari tempat itu. Tapi dunia berputar cepat. Tiba-tiba, manajer bank dan notaris datang bersujud mencium tangan Mas Joko, menyerahkan sertifikat kepemilikan seluruh tanah ruko elit tempat Rian biasa nongkrong. Dengan tenang, Mas Joko memungut uang receh itu, lalu membeli mobil sport Rian secara tunai saat itu juga—hanya untuk dijadikan tempat menaruh gerobak angkringannya yang baru.",
     "timeline": [
       {
         "detik": "00:00-00:06",
-        "dialog_narasi": "Punya harta triliunan tapi penampilannya kayak gelandangan? Ini akibatnya kalau sok ngatur di warteg!",
-        "visual_aksi": "Bram (35) berkaos oblong lusuh dan bersandal jepit, makan nasi orek tempe dengan nikmat di warteg sederhana.",
-        "teks_layار": "DIREKTUR SOMBONG VS TRILIUNER LUSUH"
+        "dialog_narasi": "Kenalin Mas Joko, penjaga angkringan sederhana yang sering diremehkan.",
+        "visual_aksi": "Mas Joko berpenampilan lusuh sedang kipas-kipas arang di angkringan malam hari.",
+        "teks_layar": "SULTAN ANGKRINGAN"
       },
       {
-        "detik": "00:06-00:18",
-        "dialog_narasi": "Rendy, seorang manajer startup yang arogan, terpaksa mampir karena mobil mewahnya mogok di depan.",
-        "visual_aksi": "Rendy (28) berpakaian jas rapi masuk dengan wajah jijik, mengibas-ngibas udara karena gerah.",
-        "teks_layار": "Manajer Startup Arogan"
+        "detik": "00:06-00:16",
+        "dialog_narasi": "Hari itu, Rian si pelanggan sombong datang pakai mobil sport, memesan banyak makanan.",
+        "visual_aksi": "Rian turun dari mobil sport mewah, memakai baju branded, duduk dengan gaya angkuh memesan makanan.",
+        "teks_layar": "Pelanggan Sombong Datang"
       },
       {
-        "detik": "00:18-00:30",
-        "dialog_narasi": "Tanpa basa-basi, Rendy langsung memaki Bram karena tempat duduk yang sempit dan mengejek menu murahannya.",
-        "visual_aksi": "Rendy menunjuk piring Bram, lalu melempar uang Rp20.000 ke atas nasi orek Bram sambil mengusirnya.",
-        "teks_layار": "Hina Makanan Orang!"
+        "detik": "00:16-00:26",
+        "dialog_narasi": "Lalu menghina Mas Joko miskin dan bau arang karena diminta bayaran di awal.",
+        "visual_aksi": "Mas Joko meminta uang muka, Rian tertawa meremehkan, menunjuk muka Mas Joko, dan mengejeknya bau arang.",
+        "teks_layar": "Dihina Miskin & Bau Arang"
       },
       {
-        "detik": "00:30-00:45",
-        "dialog_narasi": "Tapi, kesombongan Rendy mendadak hancur saat CEO perusahaannya datang dan membungkuk hormat kepada Bram!",
-        "visual_aksi": "CEO datang tergesa-gesa, membungkuk 90 derajat menyerahkan dokumen akuisisi gedung kepada Bram.",
-        "teks_layار": "PLOT TWIST: Dia Pemilik Perusahaan!"
+        "detik": "00:26-00:36",
+        "dialog_narasi": "Rian bahkan melempar uang receh ke lantai dan mengusir Mas Joko dari tempat itu.",
+        "visual_aksi": "Rian melempar uang koin ke lantai angkringan dan mengusir Mas Joko dengan kasar.",
+        "teks_layar": "Uang Receh Dilempar!"
       },
       {
-        "detik": "00:45-00:60",
-        "dialog_narasi": "Rendy dipecat seketika dan bersujud minta ampun. Bram dengan santainya melunasi utang warteg dan mentraktir semua pengunjung.",
-        "visual_aksi": "Rendy bersujud nangis di lantai. Bram tersenyum, memberi segepok uang ke ibu warteg, lalu tos dengan pengunjung lain.",
-        "teks_layار": "Jangan Pernah Menilai Orang dari Penampilan!"
+        "detik": "00:36-00:46",
+        "dialog_narasi": "Tapi dunia berputar cepat. Manajer bank dan notaris datang bersujud mencium tangan Mas Joko.",
+        "visual_aksi": "Mobil mewah berhenti, manajer bank dan notaris turun lalu berlari sujud mencium tangan Mas Joko yang diam tenang.",
+        "teks_layar": "Plot Twist! Siapa Mas Joko?"
+      },
+      {
+        "detik": "00:46-00:60",
+        "dialog_narasi": "Mas Joko memungut uang receh itu, lalu membeli mobil sport Rian secara tunai untuk gerobak angkringan baru.",
+        "visual_aksi": "Mas Joko ambil uang receh, tanda tangan dokumen tanah, lalu lempar segepok uang tunai ke kap mobil Rian sambil tersenyum.",
+        "teks_layar": "The Real Sultan!"
       }
     ]
   },
   "visual_prompts": {
-    "character_consistency": "Bram: 35-year-old Southeast Asian male, scruffy stubble, messy hair, wearing a faded oversized gray t-shirt and rubber flip-flops, deeply calm demeanor hiding immense wealth. Rendy: 28-year-old Southeast Asian male, sleek parted hair, slim-fit navy blue business suit, luxury golden wristwatch, snobbish and expressive facial features. Warteg Owner: 55-year-old friendly Southeast Asian woman wearing a simple floral apron. CEO: 50-year-old dignified Southeast Asian gentleman in a bespoke charcoal three-piece suit.",
+    "character_consistency": "Consistent characters: Mas Joko, a humble middle-aged Indonesian man with a modest, slightly worn-out appearance, short dark hair, and a calm expression. Rian, an arrogant young Indonesian man wearing flashy branded clothes and a smug expression.",
     "shots": [
       {
         "shot": 1,
         "timecode": "00:00-00:06",
-        "prompt_en": "Vertical 9:16 close-up to medium shot. Bram, a 35-year-old humble-looking Indonesian man wearing a worn-out gray t-shirt, sits on a rustic wooden bench inside a small roadside Warteg diner, peacefully enjoying rice with tempeh orek. Warm fluorescent lighting, glass food cabinet with dishes in the background.",
-        "camera_motion": "Slow push in toward Bram's relaxed face",
-        "sound_fx": "Gentle ceramic plate clinking, chewing sound, faint outdoor traffic noise"
+        "prompt_en": "Vertical 9:16 cinematic shot of a humble Indonesian man wearing simple worn clothes, fanning glowing charcoal at a traditional roadside food cart called angkringan at night, warm flickering firelight, atmospheric smoke, realistic dramatic lighting, 8k resolution.",
+        "camera_motion": "Slow zoom in on Mas Joko's face.",
+        "sound_fx": "Sound of crackling charcoal and bustling night street ambiance."
       },
       {
         "shot": 2,
-        "timecode": "00:06-00:18",
-        "prompt_en": "Vertical 9:16 medium shot. Rendy, a snobbish 28-year-old corporate manager in a sharp navy suit, enters the narrow Warteg diner doorway with an expression of intense disgust, waving his hand to fan away the heat, visibly annoyed at having to enter such a humble place.",
-        "camera_motion": "Pan following Rendy as he steps inside",
-        "sound_fx": "Crisp leather shoe clicks on ceramic tile, irritated deep sigh, street ambience"
+        "timecode": "00:06-00:16",
+        "prompt_en": "Vertical 9:16 cinematic shot of an arrogant young man in luxury branded clothes stepping out of a sleek sports car at night, walking with swagger toward the roadside food cart, sitting down with an arrogant posture to order food, realistic dramatic lighting.",
+        "camera_motion": "Tracking shot following Rian from the car to the food cart.",
+        "sound_fx": "Sound of a sports car engine revving and stopping."
       },
       {
         "shot": 3,
-        "timecode": "00:18-00:30",
-        "prompt_en": "Vertical 9:16 over-the-shoulder medium shot. Rendy angrily points his finger at Bram, shouting, then aggressively tosses a blue 20,000 Rupiah banknote right onto Bram's plate of food to chase him away. Bram looks up with a piercing, unshaken, calm gaze.",
-        "camera_motion": "Quick tilt down to the food plate, then sharp tilt up to Bram's calm face",
-        "sound_fx": "Aggressive vocal scoff, banknote slapping onto wet rice and ceramic"
+        "timecode": "00:16-00:26",
+        "prompt_en": "Vertical 9:16 cinematic close-up shot of Mas Joko asking for advance payment, while Rian laughs mockingly, pointing his finger at Mas Joko's face with a contemptuous expression, dramatic facial expressions, warm street lighting.",
+        "camera_motion": "Handheld camera shaking slightly to heighten tension.",
+        "sound_fx": "Sound of mocking laughter and indignant murmurs."
       },
       {
         "shot": 4,
-        "timecode": "00:30-00:38",
-        "prompt_en": "Vertical 9:16 medium shot. An elderly distinguished CEO in an expensive charcoal three-piece suit rushes through the diner entrance in a panic, clutching a sleek black leather document folder, eyes urgently scanning the room until spotting Bram.",
-        "camera_motion": "Fast forward dolly towards the entrance",
-        "sound_fx": "Rushed footsteps, panting breath, sudden dramatic orchestral swell"
+        "timecode": "00:26-00:36",
+        "prompt_en": "Vertical 9:16 cinematic shot of Rian arrogantly throwing a handful of small coins onto the wooden floor of the food cart, sneering and rudely gesturing for Mas Joko to get away, dramatic low angle shot.",
+        "camera_motion": "Fast pan down following the coins falling to the floor.",
+        "sound_fx": "Sound of coins clattering loudly on the wooden floor."
       },
       {
         "shot": 5,
-        "timecode": "00:38-00:45",
-        "prompt_en": "Vertical 9:16 wide composition. The CEO formally bows 90 degrees with deep reverence, offering the acquisition document folder with both hands to Bram. In the foreground, Rendy stands paralyzed, his eyes bulging wide and jaw dropped in absolute shock and horror.",
-        "camera_motion": "Slow pedestal down revealing Rendy's terrified face in foreground",
-        "sound_fx": "Sudden dramatic bass drop, paper rustling, audible choked gasp"
+        "timecode": "00:36-00:46",
+        "prompt_en": "Vertical 9:16 cinematic plot twist shot, a luxury sedan pulls up, a bank manager in a sharp suit and a notary rush out and immediately bow down to kiss the hand of Mas Joko, who stands calmly with a neutral expression.",
+        "camera_motion": "Dramatic crane shot moving down to capture the bowing action.",
+        "sound_fx": "Sound of car tires screeching to a halt and dramatic cinematic swell."
       },
       {
         "shot": 6,
-        "timecode": "00:45-00:60",
-        "prompt_en": "Vertical 9:16 wide shot. Rendy is weeping on his knees on the diner floor, begging for mercy. In contrast, Bram smiles effortlessly, handing a thick stack of red 100,000 Rupiah banknotes to the stunned elderly Warteg lady owner, then enthusiastically gives a fist bump to a cheerful diner beside him.",
-        "camera_motion": "Smooth crane movement up from Rendy groveling to Bram smiling and treating the diners",
-        "sound_fx": "Muffled weeping, cash rustling, cheerful diner laughter and clapping, uplifting melodic outro"
+        "timecode": "00:46-00:60",
+        "prompt_en": "Vertical 9:16 cinematic final shot of Mas Joko calmly picking up the coins from the floor, then tossing a thick stack of cash onto the hood of Rian's sports car with a confident smile, luxury vehicles in the background, bright daylight.",
+        "camera_motion": "Dynamic push-in shot ending on Mas Joko's confident smile.",
+        "sound_fx": "Sound of cash slapping onto a car hood and triumphant cinematic music."
       }
     ]
   },
   "distribusi": {
-    "teks_thumbnail": "DIHINA KERE KARENA MAKAN NASI OREK, PAS TAHU ASLINYA MERTUA LANGSUNG SUJUD! 😱💸",
-    "caption_postingan": "Jangan pernah nilai orang cuma dari apa yang dia makan! 😤 Dikira gembel cuma gara-gara makan nasi orek di warteg, calon mertua tega ngebuang dan ngehina dia. Pas rahasianya kebongkar kalau dia pemilik gedung 50 lantai tempat mereka kerja, langsung minta maaf sambil sujud! 💸🔥 Nyesel kan lo sekarang? Tonton sampai habis buat liat wajah syok mereka! 👇",
+    "teks_thumbnail": "DIHINA KASAR! Pria Berkaos Oblong Ini Ternyata PEMILIK ASLI Gedung Mewah Itu!",
+    "caption_postingan": "Nggak nyangka banget! Orang yang dikira pengemis dan diusir dari mall ternyata bos besar yang punya seluruh gedung ini. Makanya jangan pernah nilai orang dari penampilannya! 😱🔥 Tonton kisah lengkapnya di drama 'Sultan Angkringan' hanya di sini! #DramaIndonesia #SultanAngkringan #BalasDendam",
     "hashtags": [
-      "#NasiOrekSangTriliuner",
-      "#DramaTikTok",
-      "#DramaPendek",
-      "#SinetronTikTok",
-      "#DramaReels",
-      "#PlotTwist",
-      "#OrangKayaMenyamar",
-      "#DramaCEO",
-      "#TikTokSeries",
-      "#FYP"
+      "#SultanAngkringan",
+      "#DrakorLokal",
+      "#DramaTrending",
+      "#KisahNyata",
+      "#BosBesar",
+      "#ViralTikTok",
+      "#DramaIndonesia",
+      "#PesanMoral",
+      "#fyp",
+      "#VideoViral"
     ]
   }
 }
