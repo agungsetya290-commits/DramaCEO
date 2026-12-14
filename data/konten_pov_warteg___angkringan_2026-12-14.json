@@ -1,0 +1,121 @@
+{
+  "tanggal": "2026-12-14",
+  "jam": "08:36 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "POV Warteg / Angkringan",
+  "ide": {
+    "judul": "Kaus Oblong di Balik Etalase Warteg",
+    "karakter": {
+      "protagonis": "Pak Darmo, pria paruh baya berkaus oblong kusam dan bersandal jepit swallow yang sedang menikmati nasi tempe orek.",
+      "antagonis": "Reno, eksekutif muda arogan berjas necis yang terpaksa mampir karena mobil mewahnya mogok di depan warteg."
+    },
+    "situasi_penghinaan": "Reno merasa jijik melihat Pak Darmo duduk di dekatnya, mencemooh aroma tubuhnya, lalu melemparkan uang Rp50.000 ke lantai sambil menyuruh Pak Darmo menyingkir dan mencari makan di tempat sampah.",
+    "plot_twist": "Iring-iringan mobil mewah hitam berhenti di depan warteg, lalu CEO dari perusahaan tempat Reno bekerja turun, membungkuk 90 derajat ke arah Pak Darmo, dan menyerahkan laporan akuisisi kawasan bisnis tersebut kepada Pak Darmo yang ternyata adalah pemilik konglomerasi properti terbesar di kota.",
+    "ending": "Reno dipecat seketika dan masuk daftar hitam industri, sementara Pak Darmo memborong seluruh warteg, membagikan makanan gratis ke warga sekitar, serta menghibahkan sertifikat tanah ruko tersebut kepada pemilik warteg."
+  },
+  "naskah": {
+    "hook_awal": "Jangan pernah merendahkan orang berkaus oblong kusam, sebelum kamu tahu siapa bos sebenarnya!",
+    "naskah_voiceover_lengkap": "Mobil mewah Reno mogok tepat di depan warteg sederhana. Masuk dengan jas necis, Reno muak melihat Pak Darmo yang menikmati nasi orek dengan kaus lusuh dan sandal swallow. Merasa terganggu, Reno melempar uang lima puluh ribu ke lantai dan menyuruh Pak Darmo menyingkir ke tempat sampah. Namun tiba-tiba, iring-iringan mobil mewah hitam berhenti. Sosok CEO tempat Reno bekerja turun, membungkuk sembilan puluh derajat, dan menyerahkan berkas akuisisi kawasan bisnis langsung ke tangan Pak Darmo. Seketika, karier Reno hancur total saat ia dipecat dan di-blacklist saat itu juga. Hari itu, Pak Darmo tidak hanya memborong seluruh etalase warteg untuk warga, tetapi juga menghadiahkan sertifikat tanah ruko kepada pemilik warteg yang baik hati.",
+    "timeline": [
+      {
+        "detik": "00:00-00:06",
+        "dialog_narasi": "\"Nih lima puluh ribu! Bau lu bikin mual, mending lu cari makan di tempat sampah!\"",
+        "visual_aksi": "Close-up selembar uang Rp50.000 dilempar Reno dan mendarat di dekat sandal swallow usang Pak Darmo.",
+        "teks_layar": "JANGAN MENILAI DARI KAUS OBLONG!"
+      },
+      {
+        "detik": "00:06-00:15",
+        "dialog_narasi": "Mobil mewah Reno mogok. Terpaksa menunggu di warteg, arogansinya meluap saat melihat Pak Darmo duduk di sampingnya.",
+        "visual_aksi": "Reno berjas necis melangkah masuk warteg sambil kipas-kipas jijik, menatap Pak Darmo yang sedang tenang mengunyah tempe orek.",
+        "teks_layar": "Eksekutif Muda vs Pria Sederhana"
+      },
+      {
+        "detik": "00:15-00:25",
+        "dialog_narasi": "Reno mencibir dan menutup hidung, mengusir pria paruh baya itu dengan hinaan yang menusuk.",
+        "visual_aksi": "Reno menunjuk-nunjuk wajah Pak Darmo dengan tatapan meremehkan. Pak Darmo hanya tersenyum tipis lalu menyeruput teh hangatnya.",
+        "teks_layar": "\"Pergi sana ke tong sampah!\""
+      },
+      {
+        "detik": "00:25-00:38",
+        "dialog_narasi": "Suasana mendadak hening ketika iring-iringan mobil hitam mewah berhenti. Pria berkemeja mahal turun dan bergegas masuk.",
+        "visual_aksi": "Tiga mobil sedan hitam parkir di depan warteg. CEO perusahaan Reno masuk tergesa-gesa, lalu langsung membungkuk 90 derajat di hadapan Pak Darmo.",
+        "teks_layar": "PLOT TWIST: SIAPA SEBENARNYA PAK DARMO?"
+      },
+      {
+        "detik": "00:38-00:48",
+        "dialog_narasi": "\"Laporan akuisisi seluruh kawasan ini sudah siap, Pak Darmo.\" Reno terperangah lemas menyadari siapa pemilik asli perusahaannya.",
+        "visual_aksi": "CEO menyerahkan map dokumen emas ke Pak Darmo. CEO menatap Reno dengan murka dan mencabut tanda pengenal Reno seketika.",
+        "teks_layar": "DIPECAT & DI-BLACKLIST DETIK ITU JUGA!"
+      },
+      {
+        "detik": "00:48-01:00",
+        "dialog_narasi": "Reno dipecat dan masuk daftar hitam. Sementara Pak Darmo memborong semua makanan untuk warga dan menyerahkan sertifikat tanah ruko kepada pemilik warteg.",
+        "visual_aksi": "Reno diusir keluar dengan tertunduk malu. Pak Darmo tersenyum ramah, menyerahkan dokumen sertifikat ruko ke pemilik warteg yang menangis haru di depan etalase makanan gratis.",
+        "teks_layar": "Kaus Oblong Pemilik Kawasan Bisnis"
+      }
+    ]
+  },
+  "visual_prompts": {
+    "character_consistency": "Pak Darmo: A 58-year-old Indonesian man with a humble, serene demeanor, weathered features, wearing a faded plain white cotton oblong t-shirt, simple knee-length dark shorts, and worn-out classic blue-and-white rubber flip-flops. Reno: A 28-year-old Indonesian corporate climber with slicked-back pomade hair, sharp jawline, wearing a tailored navy slim-fit luxury suit, crisp white shirt, designer tie, and shiny Italian leather shoes, exuding arrogance. Warteg setting: A traditional Indonesian street-side food stall with classic wood counter, glass vitrine displaying food trays of tempe orek and side dishes, colorful plastic stools, warm fluorescent lighting.",
+    "shots": [
+      {
+        "shot": 1,
+        "timecode": "00:00-00:06",
+        "prompt_en": "Cinematic vertical 9:16 extreme low-angle close-up. An arrogant man's hand throws a crisp blue 50,000 Indonesian Rupiah banknote dismissively downward. The bill flutters in slow motion and lands on a dusty tiled floor right beside a pair of worn-out blue rubber flip-flops worn by an elderly man with weathered feet. Dramatic street light casting sharp shadows, gritty realistic texture.",
+        "camera_motion": "Slow-motion downward tracking shot following the banknote, settling on the ground",
+        "sound_fx": "Sound of paper banknote fluttering and landing softly on dusty floor, distant city street ambiance"
+      },
+      {
+        "shot": 2,
+        "timecode": "00:06-00:15",
+        "prompt_en": "Vertical 9:16 medium shot inside a modest Indonesian warteg diner. Reno in a pristine navy suit steps inside while fanning his hand in front of his nose in disgust, sneering haughtily. Beside him on a blue plastic stool sits Pak Darmo in a worn white oblong t-shirt, calmly chewing tempe orek from a humble plate, exuding profound inner peace amidst the diner's warm ambient glow.",
+        "camera_motion": "Slow horizontal pan from Reno's disgusted facial expression to Pak Darmo's calm eating posture",
+        "sound_fx": "Heavy leather shoe steps on linoleum, light clinking of a metal spoon against ceramic plate, muted chatter"
+      },
+      {
+        "shot": 3,
+        "timecode": "00:15-00:25",
+        "prompt_en": "Vertical 9:16 close-up over-the-shoulder shot. Reno leans aggressively forward, pointing his index finger accusingly and mockingly into Pak Darmo's face with a vile smirk. Pak Darmo remains completely unbothered, eyes serene, offering a subtle gentle smile as he lifts a traditional clear glass of warm amber tea with an orange base to take a slow, dignified sip.",
+        "camera_motion": "Subtle push-in towards Pak Darmo's unfazed, calm expression",
+        "sound_fx": "Haughty aggressive scoffing voice, glass sliding gently on wooden tabletop, soft liquid sipping sound"
+      },
+      {
+        "shot": 4,
+        "timecode": "00:25-00:38",
+        "prompt_en": "Vertical 9:16 dynamic wide-to-medium shot. Outside the open warteg stall, three glossy black luxury sedans halt abruptly. A senior executive CEO in a pristine charcoal suit rushes frantically inside, completely bypassing Reno, and bows in a deep, reverent 90-degree angle right before Pak Darmo sitting in his t-shirt. Reno freezes in the background, eyes wide in absolute horror.",
+        "camera_motion": "Fast dolly-in tracking the CEO's urgent entry, ending in a static framing of the deep bow",
+        "sound_fx": "Sudden tire screech, heavy car doors slamming in sync, fast hurried footsteps, sudden tense silence"
+      },
+      {
+        "shot": 5,
+        "timecode": "00:38-00:48",
+        "prompt_en": "Vertical 9:16 dramatic Dutch angle medium shot. The executive CEO respectfully presents a luxurious gold-embossed leather legal binder to Pak Darmo with two hands. The CEO turns his head with a furious glare toward Reno, aggressively snatching and tearing the corporate lanyard and ID badge off Reno's neck. Reno's face turns ash-pale, stumbling backward in limp shock.",
+        "camera_motion": "Snappy whip-pan from the gold document handover to the violent ripping of the corporate ID badge",
+        "sound_fx": "Crisp leather folder rustle, sharp fabric tear and plastic lanyard snap, deep sub-bass cinematic boom"
+      },
+      {
+        "shot": 6,
+        "timecode": "00:48-01:00",
+        "prompt_en": "Vertical 9:16 warm cinematic wide shot. In the blurry background, Reno walks out into the sunlight slouched in humiliation. In sharp foreground focus, Pak Darmo smiles warmly, handing an official green land certificate deed into the trembling hands of the warteg owner, who weeps tears of joy and gratitude. Happy local patrons gather around free food displays in a sunlit, heartwarming atmosphere.",
+        "camera_motion": "Slow pedestal pull-back revealing the vibrant, heartwarming community celebration inside the food stall",
+        "sound_fx": "Emotional uplifting piano crescendo, warm crowd cheering and laughter, soft crying of gratitude, car driving away"
+      }
+    ]
+  },
+  "distribusi": {
+    "teks_thumbnail": "DIHINA CUMA PELAYAN KAUS OBLONG, TERNYATA DIA...",
+    "caption_postingan": "Jangan pernah menilai seseorang cuma dari penampilannya! 😱 Niat hati mau pamer dan merendahkan, pria sombong ini langsung terdiam kaku saat tahu siapa sebenarnya sosok berkaus oblong di balik etalase warteg tersebut. Penyesalan memang selalu datang belakangan. Tonton sampai akhir, plot twist-nya bikin puas! 💥\n\nMenurut kalian, gimana cara paling pas buat kasih pelajaran ke orang sombong? Tulis pendapat kalian di bawah! 👇",
+    "hashtags": [
+      "#dramatiktok",
+      "#dramaindonesia",
+      "#filmpendek",
+      "#pelajaranhidup",
+      "#janganmenilaidariluarnya",
+      "#karmaitunyata",
+      "#plottwist",
+      "#fyp",
+      "#viralvideo",
+      "#trending"
+    ]
+  }
+}
