@@ -1,0 +1,121 @@
+{
+  "tanggal": "2026-12-15",
+  "jam": "14:23 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "POV Warteg / Angkringan",
+  "ide": {
+    "judul": "Sultan Angkringan",
+    "karakter": {
+      "protagonis": "Jono, penjaga angkringan sederhana berpenampilan compang-camping",
+      "antagonis": "Rian, pelanggan sombong yang sok kaya dan suka pamer"
+    },
+    "situasi_penghinaan": "Rian makan banyak di angkringan, lalu menghina Jono miskin dan tidak becus kerja karena tidak bisa membayar pakai kartu kredit, bahkan menuduh Jono tidak akan mampu membelinya jika tokonya dijual.",
+    "plot_twist": "Saat Rian menelepon bosnya untuk pamer, ternyata bos besar perusahaan tempat Rian bekerja datang dan langsung bersujud mencium tangan Jono, memanggilnya 'Pemegang Saham Utama'.",
+    "ending": "Jono membeli seluruh gedung perkantoran tempat Rian bekerja seketika, lalu memecat Rian saat itu juga sambil menyuruhnya cuci piring di angkringan."
+  },
+  "naskah": {
+    "hook_awal": "Menghina penjual angkringan miskin, pria sombong ini syok saat CEO perusahaannya tiba-tiba datang dan bersujud di depan gerobak!",
+    "naskah_voiceover_lengkap": "Jangan pernah menilai seseorang hanya dari penampilannya! Rian, seorang eksekutif muda yang sombong, makan kenyang di sebuah angkringan pinggir jalan. Saat hendak membayar, ia melempar kartu kreditnya ke meja dan menghina Jono karena warung kumuh itu hanya menerima uang tunai. Rian bahkan mengejek pakaian Jono yang compang-camping dan menelepon bos besarnya untuk pamer serta merendahkan si penjual. Namun, tak disangka, mobil mewah bosnya tiba-tiba berhenti di depan angkringan. Bukannya menyapa Rian, sang CEO justru langsung lari bersujud mencium tangan Jono sambil memanggilnya 'Pemegang Saham Utama'. Seketika itu juga, Jono menelepon bankir pribadinya, membeli gedung kantor tempat Rian bekerja secara tunai, lalu memecat Rian di tempat. Kini, Rian terpaksa berlutut mencuci tumpukan piring kotor demi melunasi tagihan makannya.",
+    "timeline": [
+      {
+        "detik": "00:00-00:07",
+        "dialog_narasi": "Rian: 'Angkringan sampah! Black Card gue lu tolak? Dasar gembel, gerobak lu aja nggak seharga sepatu gue!'",
+        "visual_aksi": "Close-up Rian melempar kartu kredit hitam ke meja kayu angkringan dengan angkuh. Jono hanya menatap tenang sambil memegang centong nasi.",
+        "teks_layar": "HINA PENJUAL ANGKRINGAN!"
+      },
+      {
+        "detik": "00:07-00:16",
+        "dialog_narasi": "Jono: 'Di sini cuma terima tunai, Mas.' Rian: 'Miskin ya miskin aja! Lu jual diri lu sama gerobak ini juga ga bakal kebeli apa yang gue punya!'",
+        "visual_aksi": "Rian berdiri, menunjuk-nunjuk wajah Jono dengan kasar sambil tertawa meremehkan pakaian Jono yang lusuh.",
+        "teks_layar": "SOK KAYA & SOMBONG"
+      },
+      {
+        "detik": "00:16-00:26",
+        "dialog_narasi": "Rian menelepon bosnya. Rian: 'Halo Pak Bos! Saya lagi makan di tempat gembel nih, bosnya bego banget ga ngerti kartu kredit!'",
+        "visual_aksi": "Rian menyalakan loudspeaker HP-nya, membusungkan dada, sengaja mempermalukan Jono di depan pembeli lain.",
+        "teks_layar": "PAMER DEPAN BOS"
+      },
+      {
+        "detik": "00:26-00:38",
+        "dialog_narasi": "Bos: 'Pak Jono?! Astaga!' (Bos langsung bersujud). 'Tuan Jono, Pemegang Saham Utama kami! Maafkan karyawan rendahan ini!'",
+        "visual_aksi": "Sebuah sedan mewah hitam berhenti mendadak. Sang CEO turun tergesa-gesa, mendorong Rian hingga tersungkur, lalu langsung bersujud mencium tangan Jono.",
+        "teks_layar": "PLOT TWIST: SULTAN SEBENARNYA!"
+      },
+      {
+        "detik": "00:38-00:50",
+        "dialog_narasi": "Jono: 'Beli seluruh gedung kantor mereka sekarang.' (ke Rian) 'Mulai detik ini, gedung kantormu milikku, dan kamu... dipecat!'",
+        "visual_aksi": "Jono mengeluarkan ponsel berlapis emas, menekan satu tombol transfer. Bos mengangguk ketakutan, sementara wajah Rian berubah pucat pasi seketika.",
+        "teks_layar": "KANTORNYA LANGSUNG DIBELI TUNAI!"
+      },
+      {
+        "detik": "00:50-01:00",
+        "dialog_narasi": "Jono: 'Karena uangmu ga laku di sini, sekarang luaskan lengan bajumu dan cuci semua piring itu sampai bersih!'",
+        "visual_aksi": "Jono melempar spons cuci piring ke dada Rian. Rian berlutut sambil menangis mencuci tumpukan piring kotor di samping gerobak.",
+        "teks_layar": "BERAKHIR JADI PENCUCI PIRING!"
+      }
+    ]
+  },
+  "visual_prompts": {
+    "character_consistency": "Consistent characters: Rian, a arrogant young man in an expensive modern suit with slicked-back hair; Jono, a calm middle-aged street food vendor wearing a simple worn-out shirt and apron; The Boss, a middle-aged businessman in a formal dark suit.",
+    "shots": [
+      {
+        "shot": 1,
+        "timecode": "00:00-00:07",
+        "prompt_en": "Vertical 9:16 cinematic shot, close-up of an arrogant young man in an expensive suit throwing a black credit card onto a rustic wooden street food cart table with disdain. A calm middle-aged vendor stands behind the table holding a rice ladle, looking unimpressed. Warm street food stall lighting at night, dramatic emotional tension.",
+        "camera_motion": "Slow push-in zoom on the tossed credit card",
+        "sound_fx": "Harsh metallic clink of the card hitting the wooden table, ambient street sounds"
+      },
+      {
+        "shot": 2,
+        "timecode": "00:07-00:16",
+        "prompt_en": "Vertical 9:16 cinematic shot, medium shot of the arrogant man standing up aggressively, pointing his finger mockingly at the vendor's face while laughing condescendingly. The vendor remains calm and composed behind his simple cart. Detailed facial expressions, dramatic lighting, gritty street background.",
+        "camera_motion": "Handheld slight shake to emphasize confrontation and tension",
+        "sound_fx": "Mocking laughter, angry yelling voice echo, background traffic hum"
+      },
+      {
+        "shot": 3,
+        "timecode": "00:16-00:26",
+        "prompt_en": "Vertical 9:16 cinematic shot, medium close-up of the arrogant man holding up his smartphone with loudspeaker on, puffing his chest out proudly to humiliate the vendor in front of blurred onlookers at a street food cart. Smug and boastful facial expression.",
+        "camera_motion": "Pan from the smartphone screen up to the man's arrogant face",
+        "sound_fx": "Phone speaker static, ringtone sound effect, murmuring crowd"
+      },
+      {
+        "shot": 4,
+        "timecode": "00:26-00:38",
+        "prompt_en": "Vertical 9:16 cinematic shot, wide angle at night. A sleek black luxury sedan screeches to a halt. A terrified CEO rushes out, shoves the arrogant man aside causing him to stumble, and immediately drops to his knees in front of the humble street food vendor, kissing his hand in absolute panic and respect.",
+        "camera_motion": "Fast pan following the CEO rushing out of the car and dropping to his knees",
+        "sound_fx": "Tires screeching, dramatic orchestral swell, gasp from the crowd"
+      },
+      {
+        "shot": 5,
+        "timecode": "00:38-00:50",
+        "prompt_en": "Vertical 9:16 cinematic shot, medium shot of the street food vendor calmly holding a gold-plated smartphone, pressing the screen. The terrified CEO nods submissively in the background. The arrogant man's face turns instantly pale white with absolute shock and despair.",
+        "camera_motion": "Quick zoom into the arrogant man's pale, shocked face",
+        "sound_fx": "Digital payment success chime, tense dramatic synthesizer drone"
+      },
+      {
+        "shot": 6,
+        "timecode": "00:50-01:00",
+        "prompt_en": "Vertical 9:16 cinematic shot, medium wide shot. The vendor tosses a yellow dish sponge straight at the arrogant man's chest. The arrogant man is now kneeling in tears, desperately scrubbing a massive pile of dirty plates next to the street food cart. Humiliating and dramatic ending.",
+        "camera_motion": "Static wide angle capturing the humiliating punishment",
+        "sound_fx": "Sponge hitting fabric, splashing water, sobbing and crying sounds"
+      }
+    ]
+  },
+  "distribusi": {
+    "teks_thumbnail": "DIHINA KASAR! Penjual Angkringan Ini Ternyata Pemilik Aslinya?!",
+    "caption_postingan": "Nggak tahu malu banget! Udah numpang ngutang, malah ngatain Sultan Angkringan miskin. Rasain tuh akibatnya pas tahu siapa yang punya tempat ini! 😱🔥 Penasaran kelanjutannya? Tonton sampai habis ya! #SultanAngkringan #DramaIndonesia #Puas",
+    "hashtags": [
+      "SultanAngkringan",
+      "DramaTikTok",
+      "ShortMovie",
+      "DramaViral",
+      "KisahNyata",
+      "BalasDendam",
+      "TrendingDrama",
+      "FlimPendek",
+      "FYP",
+      "DramaIndonesia"
+    ]
+  }
+}
