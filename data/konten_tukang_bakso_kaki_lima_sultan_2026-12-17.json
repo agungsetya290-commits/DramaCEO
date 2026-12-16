@@ -1,0 +1,121 @@
+{
+  "tanggal": "2026-12-17",
+  "jam": "02:48 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "Tukang Bakso Kaki Lima Sultan",
+  "ide": {
+    "judul": "Kuah Bakso Warisan Triliunan",
+    "karakter": {
+      "protagonis": "Asep, pemuda sederhana pedagang bakso kaki lima yang ternyata pewaris tunggal konglomerat Adhitama Group",
+      "antagonis": "Rendy, pengusaha muda sombong bersama Cindy, mantan kekasih Asep yang materialistis"
+    },
+    "situasi_penghinaan": "Rendy dan Cindy sengaja memarkir mobil sport mereka di depan lapak Asep, menendang gerobak hingga mangkuk pecah dan kuah tumpah, lalu menghina Asep sebagai pria bau kuah yang tidak punya masa depan sambil melemparkan uang receh ke mukanya.",
+    "plot_twist": "Iring-iringan mobil Rolls-Royce dan puluhan pengawal berjas hitam tiba di lokasi; CEO konglomerasi terbesar sekota turun lalu membungkuk hormat kepada Asep untuk menyerahkan laporan kepemilikan aset, mengungkap bahwa jualan bakso hanyalah syarat wasiat terakhir sebelum Asep resmi dilantik memimpin imperium bisnis bernilai 50 triliun.",
+    "ending": "Asep mencabut izin usaha serta menyita ruko milik Rendy hingga jatuh miskin seketika, mengabaikan Cindy yang mengemis minta balikan, dan mendonasikan seluruh kawasan ruko tersebut sebagai sentra binaan pedagang UMKM gratis."
+  },
+  "naskah": {
+    "hook_awal": "Menghina pedagang bakso kaki lima, pria arogan ini tidak sadar lawannya adalah pewaris tunggal imperium 50 triliun!",
+    "naskah_voiceover_lengkap": "Gerobak reyot itu ditendang kasar hingga kuah panas tumpah dan mangkuk pecah berserakan. Rendy dan Cindy turun dari mobil sport mewah mereka sambil tertawa menghina. 'Dasar pria bau kuah! Sampai mati pun kamu nggak bakal punya masa depan!' teriak Cindy sambil melempar koin ke wajah Asep. Rendy tersenyum sinis, menginjak pecahan mangkuk di hadapan Asep. Namun, Asep hanya tersenyum tipis dan melirik jam tangannya. Tepat detik itu, deru mesin lima unit Rolls-Royce hitam memecah keheningan, dikawal puluhan pria berjas hitam. Sosok CEO konglomerasi terbesar di kota turun tergesa-gesa, lalu membungkuk sembilan puluh derajat tepat di hadapan Asep. 'Tuan Muda Asep, masa ujian wasiat tiga tahun jualan bakso telah selesai. Seluruh aset Adhitama Group senilai 50 triliun resmi atas nama Anda!' Wajah Rendy langsung pucat pasi saat Asep menatapnya dingin. 'Cabut seluruh izin usaha keluarga Rendy dan sita rukonya sekarang juga.' Cindy langsung jatuh bersimpuh menangis memohon balikan, namun diabaikan mentah-mentah. Seluruh deretan ruko elit itu kini dihibahkan Asep secara gratis untuk para pedagang UMKM.",
+    "timeline": [
+      {
+        "detik": "00:00-00:08",
+        "dialog_narasi": "KRAK! Gerobak ditendang brutal hingga kuah panas tumpah dan mangkuk pecah berserakan di jalan.",
+        "visual_aksi": "Close up sepatu kulit Rendy menendang roda gerobak bakso Asep. Kuah bakso tumpah mengepul, pecahan keramik hancur di aspal.",
+        "teks_layar": "DITINDAS KARENA HANYA TUKANG BAKSO?"
+      },
+      {
+        "detik": "00:08-00:18",
+        "dialog_narasi": "Cindy melempar uang koin ke muka Asep. 'Dasar bau kuah sapi! Nggak sadar diri mau saingan sama Rendy!'",
+        "visual_aksi": "Cindy tertawa sinis melempar segenggam koin ke wajah Asep. Rendy merangkul Cindy sambil menyalakan cerutu di depan mobil sport mereka.",
+        "teks_layar": "'KAMU TIDAK PUNYA MASA DEPAN!'"
+      },
+      {
+        "detik": "00:18-00:28",
+        "dialog_narasi": "Asep tetap tenang membersihkan kuah di tangannya, melirik arloji tuanya. Tepat pukul dua belas siang.",
+        "visual_aksi": "Asep bangkit perlahan, tatapan matanya berubah tajam dan dingin menatap Rendy dan Cindy tanpa rasa takut sedikit pun.",
+        "teks_layar": "WAKTU UJIAN SELESAI..."
+      },
+      {
+        "detik": "00:28-00:40",
+        "dialog_narasi": "Tiba-tiba iring-iringan lima Rolls-Royce hitam tiba! Puluhan pengawal berjas mengamankan lokasi, dan seorang CEO membungkuk hormat.",
+        "visual_aksi": "Iring-iringan mobil mewah menutup jalan. CEO ternama turun terburu-buru, membungkuk 90 derajat dan menyerahkan map emas pada Asep.",
+        "teks_layar": "PEWARIS TUNGGAL 50 TRILIUN!"
+      },
+      {
+        "detik": "00:40-00:50",
+        "dialog_narasi": "'Wasiat selesai, Tuan Muda Asep Adhitama!' Rendy gemetar menyadari perusahaannya hanya anak cabang di bawah kekuasaan Asep.",
+        "visual_aksi": "Rendy menjatuhkan kunci mobilnya dengan tangan bergetar ketakutan. Cindy melotot shock menutup mulutnya.",
+        "teks_layar": "SEKETIKA JATUH MISKIN!"
+      },
+      {
+        "detik": "00:50-01:00",
+        "dialog_narasi": "Asep menyita seluruh aset Rendy, mengacuhkan tangisan Cindy, dan mendonasikan ruko mewah itu untuk sentra UMKM gratis.",
+        "visual_aksi": "Asep melangkah masuk ke dalam Rolls-Royce mengabaikan Cindy yang memohon di tanah. Para pedagang kaki lima bersorak gembira menerima ruko baru.",
+        "teks_layar": "JANGAN PERNAH REMEHKAN ORANG KECIL!"
+      }
+    ]
+  },
+  "visual_prompts": {
+    "character_consistency": "Consistent characters: Asep, a humble-looking middle-aged man in a faded shirt with sharp, piercing eyes; Rendy, an arrogant rich young man in a sleek leather jacket and stylish clothes; Cindy, a snobbish glamorous woman in luxury designer outfits.",
+    "shots": [
+      {
+        "shot": 1,
+        "timecode": "00:00-00:08",
+        "prompt_en": "Vertical 9:16 cinematic close-up shot, a stylish leather shoe violently kicks the wheel of a traditional meatball cart. Steaming hot beef broth splashes dramatically into the air, and ceramic bowls shatter into pieces on the dark asphalt street. Cinematic lighting, high drama, dramatic tension, photorealistic, 4k.",
+        "camera_motion": "Fast push-in and low angle tilt down to the shattering bowls.",
+        "sound_fx": "Loud cracking sound, shattering ceramic, and hissing hot broth."
+      },
+      {
+        "shot": 2,
+        "timecode": "00:08-00:18",
+        "prompt_en": "Vertical 9:16 medium shot, a snobbish glamorous woman throws a handful of coins directly into the face of a calm humble street vendor. Next to her, an arrogant young man in luxury clothes smirks, wrapping his arm around her while lighting a cigar in front of a parked sports car. Neon city background, cinematic portrait.",
+        "camera_motion": "Slight pan from the woman's face to the man lighting his cigar.",
+        "sound_fx": "Coins clinking against skin, arrogant laughter, and lighter clicking."
+      },
+      {
+        "shot": 3,
+        "timecode": "00:18-00:28",
+        "prompt_en": "Vertical 9:16 extreme close-up shot, the humble street vendor slowly stands up, his expression shifting from calm to intensely sharp and cold. He glances down at his old, worn-out wristwatch. Dramatic rim lighting highlighting his piercing eyes, cinematic thriller style, photorealistic.",
+        "camera_motion": "Slow zoom in on his intense eyes and the vintage wristwatch.",
+        "sound_fx": "Ticking clock sound echoing ominously, deep bass drop."
+      },
+      {
+        "shot": 4,
+        "timecode": "00:28-00:40",
+        "prompt_en": "Vertical 9:16 wide cinematic shot, a convoy of five luxurious black Rolls-Royce cars arrives and blocks the street. Dozens of bodyguards in black suits quickly secure the area. A terrified CEO in an expensive suit runs out, bows deeply at a 90-degree angle, and hands a golden folder to the street vendor. Sunset lighting reflecting off the luxury cars.",
+        "camera_motion": "Dynamic crane shot descending down to the CEO bowing.",
+        "sound_fx": "Heavy luxury car doors closing, engine hum, and footsteps."
+      },
+      {
+        "shot": 5,
+        "timecode": "00:40-00:50",
+        "prompt_en": "Vertical 9:16 medium shot, the arrogant young man drops his luxury car keys with trembling hands, his face pale with absolute fear. Beside him, the glamorous woman gasps in pure shock, covering her mouth with wide eyes. Dramatic shadow lighting emphasizing their sudden downfall.",
+        "camera_motion": "Handheld jittery camera effect emphasizing panic and shock.",
+        "sound_fx": "Keys dropping and hitting the concrete, sharp gasp."
+      },
+      {
+        "shot": 6,
+        "timecode": "00:50-01:00",
+        "prompt_en": "Vertical 9:16 wide shot, the former street vendor steps gracefully into the luxury Rolls-Royce, completely ignoring the woman crying and begging on the ground. In the background, local street vendors cheer happily as they receive keys to new modern shops. Golden hour lighting, triumphant and cinematic ending.",
+        "camera_motion": "Slow tracking shot moving forward as the luxury car drives away into the distance.",
+        "sound_fx": "Cheering crowd, luxurious car engine accelerating, soft uplifting orchestral music."
+      }
+    ]
+  },
+  "distribusi": {
+    "teks_thumbnail": "DIUSIR KARENA BAKSO, TERNYATA AHLI WARIS TRILIUNAN!",
+    "caption_postingan": "Gila sih! Mertua & ipar tega banget ngusir cuma karena jualan bakso, nggak tahu aja kalau kuah bakso ini harganya 7 turunan! 😭 Emang boleh se-kejut itu plot twist-nya? Nonton sampai habis biar gak emosi sendiri! #DramaIndonesia #KisahNih #PlotTwist",
+    "hashtags": [
+      "#KuahBaksoWarisanTriliunan",
+      "#DramaShorts",
+      "#DrakorLokal",
+      "#DramaTrending",
+      "#fyp",
+      "#FypIndonesia",
+      "#LebihCepatLebihBaik",
+      "#DramaViral",
+      "#CeritaDrama",
+      "#NontonDrama"
+    ]
+  }
+}

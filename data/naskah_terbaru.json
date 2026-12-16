@@ -1,115 +1,121 @@
 {
-  "tanggal": "2026-12-16",
-  "jam": "18:58 WIB",
+  "tanggal": "2026-12-17",
+  "jam": "02:48 WIB",
   "mode": "AI Live Generation (Gemini)",
   "kategori": "Tukang Bakso Kaki Lima Sultan",
   "ide": {
-    "judul": "Bakso Urat Berlian",
+    "judul": "Kuah Bakso Warisan Triliunan",
     "karakter": {
-      "protagonis": "Mang Budi (Tukang bakso keliling yang berpakaian sederhana, murah senyum, dan sering diusir dari depan gedung perkantoran)",
-      "antagonis": "Doni (Manajer arogan di gedung perkantoran elit yang suka menghina pedagang kecil dan membuang makanan)"
+      "protagonis": "Asep, pemuda sederhana pedagang bakso kaki lima yang ternyata pewaris tunggal konglomerat Adhitama Group",
+      "antagonis": "Rendy, pengusaha muda sombong bersama Cindy, mantan kekasih Asep yang materialistis"
     },
-    "situasi_penghinaan": "Saat Mang Budi mangkal di depan lobi kantor, Doni sengaja menumpahkan mangkok baksonya, mengusirnya dengan kasar, dan melemparkan uang receh ke lantai sambil mengatakan bahwa bakso murahan tersebut membuat lantai kantornya kotor dan beracun.",
-    "plot_twist": "Keesokan harinya, Doni dipanggil oleh jajaran direksi tertinggi untuk menyambut investor misterius yang memborong 50% saham perusahaan. Ternyata, investor besar tersebut adalah anak kandung Mang Budi yang sengaja menyamar untuk menguji mental ayahnya dan melihat siapa saja orang yang sering menindas ayahnya di jalan.",
-    "ending": "Doni dipecat seketika saat itu juga di hadapan seluruh karyawan. Mang Budi dan anaknya membagikan bakso gratis sepuasnya kepada seluruh karyawan lain yang baik hati, sementara Doni harus menjadi pengangguran dan memunguti uang receh di jalan."
+    "situasi_penghinaan": "Rendy dan Cindy sengaja memarkir mobil sport mereka di depan lapak Asep, menendang gerobak hingga mangkuk pecah dan kuah tumpah, lalu menghina Asep sebagai pria bau kuah yang tidak punya masa depan sambil melemparkan uang receh ke mukanya.",
+    "plot_twist": "Iring-iringan mobil Rolls-Royce dan puluhan pengawal berjas hitam tiba di lokasi; CEO konglomerasi terbesar sekota turun lalu membungkuk hormat kepada Asep untuk menyerahkan laporan kepemilikan aset, mengungkap bahwa jualan bakso hanyalah syarat wasiat terakhir sebelum Asep resmi dilantik memimpin imperium bisnis bernilai 50 triliun.",
+    "ending": "Asep mencabut izin usaha serta menyita ruko milik Rendy hingga jatuh miskin seketika, mengabaikan Cindy yang mengemis minta balikan, dan mendonasikan seluruh kawasan ruko tersebut sebagai sentra binaan pedagang UMKM gratis."
   },
   "naskah": {
-    "hook_awal": "Hina tukang bakso keliling, manajer arogan ini langsung dipecat saat investor misterius buka topeng!",
-    "naskah_voiceover_lengkap": "Mang Budi selalu tersenyum meski sering diusir. Hari ini, Doni si manajer arogan menumpahkan baksonya dan melempar uang receh dengan kasar. Tapi esok harinya, Doni dipanggil direksi untuk menyambut investor yang memborong 50% saham perusahaan. Betapa terkejutnya Doni saat tahu, sang investor besar adalah anak kandung Mang Budi yang menyamar demi menguji mental ayahnya! Doni langsung dipecat detik itu juga. Mang Budi dan anaknya traktir seluruh karyawan, sementara Doni kembali memunguti uang receh di jalan.",
+    "hook_awal": "Menghina pedagang bakso kaki lima, pria arogan ini tidak sadar lawannya adalah pewaris tunggal imperium 50 triliun!",
+    "naskah_voiceover_lengkap": "Gerobak reyot itu ditendang kasar hingga kuah panas tumpah dan mangkuk pecah berserakan. Rendy dan Cindy turun dari mobil sport mewah mereka sambil tertawa menghina. 'Dasar pria bau kuah! Sampai mati pun kamu nggak bakal punya masa depan!' teriak Cindy sambil melempar koin ke wajah Asep. Rendy tersenyum sinis, menginjak pecahan mangkuk di hadapan Asep. Namun, Asep hanya tersenyum tipis dan melirik jam tangannya. Tepat detik itu, deru mesin lima unit Rolls-Royce hitam memecah keheningan, dikawal puluhan pria berjas hitam. Sosok CEO konglomerasi terbesar di kota turun tergesa-gesa, lalu membungkuk sembilan puluh derajat tepat di hadapan Asep. 'Tuan Muda Asep, masa ujian wasiat tiga tahun jualan bakso telah selesai. Seluruh aset Adhitama Group senilai 50 triliun resmi atas nama Anda!' Wajah Rendy langsung pucat pasi saat Asep menatapnya dingin. 'Cabut seluruh izin usaha keluarga Rendy dan sita rukonya sekarang juga.' Cindy langsung jatuh bersimpuh menangis memohon balikan, namun diabaikan mentah-mentah. Seluruh deretan ruko elit itu kini dihibahkan Asep secara gratis untuk para pedagang UMKM.",
     "timeline": [
       {
-        "detik": "00:00-00:06",
-        "dialog_narasi": "Mang Budi selalu tersenyum meski sering diusir saat berdagang.",
-        "visual_aksi": "Mang Budi mendorong gerobak baksonya dengan tersenyum ramah di depan gedung perkantoran mewah.",
-        "teks_layar": "Tukang Bakso Sabar!"
+        "detik": "00:00-00:08",
+        "dialog_narasi": "KRAK! Gerobak ditendang brutal hingga kuah panas tumpah dan mangkuk pecah berserakan di jalan.",
+        "visual_aksi": "Close up sepatu kulit Rendy menendang roda gerobak bakso Asep. Kuah bakso tumpah mengepul, pecahan keramik hancur di aspal.",
+        "teks_layar": "DITINDAS KARENA HANYA TUKANG BAKSO?"
       },
       {
-        "detik": "00:06-00:18",
-        "dialog_narasi": "Hari ini, Doni si manajer arogan sengaja menumpahkan bakso Mang Budi dan melempar uang receh ke lantai.",
-        "visual_aksi": "Doni menepis mangkok bakso Mang Budi hingga pecah, lalu melemparkan koin ke bawah sambil memarahi Mang Budi.",
-        "teks_layar": "Hina & Buang Makanan"
+        "detik": "00:08-00:18",
+        "dialog_narasi": "Cindy melempar uang koin ke muka Asep. 'Dasar bau kuah sapi! Nggak sadar diri mau saingan sama Rendy!'",
+        "visual_aksi": "Cindy tertawa sinis melempar segenggam koin ke wajah Asep. Rendy merangkul Cindy sambil menyalakan cerutu di depan mobil sport mereka.",
+        "teks_layar": "'KAMU TIDAK PUNYA MASA DEPAN!'"
       },
       {
-        "detik": "00:18-00:35",
-        "dialog_narasi": "Tapi esok harinya, Doni dipanggil direksi untuk menyambut investor yang memborong 50% saham perusahaan.",
-        "visual_aksi": "Doni dengan tegang berdiri di ruang rapat mewah bersama jajaran direksi menyambut seorang pria muda berjas rapi.",
-        "teks_layar": "Investor Misterius Datang!"
+        "detik": "00:18-00:28",
+        "dialog_narasi": "Asep tetap tenang membersihkan kuah di tangannya, melirik arloji tuanya. Tepat pukul dua belas siang.",
+        "visual_aksi": "Asep bangkit perlahan, tatapan matanya berubah tajam dan dingin menatap Rendy dan Cindy tanpa rasa takut sedikit pun.",
+        "teks_layar": "WAKTU UJIAN SELESAI..."
       },
       {
-        "detik": "00:35-00:48",
-        "dialog_narasi": "Betapa terkejutnya Doni saat tahu, sang investor besar adalah anak kandung Mang Budi yang menyamar!",
-        "visual_aksi": "Anak muda itu membuka kacamata hitamnya, memeluk Mang Budi yang masuk ke ruangan, dan menatap tajam ke arah Doni.",
-        "teks_layar": "Plot Twist: Anak Kandung!"
+        "detik": "00:28-00:40",
+        "dialog_narasi": "Tiba-tiba iring-iringan lima Rolls-Royce hitam tiba! Puluhan pengawal berjas mengamankan lokasi, dan seorang CEO membungkuk hormat.",
+        "visual_aksi": "Iring-iringan mobil mewah menutup jalan. CEO ternama turun terburu-buru, membungkuk 90 derajat dan menyerahkan map emas pada Asep.",
+        "teks_layar": "PEWARIS TUNGGAL 50 TRILIUN!"
       },
       {
-        "detik": "00:48-01:00",
-        "dialog_narasi": "Doni dipecat seketika! Mang Budi traktir semua karyawan, sementara Doni memunguti uang receh di jalan.",
-        "visual_aksi": "Doni menyerahkan ID card dengan lemas keluar kantor, sementara karyawan lain makan bakso gratis bersama Mang Budi.",
-        "teks_layar": "Karma Dibayar Kontan!"
+        "detik": "00:40-00:50",
+        "dialog_narasi": "'Wasiat selesai, Tuan Muda Asep Adhitama!' Rendy gemetar menyadari perusahaannya hanya anak cabang di bawah kekuasaan Asep.",
+        "visual_aksi": "Rendy menjatuhkan kunci mobilnya dengan tangan bergetar ketakutan. Cindy melotot shock menutup mulutnya.",
+        "teks_layar": "SEKETIKA JATUH MISKIN!"
+      },
+      {
+        "detik": "00:50-01:00",
+        "dialog_narasi": "Asep menyita seluruh aset Rendy, mengacuhkan tangisan Cindy, dan mendonasikan ruko mewah itu untuk sentra UMKM gratis.",
+        "visual_aksi": "Asep melangkah masuk ke dalam Rolls-Royce mengabaikan Cindy yang memohon di tanah. Para pedagang kaki lima bersorak gembira menerima ruko baru.",
+        "teks_layar": "JANGAN PERNAH REMEHKAN ORANG KECIL!"
       }
     ]
   },
   "visual_prompts": {
-    "character_consistency": "Consistent characters: Mang Budi, an elderly Indonesian man in a simple light blue shirt and apron, pushing a wooden meatball cart. Doni, an arrogant young man in a sharp modern business suit with a slick haircut. Mang Budi's son, a wealthy young man in a tailored dark suit and designer sunglasses.",
+    "character_consistency": "Consistent characters: Asep, a humble-looking middle-aged man in a faded shirt with sharp, piercing eyes; Rendy, an arrogant rich young man in a sleek leather jacket and stylish clothes; Cindy, a snobbish glamorous woman in luxury designer outfits.",
     "shots": [
       {
         "shot": 1,
-        "timecode": "00:00-00:06",
-        "prompt_en": "Vertical 9:16 cinematic shot, an elderly Indonesian meatball vendor pushing his traditional wooden cart with a warm, genuine smile on his face, standing in front of a towering luxury modern office building, bright daylight, hyper-realistic, 4k",
-        "camera_motion": "Slow static medium shot, gentle camera drift",
-        "sound_fx": "Upbeat street ambiance, faint cart wheel squeak"
+        "timecode": "00:00-00:08",
+        "prompt_en": "Vertical 9:16 cinematic close-up shot, a stylish leather shoe violently kicks the wheel of a traditional meatball cart. Steaming hot beef broth splashes dramatically into the air, and ceramic bowls shatter into pieces on the dark asphalt street. Cinematic lighting, high drama, dramatic tension, photorealistic, 4k.",
+        "camera_motion": "Fast push-in and low angle tilt down to the shattering bowls.",
+        "sound_fx": "Loud cracking sound, shattering ceramic, and hissing hot broth."
       },
       {
         "shot": 2,
-        "timecode": "00:06-00:12",
-        "prompt_en": "Vertical 9:16 dramatic close-up, an arrogant man in a sharp business suit aggressively knocking over a bowl of hot meatballs, ceramic bowl shattering on the pavement, splashing broth, angry expression",
-        "camera_motion": "Quick push-in zoom on the falling bowl",
-        "sound_fx": "Sound of shattering ceramic and splashing liquid"
+        "timecode": "00:08-00:18",
+        "prompt_en": "Vertical 9:16 medium shot, a snobbish glamorous woman throws a handful of coins directly into the face of a calm humble street vendor. Next to her, an arrogant young man in luxury clothes smirks, wrapping his arm around her while lighting a cigar in front of a parked sports car. Neon city background, cinematic portrait.",
+        "camera_motion": "Slight pan from the woman's face to the man lighting his cigar.",
+        "sound_fx": "Coins clinking against skin, arrogant laughter, and lighter clicking."
       },
       {
         "shot": 3,
-        "timecode": "00:12-00:18",
-        "prompt_en": "Vertical 9:16 cinematic shot, the arrogant businessman contemptuously tossing handfuls of small coins onto the ground toward the elderly vendor, arrogant sneer, corporate sidewalk background",
-        "camera_motion": "Low angle panning shot tracking the falling coins",
-        "sound_fx": "Clinking coins hitting the concrete"
+        "timecode": "00:18-00:28",
+        "prompt_en": "Vertical 9:16 extreme close-up shot, the humble street vendor slowly stands up, his expression shifting from calm to intensely sharp and cold. He glances down at his old, worn-out wristwatch. Dramatic rim lighting highlighting his piercing eyes, cinematic thriller style, photorealistic.",
+        "camera_motion": "Slow zoom in on his intense eyes and the vintage wristwatch.",
+        "sound_fx": "Ticking clock sound echoing ominously, deep bass drop."
       },
       {
         "shot": 4,
-        "timecode": "00:18-00:35",
-        "prompt_en": "Vertical 9:16 luxury corporate boardroom, the nervous arrogant manager standing straight alongside board directors, waiting anxiously to welcome a VIP investor entering the room in a sharp bespoke suit",
-        "camera_motion": "Slow pan across the boardroom table to the entrance",
-        "sound_fx": "Tense corporate background music, footsteps"
+        "timecode": "00:28-00:40",
+        "prompt_en": "Vertical 9:16 wide cinematic shot, a convoy of five luxurious black Rolls-Royce cars arrives and blocks the street. Dozens of bodyguards in black suits quickly secure the area. A terrified CEO in an expensive suit runs out, bows deeply at a 90-degree angle, and hands a golden folder to the street vendor. Sunset lighting reflecting off the luxury cars.",
+        "camera_motion": "Dynamic crane shot descending down to the CEO bowing.",
+        "sound_fx": "Heavy luxury car doors closing, engine hum, and footsteps."
       },
       {
         "shot": 5,
-        "timecode": "00:35-00:48",
-        "prompt_en": "Vertical 9:16 dramatic emotional reveal, the wealthy young investor takes off his dark sunglasses, warmly embraces the elderly meatball vendor who just walked in, then turns to glare coldly and sharply at the shocked manager",
-        "camera_motion": "Dolly zoom focusing on the shocked facial expression of the manager",
-        "sound_fx": "Dramatic cinematic sting, gasps from the crowd"
+        "timecode": "00:40-00:50",
+        "prompt_en": "Vertical 9:16 medium shot, the arrogant young man drops his luxury car keys with trembling hands, his face pale with absolute fear. Beside him, the glamorous woman gasps in pure shock, covering her mouth with wide eyes. Dramatic shadow lighting emphasizing their sudden downfall.",
+        "camera_motion": "Handheld jittery camera effect emphasizing panic and shock.",
+        "sound_fx": "Keys dropping and hitting the concrete, sharp gasp."
       },
       {
         "shot": 6,
-        "timecode": "00:48-01:00",
-        "prompt_en": "Vertical 9:16 split-action contrast, defeated arrogant manager walking away with a box of his belongings while office employees happily eat free meatballs from the vendor's cart celebrating together, sunny outdoor office courtyard",
-        "camera_motion": "Wide angle crane shot moving upwards",
-        "sound_fx": "Cheerful chatter, laughter, upbeat ending music"
+        "timecode": "00:50-01:00",
+        "prompt_en": "Vertical 9:16 wide shot, the former street vendor steps gracefully into the luxury Rolls-Royce, completely ignoring the woman crying and begging on the ground. In the background, local street vendors cheer happily as they receive keys to new modern shops. Golden hour lighting, triumphant and cinematic ending.",
+        "camera_motion": "Slow tracking shot moving forward as the luxury car drives away into the distance.",
+        "sound_fx": "Cheering crowd, luxurious car engine accelerating, soft uplifting orchestral music."
       }
     ]
   },
   "distribusi": {
-    "teks_thumbnail": "BAKSO BERURIAT BERLIAN?! JUALANNYA MALAH DIKEROYOK WARGA!",
-    "caption_postingan": "Niatnya mau dagang tenang, eh baksonya malah bikin satu kampung heboh gara-gara nemu benda ini di dalam uratnya! 😱 Gimana nasib si abang bakso selanjutnya? Tonton kelanjutannya di drakor lokal 'Bakso Urat Berlian' sekarang juga! 🍜✨ #DramaLokal #BaksoUratBerlian",
+    "teks_thumbnail": "DIUSIR KARENA BAKSO, TERNYATA AHLI WARIS TRILIUNAN!",
+    "caption_postingan": "Gila sih! Mertua & ipar tega banget ngusir cuma karena jualan bakso, nggak tahu aja kalau kuah bakso ini harganya 7 turunan! 😭 Emang boleh se-kejut itu plot twist-nya? Nonton sampai habis biar gak emosi sendiri! #DramaIndonesia #KisahNih #PlotTwist",
     "hashtags": [
-      "BaksoUratBerlian",
-      "DramaIndonesia",
-      "ShortsDrama",
-      "fyp",
-      "Viral",
-      "CeritaRakyat",
-      "DramaTrending",
-      "KulinerViral",
-      "NontonSeru",
-      "FypTikTok"
+      "#KuahBaksoWarisanTriliunan",
+      "#DramaShorts",
+      "#DrakorLokal",
+      "#DramaTrending",
+      "#fyp",
+      "#FypIndonesia",
+      "#LebihCepatLebihBaik",
+      "#DramaViral",
+      "#CeritaDrama",
+      "#NontonDrama"
     ]
   }
 }
