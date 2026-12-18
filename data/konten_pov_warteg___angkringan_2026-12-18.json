@@ -1,0 +1,127 @@
+{
+  "tanggal": "2026-12-18",
+  "jam": "13:01 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "POV Warteg / Angkringan",
+  "ide": {
+    "judul": "Kucingan Terakhir Sang Pewaris Tunggal",
+    "karakter": {
+      "protagonis": "Bima, pria berkaus oblong pudar dan sandal jepit yang sedang asyik menikmati nasi kucing di pojokan angkringan.",
+      "antagonis": "Reno, manajer muda arogan berpakaian necis yang memarkir mobil sport sewaannya sembarangan di depan angkringan demi pamer ke teman kencannya."
+    },
+    "situasi_penghinaan": "Reno sengaja menyenggol piring makan Bima hingga nasinya jatuh ke tanah karena merasa Bima terlalu dekat dengan mobilnya. Reno lalu melemparkan uang dua puluh ribu ke dada Bima sambil mencaci bahwa orang miskin bau got seperti Bima tidak pantas makan di tempat yang sama dengannya dan merusak pemandangan.",
+    "plot_twist": "Tiga mobil mewah Maybach tiba-tiba menepi dan sejumlah pengawal berjas rapi turun mengelilingi angkringan. CEO dari perusahaan tempat Reno bekerja keluar dari mobil, membungkuk hormat 90 derajat di hadapan Bima, dan menyerahkan dokumen kepemilikan holding company terbesar di kota itu sekaligus mengonfirmasi surat pemecatan Reno yang baru saja diteken Bima lewat ponsel bututnya.",
+    "ending": "Reno langsung berlutut di aspal memohon ampun sambil menangis histeris karena kariernya hancur seketika, sementara Bima dengan tenang memberikan cek ratusan juta kepada kakek penjual angkringan sebagai tanda terima kasih atas makanannya, lalu melenggang pergi meninggalkan Reno yang diusir pengawal."
+  },
+  "naskah": {
+    "hook_awal": "Disiram uang dua puluh ribu di angkringan, pria bersandal jepit ini ternyata bos dari bosnya!",
+    "naskah_voiceover_lengkap": "Hanya karena kaos oblong lusuh, Bima dihina dan piring makannya ditendang oleh Reno, manajer arogan bermobil sewaan. Reno bahkan melempar uang dua puluh ribu sambil mencaci Bima sebagai sampah bau got. Tanpa banyak bicara, Bima mengetik sesuatu di ponsel bututnya. Detik berikutnya, tiga Maybach mewah mengepung angkringan. CEO perusahaan Reno turun, membungkuk sembilan puluh derajat, dan menyerahkan kepemilikan holding company kepada Bima. Surat pemecatan Reno langsung berlaku detik itu juga. Reno bersujud memohon ampun di aspal, sementara Bima memberikan cek ratusan juta kepada kakek penjual angkringan dan melenggang pergi bagai raja.",
+    "timeline": [
+      {
+        "detik": "00:00-00:07",
+        "dialog_narasi": "\"Heh miskin! Minggir, mobil sport gue lecet kena bau got lo!\"",
+        "visual_aksi": "Close-up sepatu mengkilap Reno menendang piring nasi kucing Bima hingga berserakan di tanah. Bima berkaus pudar hanya menatap dingin.",
+        "teks_layar": "JANGAN HINA ORANG DI ANGKRINGAN!"
+      },
+      {
+        "detik": "00:07-00:16",
+        "dialog_narasi": "\"Nih dua puluh ribu, ganti nasi lo! Sadar diri, pemandangan jadi rusak ada lo di sini!\"",
+        "visual_aksi": "Reno tertawa mencemooh di depan wanita kencannya, lalu melempar lembaran uang Rp20.000 tepat ke dada Bima. Bima diam-diam mengetik di layar ponsel retaknya.",
+        "teks_layar": "DIHINA KARENA TAMPILAN LUSUH"
+      },
+      {
+        "detik": "00:16-00:26",
+        "dialog_narasi": "Bima hanya menatap datar, mengirim satu pesan singkat sebelum kembali meneguk teh hangatnya.",
+        "visual_aksi": "Bima mengambil cangkir teh tanpa emosi, sementara Reno menyandarkan badannya ke mobil sport sambil terus mengejek.",
+        "teks_layar": "SATU PESAN MENGUBAH SEGALANYA"
+      },
+      {
+        "detik": "00:26-00:38",
+        "dialog_narasi": "Tiba-tiba, deru mesin berat memecah malam. Tiga mobil Maybach hitam berhenti mengepung angkringan!",
+        "visual_aksi": "Tiga mobil mewah Maybach berhenti serentak. Belasan pengawal berjas hitam turun sigap, membuat Reno dan teman kencannya terbelalak panik.",
+        "teks_layar": "IRING-IRINGAN SULTAN DATANG!"
+      },
+      {
+        "detik": "00:38-00:48",
+        "dialog_narasi": "\"Tuan Muda Bima, berkas holding company Anda sudah siap. Dan manajer ini... resmi Anda pecat detik ini!\"",
+        "visual_aksi": "CEO perusahaan Reno keluar dari mobil, membungkuk hormat 90 derajat di hadapan Bima dan menyodorkan map emas. Wajah Reno memucat pasi saat melihat bos besarnya tunduk pada Bima.",
+        "teks_layar": "PEWARIS TUNGGAL HOLDING COMPANY TERBESAR"
+      },
+      {
+        "detik": "00:48-00:54",
+        "dialog_narasi": "\"T-Tuan Muda... ampuni saya! Tolong jangan hancurkan hidup saya!\"",
+        "visual_aksi": "Reno jatuh berlutut di aspal, mencium kaki Bima sambil menangis histeris. Bima melangkah mundur tanpa mempedulikannya.",
+        "teks_layar": "PENYESALAN TIADA ARTI"
+      },
+      {
+        "detik": "00:54-01:00",
+        "dialog_narasi": "\"Kek, terima kasih nasinya. Ini ganti ruginya.\" Pengawal segera menyeret Reno keluar dari pandangan.",
+        "visual_aksi": "Bima tersenyum ramah memberikan cek bernilai ratusan juta ke tangan kakek penjual angkringan yang gemetar, lalu Bima masuk ke Maybach meninggalkan Reno yang diseret pengawal.",
+        "teks_layar": "KUCINGAN TERAKHIR SANG PEWARIS"
+      }
+    ]
+  },
+  "visual_prompts": {
+    "character_consistency": "Bima: 22-year-old Indonesian male, short neat black hair, calm stoic expression, wearing a faded loose grey cotton t-shirt and dark trousers, secretly a billionaire heir. Reno: 28-year-old Indonesian male, slicked-back undercut hair, flashy designer silk shirt, gold wrist watch, arrogant sneer, pale with fear later. Elderly Vendor: 65-year-old Indonesian street food vendor, weathered kind face, wearing a traditional batik apron and skullcap. Setting: Traditional night street food angkringan stall under a blue tarp with warm incandescent hanging lamps on an urban Indonesian roadside.",
+    "shots": [
+      {
+        "shot": 1,
+        "timecode": "00:00-00:10",
+        "prompt_en": "Vertical 9:16 composition, night street scene. Extreme low-angle close-up moving to medium shot. Reno in shiny pointed leather shoes aggressively kicks a traditional paper-wrapped nasi kucing plate off a wooden roadside bench, scattering rice onto the asphalt. Seated calmly on the bench, Bima in a faded grey t-shirt gazes up with unwavering, icy eyes as Reno arrogantly flicks a twenty-thousand rupiah banknote directly at Bima's chest. Neon city lights in the blurred background, cinematic contrast, 4k hyper-realistic.",
+        "camera_motion": "Low-angle tilt up with subtle camera shake during the kick",
+        "sound_fx": "Harsh kick sound, porcelain plate clatter, scattered rice hitting ground, arrogant male laughter"
+      },
+      {
+        "shot": 2,
+        "timecode": "00:10-00:20",
+        "prompt_en": "Vertical 9:16 framing. Medium close-up of Bima calmly typing a brief message on a cracked smartphone screen with steady fingers, completely detached from the insults. In the soft-focus background, Reno leans haughtily against a glossy red luxury sports car, mocking and laughing with his female companion. Warm golden glow from the angkringan lamp illuminates Bima's composed face as he slowly lifts an old glass mug of hot tea to take a sip.",
+        "camera_motion": "Slow inward push focusing on Bima's calm eyes and hands",
+        "sound_fx": "Phone screen tapping clicks, ambient night roadside breeze, faint car idle, ceramic mug clinking"
+      },
+      {
+        "shot": 3,
+        "timecode": "00:20-00:32",
+        "prompt_en": "Vertical 9:16 shot. Dramatic headlights split the darkness as three identical pitch-black Maybach luxury sedans aggressively pull up, encircling the roadside angkringan. The car doors open simultaneously in crisp unison, and over ten towering security guards in immaculate black tailored suits and earpieces step out formation-style. Reno and his date freeze in place, eyes wide in absolute shock and panic.",
+        "camera_motion": "Fast downward crane movement followed by a rapid panoramic whip",
+        "sound_fx": "Deep roaring V12 engine revs, screeching tires, heavy metallic car doors slamming in sync"
+      },
+      {
+        "shot": 4,
+        "timecode": "00:32-00:42",
+        "prompt_en": "Vertical 9:16 portrait orientation. A distinguished gray-haired senior CEO in an elegant three-piece suit steps out of the central Maybach, immediately performing a deep 90-degree bow of profound respect toward Bima sitting on the angkringan bench. The CEO presents a gilded golden leather corporate folder with two hands. Over the CEO's shoulder, Reno stands totally paralyzed, his face turning ghostly pale with terror upon recognizing his supreme corporate boss bowing to the scruffy youth.",
+        "camera_motion": "Dutch angle slow track around the CEO's bow to capture Reno's terrified expression",
+        "sound_fx": "Heavy leather dress shoe footsteps, formal bow rustle of suit fabric, sharp audible gasp of dread"
+      },
+      {
+        "shot": 5,
+        "timecode": "00:42-00:52",
+        "prompt_en": "Vertical 9:16 framing. Reno drops heavily to his knees on the rough asphalt, sobbing hysterically and frantically clasping his hands in desperate begging toward Bima's worn-out sneakers. Bima takes a clean, collected step backward with an expression of cold indifference. Two stoic bodyguards step forward, towering menacingly over Reno, casting heavy dark shadows over the groveling man.",
+        "camera_motion": "High-angle view tilting slowly up from the kneeling man to Bima's imposing posture",
+        "sound_fx": "Knees slamming onto pavement, desperate muffled crying, frantic begging murmurs, rustling clothing"
+      },
+      {
+        "shot": 6,
+        "timecode": "00:52-01:00",
+        "prompt_en": "Vertical 9:16 cinematic shot. Bima offers a warm, gentle smile as he places a large compensation cheque into the trembling, weathered hands of the astonished elderly vendor. In the out-of-focus background, two bodyguards drag the crying Reno into the shadows. Bima turns and steps elegantly into the open Maybach door with warm interior ambient lighting, the convoy preparing to vanish into the glittering neon city night.",
+        "camera_motion": "Smooth pull-back dolly shot transitioning from the elderly vendor's face to Bima entering the luxury car",
+        "sound_fx": "Emotional soft piano swell, paper cheque rustle, solid luxury car door thud, smooth high-end engine acceleration"
+      }
+    ]
+  },
+  "distribusi": {
+    "teks_thumbnail": "KUCINGNYA DIBAWA KABUR! Harta Warisan 10 Miliar Lepas?!",
+    "caption_postingan": "Gara-gara seekor kucing, seluruh harta warisan keluarga langsung jatuh ke tangan orang asing! 😱 Gimana bisa nasib pewaris tunggal ditentukan sama hewan peliharaan? Nonton kelanjutan kisahnya sekarang sebelum nyesel! 🐱💸 #DramaIndonesia #PewarisTunggal",
+    "hashtags": [
+      "KucinganTerakhirSangPewarisTunggal",
+      "DramaViral",
+      "ShortsDrama",
+      "PewarisKaya",
+      "DramaKeluarga",
+      "CeritaPendek",
+      "DramaTrending",
+      "KucingLucu",
+      "NontonDrama",
+      "FypTikTok"
+    ]
+  }
+}
