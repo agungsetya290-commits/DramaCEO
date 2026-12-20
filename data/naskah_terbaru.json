@@ -1,120 +1,121 @@
 {
-  "tanggal": "2026-12-19",
-  "jam": "22:23 WIB",
-  "mode": "Jaring Pengaman (Editorial Viral Template)",
-  "kategori": "POV Warteg / Angkringan",
+  "tanggal": "2026-12-20",
+  "jam": "12:47 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "Tukang Bakso Kaki Lima Sultan",
   "ide": {
-    "kategori": "POV Warteg / Angkringan",
-    "judul": "MAKAN DI WARTEG BAJU KUSUT, PAS BAYAR SALDO 85 MILIAR!",
+    "judul": "Bakso Urat Berlian",
     "karakter": {
-      "protagonis": "Rian (23 tahun, kaos oblong putih lusuh, celana pendek, sandal jepit)",
-      "antagonis": "Danu (30 tahun, kemeja rapi mengkilap, jam tangan emas kw, pamer kunci mobil cicilan)"
+      "protagonis": "Bram, seorang tukang bakso keliling berpakaian sederhana yang aslinya adalah pewaris tunggal grup properti raksasa.",
+      "antagonis": "Siska, selebgram sombong yang juga mantan pacar Bram, serta Roy, manajer galeri seni yang suka pamer kekayaan."
     },
-    "situasi_penghinaan": "Danu menyindir Rian yang cuma makan nasi setengah sama orek tempe, bilang anak muda sekarang malas dan tidak punya masa depan.",
-    "plot_twist": "Pas mau bayar, kasir bilang total 15 ribu. Rian buka m-banking BCA Prioritas untuk scan QRIS, saldo terlihat 85.420.000.000 rupiah. Rian sekalian bayarin semua orang di warteg.",
-    "ending": "Danu melotot tersedak es teh, langsung buru-buru menyembunyikan kunci mobilnya ke dalam kantong."
+    "situasi_penghinaan": "Siska dan Roy sengaja memesan bakso Bram di depan mal mewah untuk konten media sosial, lalu menghina Bram habis-habisan karena dianggap miskin, bau kuah, dan sengaja menumpahkan kuah bakso ke sepatu mahalnya Siska.",
+    "plot_twist": "Saat Siska memanggil Satpam untuk menyeret Bram dan merusak gerobaknya, datang deretan mobil mewah (Supercar) berjejer. Para pemilik mobil turun dan langsung mencium tangan Bram, memanggilnya 'Direktur Utama', karena mal tempat mereka berdiri ternyata adalah milik pribadi Bram.",
+    "ending": "Bram membeli mal tersebut seketika dan mengusir Siska serta Roy selamanya, lalu membagikan bakso gratis untuk semua orang kecuali dua orang sombong tersebut."
   },
   "naskah": {
-    "hook_awal": "Makan di warteg nasi tempe orek, tapi pas buka m-banking saldonya bikin kasir gemetar!",
-    "naskah_voiceover_lengkap": "Anak muda sekarang gayanya doang elit, tapi makan di warteg cuma kuat beli tempe orek! Gaji UMR ya mas? Sini saya traktir es teh biar nggak melas! Rian cuma tersenyum tipis sambil mengunyah kerupuk. Mbak, total semuanya berapa ya sama punya mas yang di sebelah? Lima belas ribu mas... Pas scan QRIS, layar HP Rian menyala. Saldo rekening utama: delapan puluh lima miliar rupiah. Mbak, kembaliannya ambil aja, sama tolong bungkusin 50 porsi buat warga sekitar ya. Pria yang tadi pamer mendadak pucat dan tersedak es tehnya. Jangan pernah nilai isi dompet seseorang dari sandal jepit yang dia pakai! Tulis di komentar: LANJUT PART 2!",
+    "hook_awal": "Hina tukang bakso miskin di depan mal, berujung diusir dari mal miliknya sendiri!",
+    "naskah_voiceover_lengkap": "Dihina pacar sendiri karena jualan bakso keliling? Siska dan Roy sengaja menumpahkan kuah ke sepatu mahal Bram untuk konten medsos. Mereka bahkan memanggil satpam untuk merusak gerobak Bram dan menyeretnya. Tapi mereka tidak tahu, mal mewah ini adalah milik keluarga Bram! Saat deretan supercar datang dan mencium tangan Bram, Siska langsung syok seketika. Tak butuh waktu lama, Bram membeli mal tersebut, mengusir Siska dan Roy selamanya, dan membagikan bakso gratis untuk semua orang!",
     "timeline": [
       {
         "detik": "00:00-00:06",
-        "dialog_narasi": "Anak muda sekarang gayanya doang elit, tapi makan di warteg cuma kuat beli tempe orek! Gaji UMR ya mas?",
-        "visual_aksi": "Pria berjas rapi menatap remeh ke arah Rian yang berbaju oblong",
-        "teks_layar": "CUMA KUAT BELI TEMPE OREK?!"
+        "dialog_narasi": "Dihina pacar sendiri karena jualan bakso keliling? Siska dan Roy sengaja menumpahkan kuah ke sepatu mahal Bram untuk konten medsos.",
+        "visual_aksi": "Siska yang berpakaian mewah bersama Roy sengaja mendorong mangkuk bakso Bram hingga kuahnya tumpah ke sepatu mahalnya. Mereka tertawa mengejek untuk kamera ponsel.",
+        "teks_layar": "JANGAN REMEHHKAN TUKANG BAKSO!"
       },
       {
         "detik": "00:06-00:15",
-        "dialog_narasi": "Sini saya traktir es teh biar nggak melas! Rian cuma tersenyum tipis sambil mengunyah kerupuk.",
-        "visual_aksi": "Rian tetap santai menyuap nasi tanpa terpancing emosi",
-        "teks_layar": "SINI SAYA TRAKTIR!"
+        "dialog_narasi": "Mereka bahkan memanggil satpam untuk merusak gerobak Bram dan menyeretnya keluar dari kawasan mal mewah.",
+        "visual_aksi": "Siska menunjuk-nunjuk wajah Bram dengan jijik, memanggil satpam mal untuk mengusir Bram dan membanting gerobaknya.",
+        "teks_layar": "PENGISIAN KONTEN BERUJUNG MALAPETAKA"
       },
       {
-        "detik": "00:15-00:28",
-        "dialog_narasi": "Mbak, total semuanya berapa ya sama punya mas yang di sebelah? Lima belas ribu mas...",
-        "visual_aksi": "Rian mengeluarkan ponsel titanium hitam dan membuka aplikasi mobile banking",
-        "teks_layar": "TOTAL LIMA BELAS RIBU"
+        "detik": "00:15-00:25",
+        "dialog_narasi": "Tapi mereka tidak tahu, mal mewah ini adalah milik keluarga Bram!",
+        "visual_aksi": "Bram berdiri dengan tenang membersihkan seragam sederhananya, sementara Siska melipat tangan dengan sombong.",
+        "teks_layar": "MAL INI MILIK SIAPA?"
       },
       {
-        "detik": "00:28-00:42",
-        "dialog_narasi": "Pas scan QRIS, layar HP menyala. Saldo rekening utama: 85 miliar rupiah! Mbak, sekalian tolong bungkusin 50 porsi buat warga sekitar.",
-        "visual_aksi": "Close up layar HP menampilkan saldo fantastis 85 Miliar. Ibu warteg kaget melotot.",
-        "teks_layar": "SALDO: RP 85.420.000.000"
+        "detik": "00:25-00:40",
+        "dialog_narasi": "Saat deretan supercar datang dan mencium tangan Bram, Siska dan Roy langsung syok seketika.",
+        "visual_aksi": "Sekumpulan pria berjas mewah turun dari mobil sport, berlari menghampiri Bram, dan membungkuk hormat mencium tangan Bram sambil memanggilnya 'Direktur Utama'. Siska dan Roy terbelalak kaget.",
+        "teks_layar": "DIREKTUR UTAMA ASLI!"
       },
       {
-        "detik": "00:42-00:52",
-        "dialog_narasi": "Pria yang tadi pamer mendadak pucat pasi dan tersedak es tehnya, buru-buru menyembunyikan kunci mobilnya.",
-        "visual_aksi": "Danu batuk-batuk syok, tangannya gemetar menaruh gelas es teh",
-        "teks_layar": "LANGSUNG KERINGAT DINGIN!"
+        "detik": "00:40-00:50",
+        "dialog_narasi": "Tak butuh waktu lama, Bram membeli mal tersebut dan mengusir Siska serta Roy selamanya.",
+        "visual_aksi": "Bram menandatangani dokumen kepemilikan mal di atas kap mobil mewah. Security langsung menyeret Siska dan Roy keluar area mal dengan paksa.",
+        "teks_layar": "USIR MEREKA SELAMANYA!"
       },
       {
-        "detik": "00:52-00:60",
-        "dialog_narasi": "Jangan pernah nilai isi dompet seseorang dari sandal jepit yang dia pakai! Tulis di komentar: LANJUT PART 2!",
-        "visual_aksi": "Rian melangkah keluar santai dijemput mobil Alphard hitam",
-        "teks_layar": "KOMEN: LANJUT PART 2!"
+        "detik": "00:50-01:00",
+        "dialog_narasi": "Sebagai penutup, Bram membagikan bakso gratis untuk semua orang kecuali dua orang sombong tersebut.",
+        "visual_aksi": "Bram tersenyum ramah melayani pengunjung mal yang mengantre mangkuk bakso gratis, sementara Siska dan Roy menangis meratapi nasib di trotoar luar mal.",
+        "teks_layar": "BAKSO URAT BERLIAN: GRATIS UNTUK SEMUA!"
       }
     ]
   },
   "visual_prompts": {
-    "character_consistency": "Rian: 24-year-old Asian man, humble casual t-shirt and shorts, calm smile. Danu: 30-year-old Asian man, sleek combed hair, sharp collared shirt, haughty expression.",
+    "character_consistency": "Consistent characters: Bram, a young man with a humble demeanor wearing a simple meatball seller uniform; Siska, an arrogant woman dressed in expensive trendy clothes; Roy, Siska's companion; and a security guard.",
     "shots": [
       {
         "shot": 1,
         "timecode": "00:00-00:06",
-        "prompt_en": "Vertical 9:16, low angle shot inside a vibrant Indonesian warteg street food stall. An arrogant well-dressed man pointing mocking finger at a humble young customer eating simple food. Cinematic dramatic lighting, hyper-realistic, 4k.",
-        "camera_motion": "Slow zoom in",
-        "sound_fx": "Street ambiance, arrogant chuckle"
+        "prompt_en": "Vertical 9:16 aspect ratio, cinematic lighting. A wealthy-looking arrogant couple, Siska and Roy, purposely knocking over a bowl of hot broth onto expensive designer sneakers of a humble street meatball vendor named Bram. Siska and Roy are laughing mockingly at a smartphone camera. Luxurious modern mall interior background.",
+        "camera_motion": "Handheld dynamic close-up tracking shot",
+        "sound_fx": "Sound of ceramic breaking, liquid splashing, and mocking laughter"
       },
       {
         "shot": 2,
         "timecode": "00:06-00:15",
-        "prompt_en": "Vertical 9:16, medium shot of young humble Asian man in simple white shirt calmly smiling, holding food spoon, completely unfazed. Warm soft lighting, depth of field.",
-        "camera_motion": "Static focus",
-        "sound_fx": "Chewing sound, soft background clatter"
+        "prompt_en": "Vertical 9:16 aspect ratio, cinematic lighting. Siska pointing her finger angrily at Bram's face with a disgusted expression. A mall security guard is aggressively pushing Bram's traditional meatball cart, causing it to tip over. Dramatic tension.",
+        "camera_motion": "Medium shot with a slight push-in zoom",
+        "sound_fx": "Angry shouting, metallic cart crashing, and heavy footsteps"
       },
       {
         "shot": 3,
-        "timecode": "00:15-00:28",
-        "prompt_en": "Vertical 9:16, close up of a luxury titanium smartphone in a casual hand scanning QR code at wooden counter. Screen glowing brightly.",
-        "camera_motion": "Tracking shot",
-        "sound_fx": "QR scan beep"
+        "timecode": "00:15-00:25",
+        "prompt_en": "Vertical 9:16 aspect ratio, cinematic lighting. Bram standing calmly, dusting off his simple vendor uniform with a composed look on his face. In the background, Siska stands with her arms crossed, looking extremely arrogant and dismissive.",
+        "camera_motion": "Slow pan up from Bram's shoes to his calm face",
+        "sound_fx": "Suspenseful dramatic background music swell"
       },
       {
         "shot": 4,
-        "timecode": "00:28-00:42",
-        "prompt_en": "Vertical 9:16, extreme macro close up of banking app screen showing astronomical balance 'Rp 85,420,000,000'. High-tech screen reflection in stunned female cashier's eyes.",
-        "camera_motion": "Crash zoom",
-        "sound_fx": "Dramatic bass drop horn"
+        "timecode": "00:25-00:40",
+        "prompt_en": "Vertical 9:16 aspect ratio, cinematic lighting. A row of luxury supercars parked outside the upscale mall. A group of wealthy businessmen in sharp suits rush toward Bram, deeply bowing in extreme respect and kissing his hand, addressing him as CEO. Siska and Roy stand frozen with their jaws dropped in absolute shock.",
+        "camera_motion": "Wide angle tracking shot capturing the sudden plot twist reaction",
+        "sound_fx": "Car engines revving, gasps of shock, and respectful bowing murmurs"
       },
       {
         "shot": 5,
-        "timecode": "00:42-00:52",
-        "prompt_en": "Vertical 9:16, wide angle of arrogant man choking on his iced tea, eyes wide in absolute shock, trembling hands hiding car keys on wooden table.",
-        "camera_motion": "Slight shake",
-        "sound_fx": "Choking cough, glass thud"
+        "timecode": "00:40-00:50",
+        "prompt_en": "Vertical 9:16 aspect ratio, cinematic lighting. Bram signing official mall ownership documents spread across the hood of a luxury sports car. Security guards forcefully dragging a crying Siska and Roy out of the mall entrance.",
+        "camera_motion": "Over-the-shoulder shot transitioning to a wide pull-back",
+        "sound_fx": "Pen scratching paper, crying, and forceful dragging noises"
       },
       {
         "shot": 6,
-        "timecode": "00:52-00:60",
-        "prompt_en": "Vertical 9:16, cinematic outdoor shot of the young humble man stepping into a luxury black executive van parked outside humble street stall. Epic sunset rim lighting.",
-        "camera_motion": "Slow dolly out",
-        "sound_fx": "Car door slide, triumphant rising strings"
+        "timecode": "00:50-01:00",
+        "prompt_en": "Vertical 9:16 aspect ratio, cinematic lighting. Bram smiling warmly while generously serving free bowls of meatballs to a long queue of cheerful mall visitors. In the background outside the glass doors, Siska and Roy are sitting on the sidewalk crying in regret. Happy ending atmosphere.",
+        "camera_motion": "Warm, smooth panning shot from the happy crowd to the weeping villains outside",
+        "sound_fx": "Cheering crowd, ladle clinking against bowls, and upbeat triumphant music"
       }
     ]
   },
   "distribusi": {
-    "teks_thumbnail": "SALDO 85 MILIAR DI WARTEG!",
-    "caption_postingan": "Makanya mas, jangan suka meremehkan orang dari penampilannya! Siapa sangka yang makan tempe orek ternyata pemilik kawasan ruko 😱 Komen 'LANJUT' buat Part 2!",
+    "teks_thumbnail": "BAKSO BERLIAN ASLI ATAU PALSU?! Warga Ngamuk, Rahasia Gelap Terbongkar!",
+    "caption_postingan": "Gila sih ini! Demi ngejar kekayaan, tega banget masukin barang berharga ke dalam makanan. Menurut kalian bakso urat berlian ini beneran atau cuma akal-bulanan? Tonton kelanjutan drama 'Bakso Urat Berlian' sekarang juga! 😱 Bakal nyesel kalau kelewatan! #DramaIndonesia #BaksoUratBerlian",
     "hashtags": [
-      "#ceritahidup",
-      "#sultanmenyamar",
-      "#drama",
-      "#reelsdrama",
-      "#povwarteg",
-      "#viraltiktok",
-      "#kisahnyata",
-      "#karma"
+      "BaksoUratBerlian",
+      "DramaIndonesia",
+      "ShortsDrama",
+      "CeritaViral",
+      "DramaTragis",
+      "FmCine",
+      "DramaKeluarga",
+      "RekomendasiDrama",
+      "NontonDrama",
+      "ViralTiktok"
     ]
   }
 }
