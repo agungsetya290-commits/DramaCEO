@@ -1,0 +1,108 @@
+{
+  "tanggal": "2026-12-22",
+  "jam": "02:41 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "Tukang Bakso Kaki Lima Sultan",
+  "ide": {
+    "judul": "Bakso Urat Berlian",
+    "karakter": {
+      "protagonis": "Bram, seorang penjual bakso keliling gerobak sederhana yang selalu memakai kaos oblong dan sandal jepit kumuh.",
+      "antagonis": "Doni, pemilik franchise restoran mewah sombong yang sering mengusir gerobak Bram mangkal dan melecehkannya secara finansial."
+    },
+    "situasi_penghinaan": "Doni menumpahkan mangkuk bakso Bram di depan umum, menghinanya sebagai gelandangan, dan mengusirnya dari kawasan elit karena dianggap merusak pemandangan mal.",
+    "plot_twist": "Ternyata, kawasan mal tersebut dan seluruh gedung pencakar langit di sekitarnya adalah milik Bram, yang sengaja menyamar jadi tukang bakso demi hobi dan mencari menantu yang tulus.",
+    "ending": "Doni berlutut memohon ampun saat kontrak sewanya diputus seketika oleh Bram, sementara Bram menutup gerobaknya dan pulang naik helikopter pribadi."
+  },
+  "naskah": {
+    "hook_awal": "Tukang bakso kumuh dihina dan diusir bos mal, padahal seluruh gedung itu adalah miliknya!",
+    "naskah_voiceover_lengkap": "Bram, penjual bakso keliling sederhana, sering direndahkan oleh Doni, pemilik restoran mewah yang sombong. Puncak penghinaan terjadi saat Doni menumpahkan mangkuk bakso Bram dan mengusirnya karena dianggap merusak pemandangan. Tapi Doni tidak tahu, seluruh kawasan mal mewah ini adalah milik Bram yang sedang menyamar demi mencari menantu yang tulus. Seketika, kontrak sewa restoran Doni diputus. Doni berlutut memohon ampun, sementara Bram menutup gerobaknya dan pulang naik helikopter pribadi.",
+    "timeline": [
+      {
+        "detik": "00:00-00:06",
+        "dialog_narasi": "Tukang bakso kumuh ini sering diusir dari kawasan mal elit.",
+        "visual_aksi": "Bram mengenakan kaos oblong dan sandal jepit kumuh mendorong gerobak baksonya di depan mal mewah.",
+        "teks_layar": "NASIB TUKANG BAKSO KELILING"
+      },
+      {
+        "detik": "00:06-00:18",
+        "dialog_narasi": "Doni, pemilik restoran sombong, merasa risih dan jijik melihat kehadiran Bram.",
+        "visual_aksi": "Doni dengan setelan jas mahal mendatangi Bram dengan wajah angkuh dan menatapnya rendah.",
+        "teks_layar": "PENGUSAHA SOMBONG"
+      },
+      {
+        "detik": "00:18-00:30",
+        "dialog_narasi": "Puncak penghinaan terjadi. Mangkuk bakso ditumpahkan, Bram diusir di depan umum.",
+        "visual_aksi": "Doni dengan sengaja menumpahkan mangkuk bakso Bram ke tanah dan mendorong bahu Bram sambil membentaknya.",
+        "teks_layar": "DITUMPAHKAN & DIHINA!"
+      },
+      {
+        "detik": "00:30-00:45",
+        "dialog_narasi": "Tapi Doni tidak tahu, seluruh gedung pencakar langit ini adalah milik Bram.",
+        "visual_aksi": "Bram menatap tenang, lalu mengeluarkan ponsel pintar mewahnya dan menghubungi seseorang untuk memutus kontrak restoran Doni.",
+        "teks_layar": "PLOT TWIST: DIA PEMILIK MAL!"
+      },
+      {
+        "detik": "00:45-01:00",
+        "dialog_narasi": "Kontrak diputus seketika. Doni berlutut memohon, sementara Bram pulang naik helikopter.",
+        "visual_aksi": "Doni berlutut memegang kaki Bram yang tetap tenang. Cut to: Bram melipat gerobaknya dan berjalan menuju helipad pribadi naik helikopter.",
+        "teks_layar": "JANGAN NILAI ORANG DARI PENAMPILAN"
+      }
+    ]
+  },
+  "visual_prompts": {
+    "character_consistency": "Consistent characters: Bram, an unassuming middle-aged man with short black hair, wearing a worn-out white undershirt and slippers, secretly a wealthy billionaire; Doni, an arrogant businessman in an expensive tailored dark suit with slicked-back hair.",
+    "shots": [
+      {
+        "shot": 1,
+        "timecode": "00:00-00:06",
+        "prompt_en": "Cinematic vertical 9:16 shot. A shabby street food vendor pushing his worn-out metal cart in front of a gleaming luxury modern shopping mall. Gritty realism, dramatic lighting, street level perspective.",
+        "camera_motion": "Slow tracking shot moving backward ahead of the cart",
+        "sound_fx": "Sound of squeaky cart wheels and bustling city traffic"
+      },
+      {
+        "shot": 2,
+        "timecode": "00:06-00:18",
+        "prompt_en": "Vertical 9:16 shot. A smug, arrogant businessman in a sharp expensive suit approaches the street vendor with a disgusted and condescending expression, glaring down at him in front of the mall entrance.",
+        "camera_motion": "Push in slowly on the arrogant businessman's face",
+        "sound_fx": "Harsh footsteps on concrete and ambient city murmurs"
+      },
+      {
+        "shot": 3,
+        "timecode": "00:18-00:30",
+        "prompt_en": "Vertical 9:16 shot. Close up of a bowl of meatballs and broth splashing onto the concrete pavement as it gets knocked over, followed by the arrogant man aggressively shoving the vendor's shoulder.",
+        "camera_motion": "Fast dynamic handheld camera movement capturing the action",
+        "sound_fx": "Sound of ceramic breaking, liquid splashing, and an angry shout"
+      },
+      {
+        "shot": 4,
+        "timecode": "00:30-00:45",
+        "prompt_en": "Vertical 9:16 shot. The humble vendor stands calmly with an unbothered expression, pulling out a sleek luxury gold smartphone from his pocket to make a phone call, with the towering skyscraper in the background.",
+        "camera_motion": "Low angle shot panning up to emphasize power and calm demeanor",
+        "sound_fx": "Phone dialing tone and tense dramatic cinematic music swell"
+      },
+      {
+        "shot": 5,
+        "timecode": "00:45-01:00",
+        "prompt_en": "Vertical 9:16 split or sequence shot. The arrogant businessman desperately kneeling and clutching the vendor's slippers in despair, cut to the vendor walking away confidently towards a modern rooftop helipad.",
+        "camera_motion": "Whip pan transition from the kneeling man to the walking vendor",
+        "sound_fx": "Desperate pleading cries followed by powerful helicopter rotor blades starting up"
+      }
+    ]
+  },
+  "distribusi": {
+    "teks_thumbnail": "MENGULANG NASIB! DARI TUKANG BAKSO JADI ORANG KAYA RAYA?!",
+    "caption_postingan": "Gila sih ini! Niatnya cuma jualan bakso urat keliling, eh malah nemu 'berlian' di dalam dagingnya yang bikin hidupnya berubah 180 derajat dalam semalam! 😱 Siapa nih yang pengen ketiban rezeki nomplok kayak gini juga? Tonton kisah lengkapnya di drama 'Bakso Urat Berlian' sekarang! 🍜💎✨",
+    "hashtags": [
+      "BaksoUratBerlian",
+      "DramaIndonesia",
+      "ShortsDrama",
+      "CeritaViral",
+      "DramaTrending",
+      "FTVIndonesia",
+      "RejekiNomplok",
+      "KisahNyata",
+      "NontonDrama",
+      "fyp"
+    ]
+  }
+}
