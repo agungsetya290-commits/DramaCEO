@@ -1,121 +1,115 @@
 {
-  "tanggal": "2026-12-22",
-  "jam": "14:10 WIB",
+  "tanggal": "2026-12-23",
+  "jam": "00:25 WIB",
   "mode": "AI Live Generation (Gemini)",
   "kategori": "Tukang Bakso Kaki Lima Sultan",
   "ide": {
     "judul": "Bakso Urat Berlian",
     "karakter": {
-      "protagonis": "Bram, seorang tukang bakso keliling berpakaian sederhana, murah senyum, dan tidak pernah marah meskipun sering diusir.",
-      "antagonis": "Doni, pemilik restoran mewah di sebelah mangkal Bram yang arogan dan suka menghina rakyat kecil."
+      "protagonis": "Bram, seorang tukang bakso keliling berpakaian sederhana yang selalu ramah",
+      "antagonis": "Siska, selebgram sombong dan mantan pacar Bram yang gemar merendahkan orang miskin"
     },
-    "situasi_penghinaan": "Doni mengusir gerobak bakso Bram dari depan restorannya dengan kasar, menumpahkan semangkuk bakso, dan menghina Bram sebagai pengemis berkedok pedagang yang membuat malu kawasan elite tersebut di depan para pelanggan kaya.",
-    "plot_twist": "Saat Doni menghadapi kebangkrutan karena utang jatuh tempo dan berniat menjual restorannya, ternyata pembeli misterius yang memborong seluruh asetnya adalah Bram, yang merupakan pemilik asli tanah dan gedung tempat restoran Doni berdiri serta pewaris tunggal grup properti raksasa.",
-    "ending": "Bram membeli restoran Doni dan menjadikannya tempat cucian piring, lalu mempekerjakan Doni sebagai pegawai rendahan di sana agar ia merasakan bagaimana rasanya berada di posisi bawah dan belajar menghargai sesama."
+    "situasi_penghinaan": "Siska dan pacar barunya yang kaya raya sengaja memesan bakso Bram di pinggir jalan, lalu menumpahkannya ke tanah dengan dalih rasanya tidak enak, sambil menghina Bram miskin dan tak tahu malu.",
+    "plot_twist": "Saat Satpol PP datang untuk menertibkan, mereka langsung bersimpuh hormat dan mencium tangan Bram, terungkap bahwa Bram adalah pemilik lahan komersial elit tempat mal tempat Siska berbelanja berdiri.",
+    "ending": "Siska diusir dari pusat perbelanjaan milik Bram dan mengalami kebangkrutan sosial setelah videonya saat menghina tukang bakso viral, sementara Bram tetap berjualan bakso dengan senyuman."
   },
   "naskah": {
-    "hook_awal": "Dihina dan diusir karena jualan bakso di depan restoran mewah, tak disangka tukang bakso ini adalah pemilik aslinya!",
-    "naskah_voiceover_lengkap": "Doni mengusir Bram, tukang bakso keliling, dengan kasar dan menumpahkan dagangannya karena dianggap merusak citra restoran mewahnya. Namun, roda nasib berputar cepat saat restoran Doni terancam bangkrut akibat utang menumpuk. Siapa sangka, pembeli misterius yang memborong seluruh aset restoran itu adalah Bram sendiri—pemilik asli tanah tersebut dan pewaris grup properti raksasa. Tanpa ampun, Bram membeli restoran itu, mengubahnya jadi tempat cucian piring, dan menjadikan Doni pegawai rendahan agar ia belajar menghargai sesama.",
+    "hook_awal": "Mantanku mempermalukan aku saat jualan bakso, tapi dia tidak tahu siapa aku sebenarnya.",
+    "naskah_voiceover_lengkap": "Bram si tukang bakso ramah selalu tersenyum meski hidup sederhana. Suatu hari, Siska mantannya yang sombong dan pacar kaya-nya sengaja memesan baksonya, lalu menumpahkannya ke tanah sambil menghinanya miskin. Tapi takdir berbalik saat petugas Satpol PP datang dan langsung mencium tangan Bram. Terungkap, lahan mal elit tempat Siska berbelanja adalah milik Bram! Siska akhirnya diusir dan bangkrut sosial karena videonya viral, sementara Bram tetap setia berjualan bakso dengan senyuman.",
     "timeline": [
       {
         "detik": "00:00-00:06",
-        "dialog_narasi": "Dihina dan diusir mentah-mentah, tukang bakso ini justru simpan rahasia besar!",
-        "visual_aksi": "Doni dengan arogan mendorong gerobak Bram dan menumpahkan semangkuk bakso ke jalan di depan pelanggan kaya.",
-        "teks_layar": "DIHINA KARENA MISKIN!"
+        "dialog_narasi": "Mantanku mempermalukan aku saat jualan bakso, tapi dia tidak tahu siapa aku sebenarnya.",
+        "visual_aksi": "Bram tersenyum melayani pembeli di gerobak baksonya yang sederhana.",
+        "teks_layar": "Dihinum Mantan Sombong!"
       },
       {
-        "detik": "00:06-00:15",
-        "dialog_narasi": "Bram, si tukang bakso murah senyum, sering jadi korban kesombongan Doni, pemilik restoran mewah.",
-        "visual_aksi": "Bram tersenyum sabar membereskan mangkuk yang tumpah sementara Doni menunjuk-nunjuk wajahnya dengan marah.",
-        "teks_layar": "Tukang Bakso Selalu Sabar"
+        "detik": "00:06-00:20",
+        "dialog_narasi": "Siska dan pacar barunya dengan sengaja menumpahkan bakso Bram ke tanah sambil menghinanya habis-habisan.",
+        "visual_aksi": "Siska sengaja menepis mangkuk bakso hingga tumpah, lalu tertawa meremehkan bersama pacarnya.",
+        "teks_layar": "Bakso Ditumpah & Dihina Miskin"
       },
       {
-        "detik": "00:15-00:25",
-        "dialog_narasi": "Hingga suatu hari, roda berputar. Doni terpuruk karena kebangkrutan dan utang yang menumpuk.",
-        "visual_aksi": "Doni terlihat stres memegang kepala di dalam restorannya yang sepi sambil menatap tumpukan surat tagihan utang.",
-        "teks_layar": "Restoran Mewah Terancam Bangkrut!"
+        "detik": "00:20-00:38",
+        "dialog_narasi": "Saat Satpol PP datang untuk menertibkan, mereka malah bersimpuh hormat dan mencium tangan Bram!",
+        "visual_aksi": "Petugas Satpol PP datang, namun langsung hormat dan mencium tangan Bram dengan takzim. Siska syok.",
+        "teks_layar": "Plot Twist: Pemilik Lahan Elit!"
       },
       {
-        "detik": "00:25-00:38",
-        "dialog_narasi": "Saat berniat menjual restorannya, Doni terkejut melihat siapa pembeli misterius yang datang.",
-        "visual_aksi": "Bram datang bukan pakai baju keliling, tapi mengenakan jas rapi didampingi notaris membawa koper dokumen.",
-        "teks_layar": "Plot Twist Mengejutkan!"
-      },
-      {
-        "detik": "00:38-00:48",
-        "dialog_narasi": "Bram ternyata adalah pemilik asli tanah gedung ini dan pewaris tunggal grup properti raksasa!",
-        "visual_aksi": "Notaris menyerahkan sertifikat kepemilikan kepada Bram, sementara Doni terduduk lemas tak percaya melihat kenyataan.",
-        "teks_layar": "Pemilik Asli Seluruh Kawasan!"
-      },
-      {
-        "detik": "00:48-00:01",
-        "dialog_narasi": "Bram membeli restoran itu, menjadikannya tempat cucian piring, dan mempekerjakan Doni di sana agar ia belajar menghargai sesama.",
-        "visual_aksi": "Doni yang memakai seragam pelayan rendahan tampak lesu mencuci piring, sementara Bram tersenyum tipis berlalu.",
+        "detik": "00:38-00:52",
+        "dialog_narasi": "Siska diusir dari mal milik Bram dan mengalami kebangkrutan sosial setelah videonya viral.",
+        "visual_aksi": "Siska diusir satpam dari pusat perbelanjaan mewah dan panik melihat ponselnya.",
         "teks_layar": "Karma Dibayar Kontan!"
+      },
+      {
+        "detik": "00:52-01:00",
+        "dialog_narasi": "Sementara Bram tetap bahagia melayani pelanggan dengan senyuman tulusnya di gerobak bakso.",
+        "visual_aksi": "Bram kembali meracik mangkuk bakso dan tersenyum ramah ke arah kamera.",
+        "teks_layar": "Bakso Urat Berlian"
       }
     ]
   },
   "visual_prompts": {
-    "character_consistency": "Consistent characters: Bram, an unassuming middle-aged friendly meatball vendor wearing a simple shirt who is actually a wealthy heir; Doni, an arrogant, wealthy restaurant owner in fine clothes who later faces bankruptcy.",
+    "character_consistency": "Consistent characters: Bram, an humble-looking young Indonesian man with a kind face, wearing a simple apron over a t-shirt. Siska, an arrogant Indonesian woman wearing trendy, flashy clothes.",
     "shots": [
       {
         "shot": 1,
         "timecode": "00:00-00:06",
-        "prompt_en": "Vertical 9:16 cinematic shot, an arrogant rich restaurant owner aggressively pushing a poor street vendor's meatball cart, spilling a bowl of meatballs onto the street in front of shocked rich customers, dramatic lighting, intense emotions, photorealistic, 4k.",
-        "camera_motion": "Dynamic push-in on the spilled bowl and the conflict.",
-        "sound_fx": "Sound of ceramic breaking and angry shouting."
+        "prompt_en": "Vertical 9:16 video, cinematic lighting. A humble Indonesian young man named Bram wearing a simple apron smiling warmly while serving customers at his modest street food meatball cart. Realistic, dramatic soap opera style, 4k.",
+        "camera_motion": "Slow push-in on Bram's face",
+        "sound_fx": "Ambient street market sounds, cheerful cart bell"
       },
       {
         "shot": 2,
-        "timecode": "00:06-00:15",
-        "prompt_en": "Vertical 9:16 cinematic shot, the friendly meatball vendor smiling patiently while cleaning up the spilled food on the ground, while the arrogant restaurant owner aggressively points his finger at the vendor's face with a furious expression, emotional contrast, photorealistic.",
-        "camera_motion": "Slow pan from the vendor's calm face to the angry owner.",
-        "sound_fx": "Sigh of patience and background city murmur."
+        "timecode": "00:06-00:13",
+        "prompt_en": "Vertical 9:16 video. An arrogant stylish woman and her rich boyfriend maliciously knocking a bowl of hot meatballs to the ground, splashing broth and food on the pavement, laughing mockingly at the street vendor.",
+        "camera_motion": "Handheld dynamic panning following the falling bowl",
+        "sound_fx": "Sound of ceramic breaking, liquid splashing, mocking laughter"
       },
       {
         "shot": 3,
-        "timecode": "00:15-00:25",
-        "prompt_en": "Vertical 9:16 cinematic shot, the arrogant restaurant owner looking stressed, holding his head with both hands inside his empty, dark luxury restaurant, staring despairingly at a huge stack of unpaid bills and debt notices on the table, gloomy atmosphere, photorealistic.",
-        "camera_motion": "Slow zoom out to emphasize his loneliness and despair.",
-        "sound_fx": "Ticking clock and rustling paper."
+        "timecode": "00:13-00:20",
+        "prompt_en": "Vertical 9:16 video. Close up of the arrogant woman pointing her finger angrily and insulting the humble street vendor, with a smug expression on her wealthy boyfriend's face.",
+        "camera_motion": "Low angle shot looking up at the arrogant couple",
+        "sound_fx": "Harsh yelling, background street murmurs"
       },
       {
         "shot": 4,
-        "timecode": "00:25-00:38",
-        "prompt_en": "Vertical 9:16 cinematic shot, the formerly poor meatball vendor walking into the luxury restaurant wearing an expensive tailored suit, accompanied by a notary carrying a briefcase full of legal documents, the bankrupt owner looking extremely shocked, dramatic plot twist reveal, photorealistic.",
-        "camera_motion": "Tracking shot following Bram entering the room with confidence.",
-        "sound_fx": "Footsteps echoing and suspenseful cinematic chord."
+        "timecode": "00:20-00:38",
+        "prompt_en": "Vertical 9:16 video. Public order officers (Satpol PP) in uniform suddenly arrive, but instead of arresting the vendor, they immediately bow deeply and respectfully kiss the hand of the humble meatball vendor. The arrogant woman looks completely shocked and terrified in the background.",
+        "camera_motion": "Rapid zoom into the woman's shocked face",
+        "sound_fx": "Dramatic soap opera sound effect, gasps"
       },
       {
         "shot": 5,
-        "timecode": "00:38-00:48",
-        "prompt_en": "Vertical 9:16 cinematic shot, a professional notary handing over a gold-stamped property deed to the well-dressed former meatball vendor, while the bankrupt restaurant owner sits slumped on a chair in total disbelief and shock, dramatic lighting, photorealistic.",
-        "camera_motion": "Close-up on the handover of the document, then tilt up to Doni's shocked face.",
-        "sound_fx": "Sound of paper rustling and dramatic deep bass drop."
+        "timecode": "00:38-00:52",
+        "prompt_en": "Vertical 9:16 video. The arrogant woman being forcefully escorted out of a luxury upscale shopping mall by security guards, looking panicked and staring at her glowing smartphone showing viral social media notifications.",
+        "camera_motion": "Tracking shot backing up as she is pushed away",
+        "sound_fx": "Mall ambient noise, phone notification chimes, distressed shouting"
       },
       {
         "shot": 6,
-        "timecode": "00:48-00:01",
-        "prompt_en": "Vertical 9:16 cinematic shot, the arrogant former owner now wearing a low-level dishwasher uniform, looking exhausted while washing plates in a commercial sink, as the wealthy former vendor walks past him with a subtle, calm smile, karma theme, photorealistic.",
-        "camera_motion": "Dolly shot moving past Doni to focus on Bram walking away victoriously.",
-        "sound_fx": "Sound of splashing water and ceramic clinking."
+        "timecode": "00:52-01:00",
+        "prompt_en": "Vertical 9:16 video, warm golden hour lighting. The humble meatball vendor Bram smiling happily and sincerely while preparing a fresh bowl of meatballs at his cart, looking directly into the camera with a peaceful expression.",
+        "camera_motion": "Smooth slow zoom out revealing the busy cart",
+        "sound_fx": "Gentle uplifting background music, pleasant street sounds"
       }
     ]
   },
   "distribusi": {
-    "teks_thumbnail": "BAKSO BERURIAT BERLIAN?! JUALANNYA MALAH DIUSIR WRENGGING!",
-    "caption_postingan": "Niatnya mau jualan tenang, eh malah dituduh pencuri gara-gara nemu bakso isi berlian! 😱 Siapa nih yang udah nonton episode terbarunya Bakso Urat Berlian? Emang boleh se-hoki ini?! 😭 Jangan lupa tonton kelanjutannya cuma di sini ya guys! 👇✨ #DramaIndonesia #BaksoUratBerlian",
+    "teks_thumbnail": "BAKSO BERURIAT BERLIAN?! JUALANNYA MALAH DITANGKAP POLISI!",
+    "caption_postingan": "Niatnya mau melariskan dagangan bakso urat biar cepat kaya, eh malah berujung malapetaka! 😱 Siapa sangka butiran 'berlian' di dalam bakso ini bikin warga gempar sekaligus ketakutan! Penasaran kelanjutannya? Tonton drama 'Bakso Urat Berlian' sekarang juga! 🍜✨ #DramaIndonesia #BaksoUratBerlian #Shorts",
     "hashtags": [
-      "#BaksoUratBerlian",
-      "#DramaIndonesia",
-      "#DramaViral",
-      "#ShortsDrama",
-      "#FypTikTok",
-      "#RekomendasiDrama",
-      "#CeritaRakyat",
-      "#DramaTragis",
-      "#PlotTwist",
-      "#NontonDrama"
+      "BaksoUratBerlian",
+      "DramaIndonesia",
+      "Shorts",
+      "DramaViral",
+      "FypTikTok",
+      "CeritaPendek",
+      "TrendingTopic",
+      "DramaLokal",
+      "NontonDrama",
+      "BioskopMini"
     ]
   }
 }
