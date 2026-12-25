@@ -1,0 +1,108 @@
+{
+  "tanggal": "2026-12-26",
+  "jam": "00:05 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "Tukang Bakso Kaki Lima Sultan",
+  "ide": {
+    "judul": "Kuah Bakso Sang Triliuner",
+    "karakter": {
+      "protagonis": "Pak Bowo, tukang bakso gerobak kaki lima yang berpakaian lusuh dan tampak sederhana, namun selalu tersenyum sabar.",
+      "antagonis": "Rendy, calon menantu arogan yang baru saja diangkat menjadi manajer regional di sebuah perusahaan multinasional."
+    },
+    "situasi_penghinaan": "Mobil sport Rendy mogok tepat di depan lapak gerobak Pak Bowo. Saat ditawari semangkuk bakso hangat gratis selagi menunggu montir, Rendy justru merasa terhina. Ia memaki Pak Bowo 'sampah masyarakat penjual kuah micin', menendang bangku plastik lapak hingga patah, lalu sengaja menumpahkan mangkuk bakso panas ke tanah sambil melempar selembar uang seratus ribu ke wajah Pak Bowo sebagai ganti rugi yang merendahkan.",
+    "plot_twist": "Iring-iringan mobil mewah Maybach tiba-tiba berhenti di depan lapak. Direktur Utama dari konglomerasi Danendra Group turun tergesa-gesa, lalu langsung membungkuk hormat sedalam 90 derajat memanggil Pak Bowo sebagai 'Komisaris Utama dan Pemilik Tunggal Danendra Group'. Ternyata, Pak Bowo sedang turun ke jalan untuk riset resep autentik demi program amal jutaan UMKM, dan Rendy hanyalah karyawan baru di anak perusahaan miliknya.",
+    "ending": "Pak Bowo dengan dingin menelepon dewan direksi untuk mencabut jabatan Rendy, memutus kontrak kerjanya tanpa pesangon, dan memasukkannya ke daftar hitam seluruh industri bisnis nasional. Rendy bersujud histeris di atas tanah yang kotor memohon ampun, sementara Pak Bowo masuk ke mobil mewahnya meninggalkan Rendy yang jatuh miskin dalam hitungan detik."
+  },
+  "naskah": {
+    "hook_awal": "Menghina penjual bakso keliling, pemuda sombong ini tak tahu sedang menantang pemilik kerajaan bisnis triliunan rupiah!",
+    "naskah_voiceover_lengkap": "Pak Bowo, tukang bakso sederhana yang selalu tersabar, harus menerima penghinaan keji dari Rendy, calon menantunya yang arogan. Mobil sport Rendy mogok di depan lapak, dan saat ditawari bakso hangat gratis, Rendy malah menendang bangku, menumpahkan makanan, dan melempar uang ke wajah Pak Bowo sambil memanggilnya sampah masyarakat. Tapi, dunia Rendy mendadak runtuh saat iring-iringan Maybach berhenti. Direktur Utama Danendra Group turun dan membungkuk 90 derajat, memanggil Pak Bowo sebagai Komisaris Utama dan Pemilik Tunggal! Ternyata, Pak Bowo sedang riset untuk program amal UMKM. Dengan satu panggilan dingin, Pak Bowo memecat Rendy tanpa pesangon dan memasukkannya ke daftar hitam industri. Rendy bersujud histeris, jatuh miskin dalam hitungan detik.",
+    "timeline": [
+      {
+        "detik": "00:00-00:06",
+        "dialog_narasi": "Menghina penjual bakso keliling, pemuda sombong ini tak tahu siapa yang dia hadapi!",
+        "visual_aksi": "Pak Bowo tersenyum ramah di balik gerobak baksonya yang sederhana, berbanding terbalik dengan Rendy yang berdiri dengan ekspresi wajah angkuh.",
+        "teks_layAR": "HATI-HATI JIKA MERENDAHKAN ORANG!"
+      },
+      {
+        "detik": "00:06-00:18",
+        "dialog_narasi": "Mobil sport Rendy mogok tepat di depan lapak Pak Bowo. Ditawari bakso hangat gratis, Rendy justru merasa jijik dan terhina.",
+        "visual_aksi": "Rendy mengibaskan tangan menolak mangkuk bakso, wajahnya merah padam karena kesal mobilnya mogok di dekat gerobak pinggir jalan.",
+        "teks_layar": "MOBIL SPORT MOGOK"
+      },
+      {
+        "detik": "00:18-00:30",
+        "dialog_narasi": "Ia memaki Pak Bowo sebagai sampah masyarakat, menendang bangku, dan dengan sengaja menumpahkan kuah panas ke tanah.",
+        "visual_aksi": "Rendy menendang bangku plastik hingga patah, menumpahkan mangkuk bakso ke jalan, lalu melempar uang seratus ribu tepat ke wajah Pak Bowo.",
+        "teks_layar": "PENGHINAAN KEJI!"
+      },
+      {
+        "detik": "00:30-00:45",
+        "dialog_narasi": "Tapi dunia Rendy seketika runtuh saat iring-iringan Maybach berhenti. Bos besar Danendra Group turun dan langsung membungkuk hormat 90 derajat!",
+        "visual_aksi": "Pintu mobil mewah terbuka, seorang pria berdasi keluar tergesa-gesa, lalu membungkuk sangat dalam di hadapan Pak Bowo sambil memanggilnya Komisaris Utama.",
+        "teks_layar": "PLOT TWIST: PEMILIK TRILIUNAN RUPIAH!"
+      },
+      {
+        "detik": "00:45-00:60",
+        "dialog_narasi": "Dengan satu panggilan dingin, Pak Bowo mencabut jabatan Rendy dan memasukkannya ke daftar hitam nasional. Rendy bersujud histeris, jatuh miskin seketika!",
+        "visual_aksi": "Pak Bowo menelpon dengan tenang, sementara Rendy berlutut dan bersujud menangis histeris di tanah kotor memohon ampun sebelum Pak Bowo masuk ke mobil mewahnya.",
+        "teks_layar": "KARMA INSTAN DALAM HITUNGAN DETIK!"
+      }
+    ]
+  },
+  "visual_prompts": {
+    "character_consistency": "Pak Bowo: An elderly man with a warm, humble smile, wearing a simple vendor shirt. Rendy: An arrogant young man in a sleek modern suit with a haughty expression. Danendra: A formal executive in a sharp business suit.",
+    "shots": [
+      {
+        "shot": 1,
+        "timecode": "00:00-00:06",
+        "prompt_en": "Vertical 9:16 cinematic shot, Pak Bowo smiling warmly behind his humble meatball cart, contrasting sharply with Rendy standing nearby with an arrogant, snobbish expression, dramatic lighting, highly detailed, 4k.",
+        "camera_motion": "Slow zoom in on Rendy's arrogant face, then pan down to Pak Bowo.",
+        "sound_fx": "Suspenseful cinematic intro music with street ambient sounds."
+      },
+      {
+        "shot": 2,
+        "timecode": "00:06-00:18",
+        "prompt_en": "Vertical 9:16 cinematic shot, a luxury sports car broken down on the roadside, Rendy waving his hand in disgust, rejecting a bowl of hot meatballs offered by Pak Bowo, face turning red with anger, cinematic lighting.",
+        "camera_motion": "Handheld camera tracking Rendy's frustrated gesture, close up on the rejected bowl.",
+        "sound_fx": "Engine struggling to start, then a frustrated sigh and angry mutter."
+      },
+      {
+        "shot": 3,
+        "timecode": "00:18-00:30",
+        "prompt_en": "Vertical 9:16 cinematic shot, an angry Rendy kicking a plastic stool until it breaks, spilling a bowl of hot meatballs onto the dirt road, and angrily throwing a hundred-thousand rupiah banknote at Pak Bowo's face, dramatic tension.",
+        "camera_motion": "Fast pan following the kicked stool, quick zoom on the spilled soup and money flying.",
+        "sound_fx": "Loud crash of plastic breaking, liquid splashing, and an angry shout."
+      },
+      {
+        "shot": 4,
+        "timecode": "00:30-00:45",
+        "prompt_en": "Vertical 9:16 cinematic shot, a luxury black Maybach car arriving and stopping abruptly, a wealthy businessman stepping out in a sharp suit, immediately bowing deeply at a 90-degree angle respectfully toward Pak Bowo, shocking atmosphere.",
+        "camera_motion": "Dynamic low-angle shot tracking the luxury car door opening and the deep bow.",
+        "sound_fx": "Tires screeching to a halt, dramatic orchestral swell for a plot twist."
+      },
+      {
+        "shot": 5,
+        "timecode": "00:45-00:60",
+        "prompt_en": "Vertical 9:16 cinematic shot, Pak Bowo making a cold phone call while Rendy drops to his knees, hysterically crying and begging for mercy on the dirty street, before Pak Bowo calmly walks away toward a waiting luxury car, cinematic resolution.",
+        "camera_motion": "Crane shot pulling up high as Rendy collapses on the ground in despair.",
+        "sound_fx": "Phone dialing tone, hysterical crying, and a deep bass drop concluding the scene."
+      }
+    ]
+  },
+  "distribusi": {
+    "teks_thumbnail": "MENGAKU GELANDANGAN! Ternyata Pewaris Tunggal Empire Bakso!",
+    "caption_postingan": "Dihina dan diusir pas mau beli bakso, gak tau aja mereka kalau abang ini pemilik resep rahasia triliunan rupiah! 😭🔥 Skakmat banget muka mbak-mbak kasirnya! Nonton selengkapnya di drama 'Kuah Bakso Sang Triliuner'. #DramaIndonesia #fyp",
+    "hashtags": [
+      "#KuahBaksoSangTriliuner",
+      "#DrakorLokal",
+      "#DramaTrending",
+      "#ShortMovieIndonesia",
+      "#fyp",
+      "#FypTikTok",
+      "#RekomendasiDrama",
+      "#BosBesar",
+      "#KarmaInstant",
+      "#ViralVideo"
+    ]
+  }
+}
