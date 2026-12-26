@@ -1,0 +1,108 @@
+{
+  "tanggal": "2026-12-26",
+  "jam": "13:52 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "POV Warteg / Angkringan",
+  "ide": {
+    "judul": "Sultan Angkringan",
+    "karakter": {
+      "protagonis": "Jono, penjaga angkringan sederhana yang memakai kaus oblong robek",
+      "antagonis": "Bara, pelanggan arogan yang menyewa mobil sport dan pamer kekayaan"
+    },
+    "situasi_penghinaan": "Bara menghina Jono miskin dan bau bakaran arang saat menolak membayar sebungkus nasi kucing, lalu mengusirnya karena menganggap tanah tempat angkringan itu berdiri adalah miliknya.",
+    "plot_twist": "Ternyata tanah dan seluruh gedung mal mewah di seberang jalan adalah milik Jono, sedangkan Bara adalah penyewa ruko yang sedang terancam bangkrut.",
+    "ending": "Jono menelepon manajer mal untuk mengusir Bara hari itu juga dan menyita mobil sport Bara sebagai jaminan utang nasi kucing."
+  },
+  "naskah": {
+    "hook_awal": "Dihina miskin dan diusir dari tanah sendiri, pria berkaus robek ini beri pelajaran telak pada si sombong!",
+    "naskah_voiceover_lengkap": "Kenalin, ini Jono. Penjaga angkringan sederhana yang sering dipandang sebelah mata. Suatu malam, Bara si pelanggan arogan datang dengan mobil sport-nya, lalu menghina Jono habis-habisan karena tak mau bayar sebungkus nasi kucing. Bara bahkan mengusir Jono dengan dalih tanah angkringan itu miliknya. Tapi Bara lupa, roda itu berputar. Jono bukan cuma pemilik tanah angkringan ini, tapi juga pemilik seluruh gedung mal mewah di seberang jalan! Sementara Bara? Cuma penyewa ruko yang nyaris bangkrut. Sekali telepon dari Jono, satpam mal langsung mengusir Bara dan menyita mobil sport-nya sebagai jaminan utang nasi kucing. Makanya, jangan pernah nilai buku dari sampulnya!",
+    "timeline": [
+      {
+        "detik": "00:00-00:06",
+        "dialog_narasi": "Kenalin, ini Jono. Penjaga angkringan sederhana yang sering dipandang sebelah mata.",
+        "visual_aksi": "Jono memakai kaus oblong robek sedang kipas-kipas arang di angkringan pinggir jalan.",
+        "teks_layar": "SULTAN ANGKRINGAN"
+      },
+      {
+        "detik": "00:06-00:18",
+        "dialog_narasi": "Suatu malam, Bara si pelanggan arogan datang dengan mobil sport-nya, lalu menghina Jono habis-habisan karena tak mau bayar sebungkus nasi kucing.",
+        "visual_aksi": "Bara turun dari mobil sport mewah, menunjuk-nunjuk wajah Jono dengan angkuh dan melempar uang receh.",
+        "teks_layar": "Pelanggan Arogan"
+      },
+      {
+        "detik": "00:18-00:30",
+        "dialog_narasi": "Bara bahkan mengusir Jono dengan dalih tanah angkringan itu miliknya.",
+        "visual_aksi": "Bara mendorong bahu Jono dan berteriak, 'Tanah ini milik gua! Pergi kamu dari sini, tukang arang bau!'",
+        "teks_layar": "Tanah Ini Milik Saya!"
+      },
+      {
+        "detik": "00:30-00:45",
+        "dialog_narasi": "Tapi Bara lupa, roda itu berputar. Jono bukan cuma pemilik tanah angkringan ini, tapi juga pemilik seluruh gedung mal mewah di seberang jalan! Sementara Bara? Cuma penyewa ruko yang nyaris bangkrut.",
+        "visual_aksi": "Jono tersenyum tenang, mengambil ponsel dari kantong celananya, lalu menunjuk ke arah mal megah di seberang jalan.",
+        "teks_layar": "Plot Twist: Pemilik Mal"
+      },
+      {
+        "detik": "00:45-01:00",
+        "dialog_narasi": "Sekali telepon dari Jono, satpam mal langsung mengusir Bara dan menyita mobil sport-nya sebagai jaminan utang nasi kucing. Makanya, jangan pernah nilai buku dari sampulnya!",
+        "visual_aksi": "Satpam mal menyeret Bara keluar area, kunci mobil sport diserahkan ke Jono yang kembali duduk santai menyeruput teh hangat.",
+        "teks_layar": "Karma Dibayar Kontan"
+      }
+    ]
+  },
+  "visual_prompts": {
+    "character_consistency": "Consistent characters: Jono, a humble middle-aged Indonesian man with short messy hair, wearing a worn-out t-shirt and simple apron. Bara, an arrogant young man in his late 20s, with slicked-back hair, wearing a luxury designer jacket.",
+    "shots": [
+      {
+        "shot": 1,
+        "timecode": "00:00-00:06",
+        "prompt_en": "Vertical 9:16 cinematic shot, an Indonesian man named Jono wearing a torn t-shirt, calmly fanning charcoal stove at a simple roadside angkringan stall at night, warm moody lighting, dramatic smoke, highly detailed, photorealistic.",
+        "camera_motion": "Slow zoom in on Jono's face",
+        "sound_fx": "Sound of crackling charcoal and bustling city street ambience"
+      },
+      {
+        "shot": 2,
+        "timecode": "00:06-00:18",
+        "prompt_en": "Vertical 9:16 cinematic shot, an arrogant man in a designer jacket steps out of a luxury sports car, angrily pointing his finger at Jono in the roadside food stall, arrogant expression, night setting, neon lights reflection.",
+        "camera_motion": "Dynamic tracking shot moving from the car to the confrontation",
+        "sound_fx": "Sound of sports car door slamming and aggressive shouting"
+      },
+      {
+        "shot": 3,
+        "timecode": "00:18-00:30",
+        "prompt_en": "Vertical 9:16 cinematic shot, the arrogant man aggressively pushing Jono's shoulder at the angkringan stall, shouting with an angry face, while Jono remains calm and unfazed, night street lighting.",
+        "camera_motion": "Handheld camera movement to create tension and drama",
+        "sound_fx": "Sound of a harsh shove and angry yelling"
+      },
+      {
+        "shot": 4,
+        "timecode": "00:30-00:45",
+        "prompt_en": "Vertical 9:16 cinematic shot, Jono smiling calmly while holding a smartphone, pointing towards a massive, glowing luxury shopping mall across the street, dramatic contrast between the humble food cart and the mega-mall.",
+        "camera_motion": "Pan up from Jono to the towering luxury mall in the background",
+        "sound_fx": "Subtle suspenseful dramatic musical swell"
+      },
+      {
+        "shot": 5,
+        "timecode": "00:45-01:00",
+        "prompt_en": "Vertical 9:16 cinematic shot, mall security guards escorting the arrogant man away, while luxury sports car keys are handed over to Jono who is relaxing and sipping hot tea at his cart, satisfying ending.",
+        "camera_motion": "Wide angle tracking shot following the guards dragging the man away, then panning back to Jono",
+        "sound_fx": "Sound of protesting shouts fading away and a calm sipping sound"
+      }
+    ]
+  },
+  "distribusi": {
+    "teks_thumbnail": "MANTANNYA NYESEL! Dari Jualan Angkringan, Ternyata Dia Pemilik Aslinya?!",
+    "caption_postingan": "Dihina pas susah, giliran udah jadi bos besar malah caper! 😱 Emang boleh segaris keras itu hukum tabur tuai? Tonton perjuangan Sultan Angkringan yang bikin ketar-ketir! ☕🔥 #DramaIndonesia #SultanAngkringan",
+    "hashtags": [
+      "#SultanAngkringan",
+      "#DramaTrending",
+      "#ShortsDrama",
+      "#FilmPendek",
+      "#KisahNyata",
+      "#DramaViral",
+      "#PembalasanManis",
+      "#fyp",
+      "#RekomendasiDrama",
+      "#TrendingTikTok"
+    ]
+  }
+}
