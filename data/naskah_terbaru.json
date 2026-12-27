@@ -1,109 +1,108 @@
 {
-  "tanggal": "2026-12-26",
-  "jam": "23:03 WIB",
+  "tanggal": "2026-12-27",
+  "jam": "13:44 WIB",
   "mode": "AI Live Generation (Gemini)",
-  "kategori": "POV Warteg / Angkringan",
+  "kategori": "Tukang Bakso Kaki Lima Sultan",
   "ide": {
-    "judul": "Sultan Angkringan",
+    "judul": "Bakso Urat Berlian",
     "karakter": {
-      "protagonis": "Joko (Penjaga angkringan berkaos oblong kumal, aslinya investor misterius)",
-      "antagonis": "Bara (Pelanggan sombong, influencer pamer kekayaan)"
+      "protagonis": "Bram, seorang tukang bakso keliling berpakaian sederhana, berwajah sabar, dan selalu tersenyum meski sering diusir.",
+      "antagonis": "Doni, pemilik franchise kafe mewah yang sombong, suka merendahkan pedagang kaki lima, dan mantan teman sekolah Bram."
     },
-    "situasi_penghinaan": "Bara datang dengan mobil sport, memesan banyak makanan mewah ala angkringan, lalu menghina Joko habis-habisan karena menganggapnya pengemis ruko kumuh saat Joko meminta bayaran tunai karena mesin EDC mati.",
-    "plot_twist": "Saat Bara menelepon satpam untuk mengusir Joko, manajer bank dan pemilik gedung datang bersimpuh mencium tangan Joko sambil melaporkan bahwa ruko dan seluruh isi mall tempat Bara mangkal baru saja dibeli oleh Joko.",
-    "ending": "Joko mengusir Bara dari angkringannya secara permanen dan menjadikan angkringan tersebut sebagai pusat kuliner gratis untuk kaum dhuafa."
+    "situasi_penghinaan": "Doni sengaja menumpahkan mangkuk bakso Bram di depan umum, lalu melemparkan segepok uang untuk mengganti rugi sambil menghina bahwa bakso pinggir jalan adalah makanan pembawa penyakit dan Bram selamanya akan menjadi gelandangan.",
+    "plot_twist": "Saat satpol PP datang untuk menertibkan, mereka justru bersikap sangat hormat dan memanggil Bram 'Bapak Komisaris Utama'. Ternyata, tanah tempat kafe mewah Doni berdiri adalah milik Bram, dan Doni sedang terlilit hutang macet yang jatuh tempo hari itu juga di mana Bram adalah pemegang saham mayoritas bank tersebut.",
+    "ending": "Doni berlutut memohon ampun agar kafenya tidak disita. Bram menerimanya dengan senyum, tidak membalas dengan kemarahan, melainkan memberikan pelajaran tentang kerendahan hati sebelum pergi melanjutkan mendorong gerobak baksonya."
   },
   "naskah": {
-    "hook_awal": "Pria berkaos oblong ini dihina habis-habisan, tapi siapa sangka dia adalah pemilik mal tempat mereka berada!",
-    "naskah_voiceover_lengkap": "Dikira cuma penjaga angkringan melarat, influencer sombong ini tidak tahu kalau dia sedang berurusan dengan pemilik aslinya. Saat mesin EDC mati, Bara menghina Joko habis-habisan dan mengusirnya. Tapi karma langsung datang saat manajer bank dan bos besar datang mencium tangan Joko. Ternyata, seluruh mal ini sudah dibeli Joko hari ini! Seketika Bara diusir, dan angkringan kumuh ini diubah jadi pusat makan gratis untuk kaum dhuafa.",
+    "hook_awal": "Hina tukang bakso keliling, bos kafe mewah ini langsung sujud minta ampun saat tahu identitas asli Bram!",
+    "naskah_voiceover_lengkap": "Bagi Doni, bakso pinggir jalan adalah makanan sampah pembawa penyakit. Ia dengan sengaja menumpahkan mangkuk Bram dan melemparkan uang, merendahkannya sebagai gelandangan abadi. Tapi tawa Doni langsung sirna saat Satpol PP datang bukan untuk menggusur, malah hormat dan memanggil Bram 'Komisaris Utama'. Ya, tanah kafe mewah itu milik Bram, dan ia adalah pemegang saham mayoritas bank tempat Doni terlilit hutang jatuh tempo hari ini. Tanpa amarah, Bram mengajarkan arti kerendahan hati sebelum kembali mendorong gerobaknya.",
     "timeline": [
       {
         "detik": "00:00-00:06",
-        "dialog_narasi": "Pria berkaos oblong ini dihina habis-habisan, tapi siapa sangka dia adalah pemilik mal tempat mereka berada!",
-        "visual_aksi": "Bara turun dari mobil sport mewah, lalu duduk di angkringan Joko dengan gaya songong.",
-        "teks_layar": "SULTAN ANGKRINGAN"
+        "dialog_narasi": "Bagi Doni, bakso pinggir jalan adalah makanan sampah pembawa penyakit.",
+        "visual_aksi": "Doni, pemilik kafe mewah, menatap jijik pada Bram yang tersenyum ramah di samping gerobaknya.",
+        "teks_layar": "MAKANAN PEMBAWA PENYAKIT?"
       },
       {
-        "detik": "00:06-00:20",
-        "dialog_narasi": "Saat mesin EDC mati, Bara menghina Joko habis-habisan karena menganggapnya pengemis ruko kumuh.",
-        "visual_aksi": "Bara melempar uang receh ke meja, menunjuk-nunjuk wajah Joko yang tersenyum tenang.",
-        "teks_layar": "Pamer Kekayaan Berujung Petaka"
+        "detik": "00:06-00:15",
+        "dialog_narasi": "Ia dengan sengaja menumpahkan mangkuk Bram dan melemparkan uang, merendahkannya sebagai gelandangan abadi.",
+        "visual_aksi": "Doni dengan sengaja menyenggol mangkuk bakso Bram hingga pecah, lalu melempar segepok uang ke tanah dengan wajah angkuh.",
+        "teks_layar": "GANTI RUGI BUAT ORANG MISKIN!"
       },
       {
-        "detik": "00:20-00:40",
-        "dialog_narasi": "Saat Bara mau menelepon satpam untuk mengusir Joko, manajer bank dan pemilik gedung datang bersimpuh mencium tangan Joko.",
-        "visual_aksi": "Manajer bank berlari panik, langsung bersimpuh mencium tangan Joko dan menyerahkan sertifikat mal.",
-        "teks_layar": "Plot Twist: Pemilik Asli Mal!"
+        "detik": "00:15-00:30",
+        "dialog_narasi": "Tapi tawa Doni langsung sirna saat Satpol PP datang bukan untuk menggusur, malah hormat dan memanggil Bram 'Komisaris Utama'.",
+        "visual_aksi": "Petugas Satpol PP datang, namun alih-alih mengusir Bram, mereka berdiri tegak, memberi hormat, dan memanggilnya 'Bapak Komisaris Utama'. Doni terkejut.",
+        "teks_layar": "KOMISARIS UTAMA?!"
       },
       {
-        "detik": "00:40-00:60",
-        "dialog_narasi": "Seketika Bara diusir, dan angkringan ini langsung dijadikan pusat kuliner gratis untuk kaum dhuafa.",
-        "visual_aksi": "Bara diseret satpam keluar mal dengan malu. Joko membagikan makanan gratis ke banyak orang.",
-        "teks_layar": "Jangan Nilai Orang dari Penampilannya"
+        "detik": "00:30-00:45",
+        "dialog_narasi": "Ya, tanah kafe mewah itu milik Bram, dan ia adalah pemegang saham mayoritas bank tempat Doni terlilit hutang jatuh tempo hari ini.",
+        "visual_aksi": "Asisten Bram menyerahkan dokumen kepemilikan tanah dan surat tagihan hutang macet Doni yang jatuh tempo hari ini kepada Bram.",
+        "teks_layar": "TANAH INI MILIK BRAM"
+      },
+      {
+        "detik": "00:45-01:00",
+        "dialog_narasi": "Tanpa amarah, Bram mengajarkan arti kerendahan hati sebelum kembali mendorong gerobaknya.",
+        "visual_aksi": "Doni berlutut memohon ampun. Bram tersenyum sabar, menepuk pundak Doni pelan, lalu berbalik dan kembali mendorong gerobak baksonya.",
+        "teks_layar": "KERENDAHAN HATI SEGALANYA"
       }
     ]
   },
   "visual_prompts": {
-    "character_consistency": "A handsome Indonesian man named Bara in his late 20s, wearing a casual t-shirt, arrogant expression, sleek hairstyle. An older humble Indonesian man named Joko in his 50s, wearing simple clothes, calm and wise expression. Consistent modern mall and traditional street-food 'angkringan' setting.",
+    "character_consistency": "Consistent characters: Doni, a wealthy arrogant cafe owner in a sharp modern suit with slicked-back hair; Bram, an elderly humble street food vendor in a simple worn shirt who is actually a billionaire; Satpol PP officers in standard Indonesian public order uniforms.",
     "shots": [
       {
         "shot": 1,
-        "timecode": "00:00-00:03",
-        "prompt_en": "Vertical 9:16 video, cinematic lighting. An arrogant young Indonesian man named Bara gets out of a luxurious sports car, wearing a casual t-shirt, looking snobby and wealthy, cinematic shot, hyper-realistic, 4k.",
-        "camera_motion": "Slow pan down from the luxury car to Bara stepping out confidently.",
-        "sound_fx": "Sound of a luxury sports car engine revving and door closing."
+        "timecode": "00:00-00:06",
+        "prompt_en": "Vertical 9:16 cinematic shot. Doni, a wealthy man in a sharp suit, looks down with extreme disgust and contempt at Bram, a friendly street food vendor smiling next to his simple pushcart. Urban street background, dramatic lighting.",
+        "camera_motion": "Slow push in on Doni's disgusted facial expression.",
+        "sound_fx": "Subtle tense cinematic background strings."
       },
       {
         "shot": 2,
-        "timecode": "00:03-00:06",
-        "prompt_en": "Vertical 9:16 video, cinematic lighting. Bara sits down at a traditional Indonesian street food cart called angkringan with an arrogant posture, talking down to the humble owner Joko, cinematic drama, highly detailed.",
-        "camera_motion": "Medium shot pushing in slowly towards Bara's arrogant face.",
-        "sound_fx": "Ambient street noise and clinking plates at the food cart."
+        "timecode": "00:06-00:15",
+        "prompt_en": "Vertical 9:16 cinematic shot. Arrogant Doni deliberately bumps into a bowl of meatballs on Bram's cart, making it crash and shatter on the asphalt. Doni arrogantly throws a wad of cash onto the ground toward Bram.",
+        "camera_motion": "Dynamic tracking shot following the falling bowl and money hitting the ground.",
+        "sound_fx": "Sound of ceramic breaking and money rustling."
       },
       {
         "shot": 3,
-        "timecode": "00:06-00:13",
-        "prompt_en": "Vertical 9:16 video, cinematic lighting. Bara rudely throws coins onto the wooden table, pointing aggressively and mocking the calm smiling Joko who sits patiently, dramatic tension, photorealistic.",
-        "camera_motion": "Dynamic close-up on the coins hitting the table, then tilting up to Joko's calm face.",
-        "sound_fx": "Sound of coins clattering on wood and an arrogant scoff."
+        "timecode": "00:15-00:30",
+        "prompt_en": "Vertical 9:16 cinematic shot. Local public order officers in uniform arrive, but instead of raiding, they stand at strict attention and salute Bram respectfully. Doni stands frozen in absolute shock and disbelief.",
+        "camera_motion": "Medium shot panning from the saluting officers to Doni's shocked face.",
+        "sound_fx": "Sharp dramatic musical sting, followed by footsteps."
       },
       {
         "shot": 4,
-        "timecode": "00:13-00:20",
-        "prompt_en": "Vertical 9:16 video, cinematic lighting. Bara holds up his smartphone to call security, sneering at Joko in the middle of a modern shopping mall corridor, emotional acting, 4k resolution.",
-        "camera_motion": "Over-the-shoulder shot panning around Bara's face.",
-        "sound_fx": "Harsh mocking laughter and phone dialing sound."
+        "timecode": "00:30-00:45",
+        "prompt_en": "Vertical 9:16 cinematic shot. An assistant in a neat suit hands official land ownership documents and a bank debt default notice to Bram. Bram calmly looks at the papers while Doni panics in the background.",
+        "camera_motion": "Close-up on the documents being handed over, then tilting up to Bram's calm face.",
+        "sound_fx": "Paper rustling sound and ominous low drone."
       },
       {
         "shot": 5,
-        "timecode": "00:20-00:40",
-        "prompt_en": "Vertical 9:16 video, cinematic lighting. A panic-stricken bank manager and mall executives rush in, immediately dropping to their knees to kiss Joko's hand in deep respect, handing over official mall ownership documents, dramatic plot twist, cinematic 8k.",
-        "camera_motion": "Fast tracking shot following the manager running in, stopping for a dramatic low-angle kneeling shot.",
-        "sound_fx": "Dramatic musical swell and gasps of shock."
-      },
-      {
-        "shot": 6,
-        "timecode": "00:40-01:00",
-        "prompt_en": "Vertical 9:16 video, cinematic lighting. Security guards shamefully drag the humiliated Bara away from the mall while Joko happily distributes free food to underprivileged people at his angkringan, heartwarming ending, cinematic masterpiece.",
-        "camera_motion": "Wide angle pulling back to show the bustling mall and the joyful crowd receiving food.",
-        "sound_fx": "Upbeat inspiring music blended with cheerful crowd chatter."
+        "timecode": "00:45-01:00",
+        "prompt_en": "Vertical 9:16 cinematic shot. Desperate Doni is on his knees begging for mercy on the street. Bram smiles patiently, gently pats Doni's shoulder, turns around, and happily pushes his meatball cart away.",
+        "camera_motion": "Wide shot pulling back as Bram walks away into the sunset, leaving Doni kneeling.",
+        "sound_fx": "Inspiring emotional piano melody mixed with street ambient sounds."
       }
     ]
   },
   "distribusi": {
-    "teks_thumbnail": "DIHINA JADI TUKANG ANGKRINGAN, TAK DISANGKA DIA PEMILIK ASLINYA?!",
-    "caption_postingan": "Gila sih! Orang kaya malah menyamar jadi pengemis dan mangkal di angkringan sendiri buat lihat siapa yang tulus sama dia. Mak Jleb banget endingnya! 😱 Buru-buru nonton part selanjutnya sebelum di-take down! 👇✨ #SultanAngkringan #DramaIndonesia #fyp",
+    "teks_thumbnail": "DIJUAL MURAH! BAKSO URAT BERLIAN BIKIN KAYA MENDADAK?!",
+    "caption_postingan": "Gila sih ini! Niatnya cuma mau makan bakso, tapi malah nemuin butiran berlian asli di dalam bakso urat langganan! Antara hoki atau malapetaka nih? 😱 Coba tonton sampai habis buat tahu kelanjutan nasibnya! Jangan lupa like & share kalau kamu juga kaget! 👇✨ #DramaIndonesia #BaksoUratBerlian",
     "hashtags": [
-      "SultanAngkringan",
-      "DrakorLokal",
+      "BaksoUratBerlian",
       "DramaIndonesia",
       "ShortsDrama",
-      "TrendingTikTok",
-      "VideoViral",
-      "DramaPendek",
-      "PelajaranHidup",
-      "KisahNyata",
-      "fyp"
+      "CeritaViral",
+      "DramaTrending",
+      "FilmPendek",
+      "PlotTwist",
+      "RekomendasiDrama",
+      "TikTokDrama",
+      "FypIndonesia"
     ]
   }
 }
