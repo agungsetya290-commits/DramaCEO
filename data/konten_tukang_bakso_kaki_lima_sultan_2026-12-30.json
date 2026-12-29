@@ -1,0 +1,115 @@
+{
+  "tanggal": "2026-12-30",
+  "jam": "00:44 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "Tukang Bakso Kaki Lima Sultan",
+  "ide": {
+    "judul": "Bakso Urat Berlian",
+    "karakter": {
+      "protagonis": "Bram, seorang tukang bakso keliling sederhana yang aslinya adalah anak tunggal konglomerat properti dan pemilik tanah tempat mal-mal mewah berdiri.",
+      "antagonis": "Doni, manajer arogan di sebuah gedung perkantoran elit yang sering menghina dan mengusir Bram mangkal."
+    },
+    "situasi_penghinaan": "Doni menumpahkan mangkok bakso Bram karena menganggap gerobaknya merusak pemandangan gedung mewah. Doni juga mempermalukan Bram di depan klien pentingnya, menyebutnya miskin, bau, dan tidak punya masa depan.",
+    "plot_twist": "Keesokan harinya, Doni mengadakan rapat besar untuk menyambut investor misterius yang akan membeli 80% saham perusahaan tempatnya bekerja. Ternyata, investor misterius tersebut adalah Bram, yang datang memakai setelan jas mewah didampingi para pengacara.",
+    "ending": "Bram membeli gedung tempat Doni bekerja seketika itu juga, memecat Doni secara tidak hormat, dan menjadikan area bekas mangkalnya sebagai pusat jajanan gratis untuk umum."
+  },
+  "naskah": {
+    "hook_awal": "Dihina dan diusir dari depan gedung mewah, tukang bakso ini ternyata pemilik aslinya!",
+    "naskah_voiceover_lengkap": "Kenalin, ini Bram. Penjual bakso keliling yang sering dihina Doni, manajer arogan yang ngusir dia karena dianggap bikin kotor pemandangan. Puncaknya, mangkok bakso Bram ditumpahhin di depan klien penting! Doni bilang Bram miskin dan gak punya masa depan. Tapi, dia gak tau siapa Bram sebenarnya. Keesokan harinya, saat rapat besar sambut investor misterius yang mau beli 80% saham perusahaan, siapa yang datang? Bram, pakai jas mewah dan dikawal pengacara! Seketika itu juga, Bram beli seluruh gedung kantor itu, pecat Doni secara tidak hormat, dan ubah bekas tempat mangkalnya jadi pusat jajanan gratis untuk umum!",
+    "timeline": [
+      {
+        "detik": "00:00-00:06",
+        "dialog_narasi": "Dihina dan diusir dari depan gedung mewah, tukang bakso ini ternyata pemilik aslinya!",
+        "visual_aksi": "Doni dengan arogan menumpahkan mangkok bakso Bram di trotoar gedung mewah.",
+        "teks_layar": "TUKANG BAKSO DIHINA!"
+      },
+      {
+        "detik": "00:06-00:20",
+        "dialog_narasi": "Doni mempermalukan Bram di depan klien, menyebutnya miskin, bau, dan tidak punya masa depan.",
+        "visual_aksi": "Doni menunjuk-nunjuk wajah Bram yang tersenyum tenang tanpa perlawanan.",
+        "teks_layar": "DIUSIR & DIKATA-KATAIN"
+      },
+      {
+        "detik": "00:20-00:38",
+        "dialog_narasi": "Keesokan harinya, di ruang rapat mewah untuk menyambut investor misterius pembeli 80% saham...",
+        "visual_aksi": "Doni berdiri tegang di depan layar presentasi, menunggu investor datang.",
+        "teks_layar": "RAPET BESAR"
+      },
+      {
+        "detik": "00:38-00:50",
+        "dialog_narasi": "Ternyata investor itu adalah Bram, memakai jas mewah didampingi para pengacara!",
+        "visual_aksi": "Pintu rapat terbuka. Bram masuk mengenakan setelan jas desainer kelas atas.",
+        "teks_layar": "PLOT TWIST: ANAK KONGLEMERAT!"
+      },
+      {
+        "detik": "00:50-01:00",
+        "dialog_narasi": "Bram membeli gedung ini seketika, memecat Doni, dan menjadikan area mangkalnya pusat jajanan gratis!",
+        "visual_aksi": "Bram tanda tangani dokumen kepemilikan, lalu menyuruh security menyeret Doni keluar.",
+        "teks_layar": "DI-PE-CAT! SKAKMAT!"
+      }
+    ]
+  },
+  "visual_prompts": {
+    "character_consistency": "Maintain consistent main characters: Bram (a humble-looking man in his late 20s with a calm demeanor, later revealing a sharp, wealthy look in a designer suit) and Doni (an arrogant man in a sharp business suit with slicked-back hair and a condescending expression).",
+    "shots": [
+      {
+        "shot": 1,
+        "timecode": "00:00-00:06",
+        "prompt_en": "Vertical 9:16 cinematic shot. An arrogant businessman in a sharp suit aggressively knocks over a street vendor's meatball cart, spilling food on the pavement in front of a luxurious modern skyscraper. Dramatic lighting, high contrast, emotional tension, photorealistic, 4k.",
+        "camera_motion": "Dynamic push-in starting wide and closing in on the spilled bowl.",
+        "sound_fx": "Sound of ceramic breaking and soup splashing on concrete."
+      },
+      {
+        "shot": 2,
+        "timecode": "00:06-00:13",
+        "prompt_en": "Vertical 9:16 cinematic close-up. An arrogant man pointing his finger aggressively into the face of a calm, smiling street vendor. The vendor remains composed and unaffected. Luxury building exterior in the blurred background. Moody lighting, intense drama, 4k.",
+        "camera_motion": "Slow orbit around the two characters.",
+        "sound_fx": "Harsh shouting voices and ambient city traffic."
+      },
+      {
+        "shot": 3,
+        "timecode": "00:13-00:20",
+        "prompt_en": "Vertical 9:16 cinematic medium shot. The arrogant man continuing his rant, gesturing mockingly at the humble vendor who stands patiently with folded arms. Passersby glancing nervously. High-end urban setting, dramatic shadows, photorealistic.",
+        "camera_motion": "Handheld slight shake to add tension.",
+        "sound_fx": "Insulting voiceover murmurs and wind sounds."
+      },
+      {
+        "shot": 4,
+        "timecode": "00:20-00:38",
+        "prompt_en": "Vertical 9:16 cinematic interior shot. A tense boardroom meeting in a luxurious skyscraper. An arrogant executive stands nervously in front of a large presentation screen, waiting for an important investor. Sleek glass architecture, cool blue tones, professional atmosphere.",
+        "camera_motion": "Slow panning shot across the waiting board members.",
+        "sound_fx": "Ticking clock sound and anxious breathing."
+      },
+      {
+        "shot": 5,
+        "timecode": "00:38-00:50",
+        "prompt_en": "Vertical 9:16 cinematic wide shot. Heavy glass boardroom doors swing open dramatically. The humble street vendor from earlier walks in transformed, wearing an expensive designer suit, flanked by professional lawyers. Everyone in the room gasps in shock. Cinematic lighting, dramatic reveal.",
+        "camera_motion": "Low angle tracking shot moving backward as the man walks forward confidently.",
+        "sound_fx": "Heavy doors opening sound and sharp intake of breath."
+      },
+      {
+        "shot": 6,
+        "timecode": "00:50-01:00",
+        "prompt_en": "Vertical 9:16 cinematic medium shot. A well-dressed wealthy man sitting at a polished mahogany table, signing official ownership documents with a fountain pen, while security guards escort a shocked, defeated man out of the room. Warm victorious lighting, high detail, 4k.",
+        "camera_motion": "Slow zoom in on the signing hand and the victorious smile.",
+        "sound_fx": "Pen scratching paper, followed by dramatic climax music and shouting."
+      }
+    ]
+  },
+  "distribusi": {
+    "teks_thumbnail": "BAKSO KOK ADA BERLIANNYA?! JURAGAN MENGAMUK!",
+    "caption_postingan": "Niat hati mau makan bakso urat favorit, eh malah temukan BERLIAN ASLI di dalam adonannya?! 😱 Antara kaget sama bingung, ini bakso pembawa rezeki atau malapetaka buat si abang tukang bakso? Tonton kelanjutan drama 'Bakso Urat Berlian' sekarang juga! Jangan lupa share ke temen kalian yang doyan makan bakso! 👇✨ #DramaIndonesia #BaksoUratBerlian",
+    "hashtags": [
+      "BaksoUratBerlian",
+      "DramaIndonesia",
+      "FlimPendek",
+      "CeritaViral",
+      "DramaTrending",
+      "TikTokArtis",
+      "fyp",
+      "RekomendasiDrama",
+      "NontonDrama",
+      "DramaMenarik"
+    ]
+  }
+}
