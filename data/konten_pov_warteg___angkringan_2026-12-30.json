@@ -1,0 +1,115 @@
+{
+  "tanggal": "2026-12-30",
+  "jam": "14:29 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "POV Warteg / Angkringan",
+  "ide": {
+    "judul": "Gorengan Terakhir Milik Miliarder",
+    "karakter": {
+      "protagonis": "Mang Ujang (penjual angkringan sederhana)",
+      "antagonis": "Doni (selebgram sombong yang sering pamer harta sewaan)"
+    },
+    "situasi_penghinaan": "Doni datang bersama teman-temannya ke angkringan Mang Ujang untuk membuat konten. Ia memesan banyak makanan, lalu menghina Mang Ujang miskin, bau minyak, dan menyebut angkringannya tidak layak pakai karena tidak bisa membayar sate usus seharga dua ribu rupiah secara tunai.",
+    "plot_twist": "Saat Doni hendak mempermalukan Mang Ujang karena tidak punya mesin EDC untuk kartu kreditnya, tiba-tiba datang konvoi mobil mewah Alphard dan Mercedes-Benz. Para pengusaha properti multinasional turun dan langsung mencium tangan Mang Ujang, memanggilnya 'Pemilik Lahan Utama' dan 'Investor Tunggal' yang sedang menyamar untuk riset kuliner sederhana.",
+    "ending": "Doni dan teman-temannya diusir oleh para pengusaha tersebut dari area angkringan. Ponsel Doni disita untuk jaminan karena uangnya tidak cukup membayar semua makanan, sementara Mang Ujang malah mentraktir seluruh pengunjung angkringan secara gratis."
+  },
+  "naskah": {
+    "hook_awal": "Gara-gara sate usus dua ribu rupiah, selebgram sombong ini dipermalukan di depan umum!",
+    "naskah_voiceover_lengkap": "Mang Ujang cuma penjual angkringan biasa. Tapi selebgram sombong bernama Doni malah menghinanya habis-habisan karena masalah sepele. Saat Doni mau pamer kartu kredit, tiba-tiba konvoi mobil mewah datang dan membuat semua orang syok berat!",
+    "timeline": [
+      {
+        "detik": "00:00-00:06",
+        "dialog_narasi": "Mang Ujang cuma penjual angkringan biasa. Tapi selebgram sombong bernama Doni malah menghinanya habis-habisan.",
+        "visual_aksi": "Doni bersama temannya datang dengan kamera HP, menunjuk-nunjuk Mang Ujang dengan jijik sambil menutup hidung.",
+        "teks_layar": "DIHINA KARENA MISKIN?!"
+      },
+      {
+        "detik": "00:06-00:20",
+        "dialog_narasi": "Doni memesan banyak makanan lalu menghina Mang Ujang bau minyak dan tidak bisa bayar sate usus dua ribu secara tunai.",
+        "visual_aksi": "Doni melempar uang receh ke meja dan berkata angkringan ini tidak layak pakai karena tidak punya mesin EDC.",
+        "teks_layar": "Sate usus 2 Ribu dibilang mahal?"
+      },
+      {
+        "detik": "00:20-00:40",
+        "dialog_narasi": "Saat Doni hendak mempermalukan Mang Ujang, tiba-tiba datang konvoi mobil mewah Alphard dan Mercedes-Benz.",
+        "visual_aksi": "Sekelompok pengusaha berjas rapi turun dari mobil mewah, berlari menghampiri Mang Ujang, lalu mencium tangannya.",
+        "teks_layar": "Plot Twist! Rombongan Miliarder Datang!"
+      },
+      {
+        "detik": "00:40-00:50",
+        "dialog_narasi": "Para pengusaha itu memanggil Mang Ujang 'Pemilik Lahan Utama' dan 'Investor Tunggal' yang sedang menyamar.",
+        "visual_aksi": "Mang Ujang berdiri santai sambil mengelap tangannya dengan serbet, sementara para pengusaha berdiri hormat di depannya.",
+        "teks_layar": "Ternyata Pemilik Lahan Asli!"
+      },
+      {
+        "detik": "00:50-01:00",
+        "dialog_narasi": "Doni dan teman-temannya diusir. Ponselnya disita karena tak mampu bayar, dan Mang Ujang malah mentraktir semua orang gratis!",
+        "visual_aksi": "Doni diseret satpam, HP-nya disita, dan Mang Ujang tersenyum ramah membagikan makanan gratis ke warga.",
+        "teks_layar": "Karma Instan Buat Si Sombong!"
+      }
+    ]
+  },
+  "visual_prompts": {
+    "character_consistency": "Mang Ujang: A humble 55-year-old Indonesian man with weathered wise facial features, wearing a faded striped collared polo shirt, dark sarong, and a simple kitchen cloth towel over his shoulder. Doni: A trendy, arrogant 22-year-old Indonesian male influencer with dyed highlighted hair, wearing an oversized luxury designer hoodie, flashy golden watch, holding an iPhone on a handheld gimbal. Setting: Authentic night-time Indonesian roadside street food cart (angkringan) illuminated by warm hanging tungsten bulbs, wooden cart loaded with bamboo skewers of sate usus and nasi kucing.",
+    "shots": [
+      {
+        "shot": 1,
+        "timecode": "00:00-00:06",
+        "prompt_en": "Vertical 9:16 video portrait. Night time roadside angkringan food stall. Doni, an arrogant young influencer with dyed hair holding a glowing smartphone camera rig, points mockingly at Mang Ujang, an elderly humble street vendor. Doni dramatically pinches his nose in disgust, laughing condescendingly with his friend, while Mang Ujang stands patiently behind the modest wooden cart.",
+        "camera_motion": "Slow forward dolly push-in toward Doni and Mang Ujang, eye-level angle",
+        "sound_fx": "Ambient night street noise, scooter engines passing, mocking arrogant laughter, vlog shutter beep"
+      },
+      {
+        "shot": 2,
+        "timecode": "00:06-00:20",
+        "prompt_en": "Vertical 9:16 medium close-up. Doni arrogantly tosses metal coins and wrinkled cash onto the wooden table near satay skewers, aggressively waving his credit card and pointing accusingly. Mang Ujang calmly stands holding a bamboo skewer, maintaining a serene and unaffected expression amidst the public humiliation. Warm incandescent glow highlighting the tension.",
+        "camera_motion": "Slight handheld tracking shot following the tossed coins, tilting up to Doni's mocking face",
+        "sound_fx": "Metallic clinking of coins hitting wood, muffled angry dialogue, sizzle of street food grill"
+      },
+      {
+        "shot": 3,
+        "timecode": "00:20-00:30",
+        "prompt_en": "Vertical 9:16 wide shot. Deep night outside the humble roadside stall. A sudden VIP motorcade of polished black Toyota Alphards and Mercedes-Benz sedans abruptly pulls up, bright LED headlights cutting through the roadside smoke and illuminating the dusty pavement right beside the food cart.",
+        "camera_motion": "Low-angle pan following the luxury black cars pulling up to a smooth stop",
+        "sound_fx": "Tire screeching on asphalt, heavy luxury car doors slamming shut, deep idling engine rumblings"
+      },
+      {
+        "shot": 4,
+        "timecode": "00:30-00:40",
+        "prompt_en": "Vertical 9:16 medium shot. High-profile Indonesian corporate executives in sharp tailored black suits rush out of the luxury cars, hurriedly bowing deeply and respectfully taking Mang Ujang's hand to touch their foreheads in revered Indonesian 'salim' greeting. Doni stands frozen in utter disbelief in the background, jaw dropped.",
+        "camera_motion": "Dynamic whip pan from the running businessmen to Doni's shocked, pale expression",
+        "sound_fx": "Rushed footsteps, polite respectful murmurs, sudden gasps of crowd in shock"
+      },
+      {
+        "shot": 5,
+        "timecode": "00:40-00:50",
+        "prompt_en": "Vertical 9:16 low-angle majestic shot. Mang Ujang casually wipes his hands with a simple kitchen rag, radiating calm hidden authority and billionaire elegance despite his worn clothes. The group of corporate CEOs stand bowed in strict formal military-like deference around him, holding executive leather folders.",
+        "camera_motion": "Slow majestic low-angle pedestal move tilting up to Mang Ujang's confident, composed smile",
+        "sound_fx": "Cinematic low-end bass drop, paper rustling, silence of stunned onlookers"
+      },
+      {
+        "shot": 6,
+        "timecode": "00:50-01:00",
+        "prompt_en": "Vertical 9:16 medium-wide shot. In the background, tall security guards firmly escort a panicked, struggling Doni away, seizing his filming phone. In the foreground, Mang Ujang smiles warmly, warmly handing freshly grilled sate usus skewers and wrapped food to cheering local bystanders and street children for free.",
+        "camera_motion": "Smooth pull-back revealing happy smiling crowd surrounding Mang Ujang's glowing cart",
+        "sound_fx": "Distant shouting of Doni being dragged away, cheerful crowd applause, warm ambient street chatter, uplifting swell"
+      }
+    ]
+  },
+  "distribusi": {
+    "teks_thumbnail": "DIUSIR KARENA GORENGAN?! Miliarder Ini Nyamar Jadi Pengemis!",
+    "caption_postingan": "Gimana rasanya, udah nginjek-nginjek orang miskin, eh ternyata yang diinjek itu pemilik aslinya?! 😱 Makanya jangan pernah nilai orang dari luar aja! Nonton kelanjutan drama 'Gorengan Terakhir Milik Miliarder' di sini ya! #DramaIndonesia #Pembalasan #MiliarderNyamar",
+    "hashtags": [
+      "GorenganTerakhirMilikMiliarder",
+      "DramaShort",
+      "DrakorLokal",
+      "DramaTrending",
+      "KarmaItuAda",
+      "BosNyamar",
+      "CeritaDrama",
+      "FypTikTok",
+      "ReelsIndonesia",
+      "DramaViral"
+    ]
+  }
+}
