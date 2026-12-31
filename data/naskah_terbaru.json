@@ -1,120 +1,121 @@
 {
   "tanggal": "2026-12-31",
-  "jam": "00:28 WIB",
-  "mode": "Jaring Pengaman (Editorial Viral Template)",
-  "kategori": "POV Warteg / Angkringan",
+  "jam": "14:33 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "Tukang Bakso Kaki Lima Sultan",
   "ide": {
-    "kategori": "POV Warteg / Angkringan",
-    "judul": "MAKAN DI WARTEG BAJU KUSUT, PAS BAYAR SALDO 85 MILIAR!",
+    "judul": "Bakso Urat Berlian",
     "karakter": {
-      "protagonis": "Rian (23 tahun, kaos oblong putih lusuh, celana pendek, sandal jepit)",
-      "antagonis": "Danu (30 tahun, kemeja rapi mengkilap, jam tangan emas kw, pamer kunci mobil cicilan)"
+      "protagonis": "Mang Dadang, tukang bakso kaki lima yang sederhana, murah senyum, dan selalu memakai kaos oblong serta celana pendek.",
+      "antagonis": "Siska, selebgram sombong yang hobi merendahkan rakyat kecil demi konten media sosial."
     },
-    "situasi_penghinaan": "Danu menyindir Rian yang cuma makan nasi setengah sama orek tempe, bilang anak muda sekarang malas dan tidak punya masa depan.",
-    "plot_twist": "Pas mau bayar, kasir bilang total 15 ribu. Rian buka m-banking BCA Prioritas untuk scan QRIS, saldo terlihat 85.420.000.000 rupiah. Rian sekalian bayarin semua orang di warteg.",
-    "ending": "Danu melotot tersedak es teh, langsung buru-buru menyembunyikan kunci mobilnya ke dalam kantong."
+    "situasi_penghinaan": "Siska tidak sengaja menabrak gerobak bakso Mang Dadang hingga tumpah. Alih-alih ganti rugi, Siska malah memaki-maki, mengusir Mang Dadang, dan menyiram sisa mangkuk bakso ke kaki Mang Dadang sambil merekamnya untuk konten 'pengusiran gelandangan'.",
+    "plot_twist": "Keesokan harinya, Siska datang ke sebuah jamuan lelang perhiasan eksklusif untuk kalangan ultra-kaya demi mencari investor. Betapa terkejutnya Siska saat melihat Mang Dadang hadir bukan sebagai tamu biasa, melainkan sebagai pemilik tunggal gedung hotel bintang lima tempat acara itu berlangsung sekaligus pemilik saham mayoritas dari brand-brand mewah yang diandalkan Siska.",
+    "ending": "Mang Dadang membatalkan seluruh kerja sama bisnis keluarga Siska dalam waktu 5 detik. Siska diusir dari gedung dan harus membuat video permintaan maaf terbuka sambil berlutut di depan gerobak bakso Mang Dadang."
   },
   "naskah": {
-    "hook_awal": "Makan di warteg nasi tempe orek, tapi pas buka m-banking saldonya bikin kasir gemetar!",
-    "naskah_voiceover_lengkap": "Anak muda sekarang gayanya doang elit, tapi makan di warteg cuma kuat beli tempe orek! Gaji UMR ya mas? Sini saya traktir es teh biar nggak melas! Rian cuma tersenyum tipis sambil mengunyah kerupuk. Mbak, total semuanya berapa ya sama punya mas yang di sebelah? Lima belas ribu mas... Pas scan QRIS, layar HP Rian menyala. Saldo rekening utama: delapan puluh lima miliar rupiah. Mbak, kembaliannya ambil aja, sama tolong bungkusin 50 porsi buat warga sekitar ya. Pria yang tadi pamer mendadak pucat dan tersedak es tehnya. Jangan pernah nilai isi dompet seseorang dari sandal jepit yang dia pakai! Tulis di komentar: LANJUT PART 2!",
+    "hook_awal": "Artis sombong injak harga diri tukang bakso, berujung hancur dalam 5 detik!",
+    "naskah_voiceover_lengkap": "Mang Dadang cuma pedagang bakso sederhana, tapi Siska si selebgram tega menumpahkan gerobaknya dan menyiram kakinya demi konten. Siska bahkan mengusirnya seperti gelandangan. Tapi siapa sangka, keesokan harinya di lelang eksklusif, Mang Dadang ternyata pemilik tunggal hotel bintang lima dan bos besar brand mewah tempat Siska mencari investor. Hanya dalam 5 detik, Mang Dadang memutus semua kontrak keluarga Siska. Siska pun diusir dan terpaksa berlutut meminta maaf di depan gerobak bakso.",
     "timeline": [
       {
         "detik": "00:00-00:06",
-        "dialog_narasi": "Anak muda sekarang gayanya doang elit, tapi makan di warteg cuma kuat beli tempe orek! Gaji UMR ya mas?",
-        "visual_aksi": "Pria berjas rapi menatap remeh ke arah Rian yang berbaju oblong",
-        "teks_layar": "CUMA KUAT BELI TEMPE OREK?!"
+        "dialog_narasi": "Mang Dadang cuma pedagang bakso sederhana, tapi Siska si selebgram tega menghinanya demi konten.",
+        "visual_aksi": "Siska menabrak gerobak Mang Dadang hingga tumpah, lalu memaki dan menyiram sisa kuah ke kaki Mang Dadang sambil merekam.",
+        "teks_layار": "HINA TUKANG BAKSO DEMI KONTEN!"
       },
       {
         "detik": "00:06-00:15",
-        "dialog_narasi": "Sini saya traktir es teh biar nggak melas! Rian cuma tersenyum tipis sambil mengunyah kerupuk.",
-        "visual_aksi": "Rian tetap santai menyuap nasi tanpa terpancing emosi",
-        "teks_layar": "SINI SAYA TRAKTIR!"
+        "dialog_narasi": "Alih-alih ganti rugi, Siska mengusir Mang Dadang dengan sombongnya.",
+        "visual_aksi": "Siska mendorong Mang Dadang dan melenggang pergi dengan gaya angkuh sambil tertawa bersama kamera HP-nya.",
+        "teks_layار": "MENGUSIR RAKYAT KECIL"
       },
       {
-        "detik": "00:15-00:28",
-        "dialog_narasi": "Mbak, total semuanya berapa ya sama punya mas yang di sebelah? Lima belas ribu mas...",
-        "visual_aksi": "Rian mengeluarkan ponsel titanium hitam dan membuka aplikasi mobile banking",
-        "teks_layar": "TOTAL LIMA BELAS RIBU"
+        "detik": "00:15-00:25",
+        "dialog_narasi": "Keesokan harinya, Siska datang ke lelang perhiasan eksklusif demi mencari investor kaya.",
+        "visual_aksi": "Siska berpakaian mewah, masuk ke ballroom hotel bintang lima yang megah, menebar senyum kepada para elite.",
+        "teks_layار": "BURU INVESTOR KAYA"
       },
       {
-        "detik": "00:28-00:42",
-        "dialog_narasi": "Pas scan QRIS, layar HP menyala. Saldo rekening utama: 85 miliar rupiah! Mbak, sekalian tolong bungkusin 50 porsi buat warga sekitar.",
-        "visual_aksi": "Close up layar HP menampilkan saldo fantastis 85 Miliar. Ibu warteg kaget melotot.",
-        "teks_layar": "SALDO: RP 85.420.000.000"
+        "detik": "00:25-00:40",
+        "dialog_narasi": "Betapa terkejutnya Siska saat tahu siapa pemilik gedung dan brand mewah ini sebenarnya.",
+        "visual_aksi": "Mang Dadang muncul memakai jas rapi, disambut hormat oleh seluruh direktur, lalu menatap tajam ke arah Siska.",
+        "teks_layار": "PLOT TWIST: PEMILIK ASLI!"
       },
       {
-        "detik": "00:42-00:52",
-        "dialog_narasi": "Pria yang tadi pamer mendadak pucat pasi dan tersedak es tehnya, buru-buru menyembunyikan kunci mobilnya.",
-        "visual_aksi": "Danu batuk-batuk syok, tangannya gemetar menaruh gelas es teh",
-        "teks_layar": "LANGSUNG KERINGAT DINGIN!"
+        "detik": "00:40-00:52",
+        "dialog_narasi": "Hanya dalam 5 detik, Mang Dadang membatalkan seluruh kerja sama bisnis keluarga Siska!",
+        "visual_aksi": "Mang Dadang menjentikkan jari dan memberi isyarat pada bodyguard untuk menyeret Siska keluar gedung.",
+        "teks_layار": "BANGKRUT DALAM 5 DETIK"
       },
       {
-        "detik": "00:52-00:60",
-        "dialog_narasi": "Jangan pernah nilai isi dompet seseorang dari sandal jepit yang dia pakai! Tulis di komentar: LANJUT PART 2!",
-        "visual_aksi": "Rian melangkah keluar santai dijemput mobil Alphard hitam",
-        "teks_layar": "KOMEN: LANJUT PART 2!"
+        "detik": "00:52-01:00",
+        "dialog_narasi": "Karma instan! Siska harus berlutut menangis meminta maaf di depan gerobak bakso Mang Dadang.",
+        "visual_aksi": "Siska bersimpuh sambil menangis memegang HP, membuat video permintaan maaf di samping Mang Dadang yang tetap santai.",
+        "teks_layار": "AKHIRNYA: BERLUTUT MINTA MAAF!"
       }
     ]
   },
   "visual_prompts": {
-    "character_consistency": "Rian: 24-year-old Asian man, humble casual t-shirt and shorts, calm smile. Danu: 30-year-old Asian man, sleek combed hair, sharp collared shirt, haughty expression.",
+    "character_consistency": "Consistent characters: Mang Dadang, an older humble man with weathered face, wearing a simple vendor shirt changing into an expensive tailored suit; Siska, a trendy arrogant young female influencer with full makeup and stylish outfits.",
     "shots": [
       {
         "shot": 1,
         "timecode": "00:00-00:06",
-        "prompt_en": "Vertical 9:16, low angle shot inside a vibrant Indonesian warteg street food stall. An arrogant well-dressed man pointing mocking finger at a humble young customer eating simple food. Cinematic dramatic lighting, hyper-realistic, 4k.",
-        "camera_motion": "Slow zoom in",
-        "sound_fx": "Street ambiance, arrogant chuckle"
+        "prompt_en": "Vertical 9:16 video, cinematic drama style. An arrogant young female influencer deliberately knocking over a simple street food cart, spilling meatball broth, then pouring the remaining broth onto an old humble vendor's feet while holding her smartphone to record a video. Dramatic lighting, emotional tension.",
+        "camera_motion": "Dynamic handheld camera tracking the action closely, fast zoom on the spilling bowl.",
+        "sound_fx": "Sound of ceramic breaking, spilling broth, and cruel laughter."
       },
       {
         "shot": 2,
         "timecode": "00:06-00:15",
-        "prompt_en": "Vertical 9:16, medium shot of young humble Asian man in simple white shirt calmly smiling, holding food spoon, completely unfazed. Warm soft lighting, depth of field.",
-        "camera_motion": "Static focus",
-        "sound_fx": "Chewing sound, soft background clatter"
+        "prompt_en": "Vertical 9:16 video, cinematic drama style. The arrogant female influencer aggressively shoving the old humble vendor, then walking away with an arrogant swagger, laughing directly into her smartphone front camera. Urban street background, daylight.",
+        "camera_motion": "Medium shot panning with the influencer as she walks away proudly.",
+        "sound_fx": "Harsh pushing sound, mocking laughter, and smartphone camera shutter click."
       },
       {
         "shot": 3,
-        "timecode": "00:15-00:28",
-        "prompt_en": "Vertical 9:16, close up of a luxury titanium smartphone in a casual hand scanning QR code at wooden counter. Screen glowing brightly.",
-        "camera_motion": "Tracking shot",
-        "sound_fx": "QR scan beep"
+        "timecode": "00:15-00:25",
+        "prompt_en": "Vertical 9:16 video, cinematic luxury style. The stylish female influencer dressed in an expensive glamorous gown, walking confidently into a luxurious five-star hotel ballroom for an exclusive jewelry auction, flashing smiles at wealthy elites. Golden hour lighting, elegant atmosphere.",
+        "camera_motion": "Slow-motion tracking shot moving backward in front of the influencer, emphasizing her grand entrance.",
+        "sound_fx": "Chic ballroom ambient chatter and soft classical background music."
       },
       {
         "shot": 4,
-        "timecode": "00:28-00:42",
-        "prompt_en": "Vertical 9:16, extreme macro close up of banking app screen showing astronomical balance 'Rp 85,420,000,000'. High-tech screen reflection in stunned female cashier's eyes.",
-        "camera_motion": "Crash zoom",
-        "sound_fx": "Dramatic bass drop horn"
+        "timecode": "00:25-00:40",
+        "prompt_en": "Vertical 9:16 video, cinematic drama style. The old humble vendor from before is now transformed, wearing an expensive, impeccably tailored dark suit. He is greeted with deep bows and utmost respect by a row of corporate directors, turning his head to shoot a cold, piercing glare directly at the shocked female influencer. Luxurious modern interior.",
+        "camera_motion": "Dramatic push-in close up on the vendor's stern face, then rack focus to the influencer's horrified expression.",
+        "sound_fx": "Stinger sound effect, sudden bass drop, gasps from the crowd."
       },
       {
         "shot": 5,
-        "timecode": "00:42-00:52",
-        "prompt_en": "Vertical 9:16, wide angle of arrogant man choking on his iced tea, eyes wide in absolute shock, trembling hands hiding car keys on wooden table.",
-        "camera_motion": "Slight shake",
-        "sound_fx": "Choking cough, glass thud"
+        "timecode": "00:40-00:52",
+        "prompt_en": "Vertical 9:16 video, cinematic drama style. The wealthy man in the tailored suit snaps his fingers with an authoritative gesture, motioning to two stern bodyguards who immediately grab the panicked female influencer by the arms to drag her out of the luxurious building.",
+        "camera_motion": "Rapid pan following the bodyguards dragging the influencer away from the center frame.",
+        "sound_fx": "Finger snap sound, echoing footsteps, and frantic screaming."
       },
       {
         "shot": 6,
-        "timecode": "00:52-00:60",
-        "prompt_en": "Vertical 9:16, cinematic outdoor shot of the young humble man stepping into a luxury black executive van parked outside humble street stall. Epic sunset rim lighting.",
-        "camera_motion": "Slow dolly out",
-        "sound_fx": "Car door slide, triumphant rising strings"
+        "timecode": "00:52-01:00",
+        "prompt_en": "Vertical 9:16 video, cinematic drama style. The distressed female influencer is kneeling and crying on the pavement next to a simple street food cart, holding her smartphone to record a tearful public apology. The vendor stands calmly beside her, unbothered, wiping down his clean cart.",
+        "camera_motion": "High angle shot looking down at the kneeling influencer, slowly pulling back to reveal the peaceful vendor.",
+        "sound_fx": "Sobbing, soft street ambience, and camera notification chimes."
       }
     ]
   },
   "distribusi": {
-    "teks_thumbnail": "SALDO 85 MILIAR DI WARTEG!",
-    "caption_postingan": "Makanya mas, jangan suka meremehkan orang dari penampilannya! Siapa sangka yang makan tempe orek ternyata pemilik kawasan ruko 😱 Komen 'LANJUT' buat Part 2!",
+    "teks_thumbnail": "BAKSO BERURIAT BERLIAN?! JUALANNYA MALAH BIKIN WARGA GEMPAR!",
+    "caption_postingan": "Niatnya cuma jualan bakso urat biar laris, eh pembelinya malah nemuin BERLIAN ASLI di dalam bakso! 😱 Seketika hidup pedagang miskin ini berubah jadi kaya raya, tapi malapetaka juga ikut datang... Siapa sebenarnya yang taruh berlian itu?! Tonton kelanjutan drama 'Bakso Urat Berlian' sekarang juga! 🍜💎✨ #DramaIndonesia #BaksoUratBerlian #FullEpisode",
     "hashtags": [
-      "#ceritahidup",
-      "#sultanmenyamar",
-      "#drama",
-      "#reelsdrama",
-      "#povwarteg",
-      "#viraltiktok",
-      "#kisahnyata",
-      "#karma"
+      "BaksoUratBerlian",
+      "DramaIndonesia",
+      "ShortsDrama",
+      "FypTikTok",
+      "DramaViral",
+      "CeritaRakyat",
+      "BioskopMini",
+      "DramaTragedi",
+      "RekomendasiFilm",
+      "NontonDrama"
     ]
   }
 }

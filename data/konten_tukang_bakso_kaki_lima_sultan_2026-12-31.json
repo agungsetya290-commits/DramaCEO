@@ -1,0 +1,121 @@
+{
+  "tanggal": "2026-12-31",
+  "jam": "14:33 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "Tukang Bakso Kaki Lima Sultan",
+  "ide": {
+    "judul": "Bakso Urat Berlian",
+    "karakter": {
+      "protagonis": "Mang Dadang, tukang bakso kaki lima yang sederhana, murah senyum, dan selalu memakai kaos oblong serta celana pendek.",
+      "antagonis": "Siska, selebgram sombong yang hobi merendahkan rakyat kecil demi konten media sosial."
+    },
+    "situasi_penghinaan": "Siska tidak sengaja menabrak gerobak bakso Mang Dadang hingga tumpah. Alih-alih ganti rugi, Siska malah memaki-maki, mengusir Mang Dadang, dan menyiram sisa mangkuk bakso ke kaki Mang Dadang sambil merekamnya untuk konten 'pengusiran gelandangan'.",
+    "plot_twist": "Keesokan harinya, Siska datang ke sebuah jamuan lelang perhiasan eksklusif untuk kalangan ultra-kaya demi mencari investor. Betapa terkejutnya Siska saat melihat Mang Dadang hadir bukan sebagai tamu biasa, melainkan sebagai pemilik tunggal gedung hotel bintang lima tempat acara itu berlangsung sekaligus pemilik saham mayoritas dari brand-brand mewah yang diandalkan Siska.",
+    "ending": "Mang Dadang membatalkan seluruh kerja sama bisnis keluarga Siska dalam waktu 5 detik. Siska diusir dari gedung dan harus membuat video permintaan maaf terbuka sambil berlutut di depan gerobak bakso Mang Dadang."
+  },
+  "naskah": {
+    "hook_awal": "Artis sombong injak harga diri tukang bakso, berujung hancur dalam 5 detik!",
+    "naskah_voiceover_lengkap": "Mang Dadang cuma pedagang bakso sederhana, tapi Siska si selebgram tega menumpahkan gerobaknya dan menyiram kakinya demi konten. Siska bahkan mengusirnya seperti gelandangan. Tapi siapa sangka, keesokan harinya di lelang eksklusif, Mang Dadang ternyata pemilik tunggal hotel bintang lima dan bos besar brand mewah tempat Siska mencari investor. Hanya dalam 5 detik, Mang Dadang memutus semua kontrak keluarga Siska. Siska pun diusir dan terpaksa berlutut meminta maaf di depan gerobak bakso.",
+    "timeline": [
+      {
+        "detik": "00:00-00:06",
+        "dialog_narasi": "Mang Dadang cuma pedagang bakso sederhana, tapi Siska si selebgram tega menghinanya demi konten.",
+        "visual_aksi": "Siska menabrak gerobak Mang Dadang hingga tumpah, lalu memaki dan menyiram sisa kuah ke kaki Mang Dadang sambil merekam.",
+        "teks_layار": "HINA TUKANG BAKSO DEMI KONTEN!"
+      },
+      {
+        "detik": "00:06-00:15",
+        "dialog_narasi": "Alih-alih ganti rugi, Siska mengusir Mang Dadang dengan sombongnya.",
+        "visual_aksi": "Siska mendorong Mang Dadang dan melenggang pergi dengan gaya angkuh sambil tertawa bersama kamera HP-nya.",
+        "teks_layار": "MENGUSIR RAKYAT KECIL"
+      },
+      {
+        "detik": "00:15-00:25",
+        "dialog_narasi": "Keesokan harinya, Siska datang ke lelang perhiasan eksklusif demi mencari investor kaya.",
+        "visual_aksi": "Siska berpakaian mewah, masuk ke ballroom hotel bintang lima yang megah, menebar senyum kepada para elite.",
+        "teks_layار": "BURU INVESTOR KAYA"
+      },
+      {
+        "detik": "00:25-00:40",
+        "dialog_narasi": "Betapa terkejutnya Siska saat tahu siapa pemilik gedung dan brand mewah ini sebenarnya.",
+        "visual_aksi": "Mang Dadang muncul memakai jas rapi, disambut hormat oleh seluruh direktur, lalu menatap tajam ke arah Siska.",
+        "teks_layار": "PLOT TWIST: PEMILIK ASLI!"
+      },
+      {
+        "detik": "00:40-00:52",
+        "dialog_narasi": "Hanya dalam 5 detik, Mang Dadang membatalkan seluruh kerja sama bisnis keluarga Siska!",
+        "visual_aksi": "Mang Dadang menjentikkan jari dan memberi isyarat pada bodyguard untuk menyeret Siska keluar gedung.",
+        "teks_layار": "BANGKRUT DALAM 5 DETIK"
+      },
+      {
+        "detik": "00:52-01:00",
+        "dialog_narasi": "Karma instan! Siska harus berlutut menangis meminta maaf di depan gerobak bakso Mang Dadang.",
+        "visual_aksi": "Siska bersimpuh sambil menangis memegang HP, membuat video permintaan maaf di samping Mang Dadang yang tetap santai.",
+        "teks_layار": "AKHIRNYA: BERLUTUT MINTA MAAF!"
+      }
+    ]
+  },
+  "visual_prompts": {
+    "character_consistency": "Consistent characters: Mang Dadang, an older humble man with weathered face, wearing a simple vendor shirt changing into an expensive tailored suit; Siska, a trendy arrogant young female influencer with full makeup and stylish outfits.",
+    "shots": [
+      {
+        "shot": 1,
+        "timecode": "00:00-00:06",
+        "prompt_en": "Vertical 9:16 video, cinematic drama style. An arrogant young female influencer deliberately knocking over a simple street food cart, spilling meatball broth, then pouring the remaining broth onto an old humble vendor's feet while holding her smartphone to record a video. Dramatic lighting, emotional tension.",
+        "camera_motion": "Dynamic handheld camera tracking the action closely, fast zoom on the spilling bowl.",
+        "sound_fx": "Sound of ceramic breaking, spilling broth, and cruel laughter."
+      },
+      {
+        "shot": 2,
+        "timecode": "00:06-00:15",
+        "prompt_en": "Vertical 9:16 video, cinematic drama style. The arrogant female influencer aggressively shoving the old humble vendor, then walking away with an arrogant swagger, laughing directly into her smartphone front camera. Urban street background, daylight.",
+        "camera_motion": "Medium shot panning with the influencer as she walks away proudly.",
+        "sound_fx": "Harsh pushing sound, mocking laughter, and smartphone camera shutter click."
+      },
+      {
+        "shot": 3,
+        "timecode": "00:15-00:25",
+        "prompt_en": "Vertical 9:16 video, cinematic luxury style. The stylish female influencer dressed in an expensive glamorous gown, walking confidently into a luxurious five-star hotel ballroom for an exclusive jewelry auction, flashing smiles at wealthy elites. Golden hour lighting, elegant atmosphere.",
+        "camera_motion": "Slow-motion tracking shot moving backward in front of the influencer, emphasizing her grand entrance.",
+        "sound_fx": "Chic ballroom ambient chatter and soft classical background music."
+      },
+      {
+        "shot": 4,
+        "timecode": "00:25-00:40",
+        "prompt_en": "Vertical 9:16 video, cinematic drama style. The old humble vendor from before is now transformed, wearing an expensive, impeccably tailored dark suit. He is greeted with deep bows and utmost respect by a row of corporate directors, turning his head to shoot a cold, piercing glare directly at the shocked female influencer. Luxurious modern interior.",
+        "camera_motion": "Dramatic push-in close up on the vendor's stern face, then rack focus to the influencer's horrified expression.",
+        "sound_fx": "Stinger sound effect, sudden bass drop, gasps from the crowd."
+      },
+      {
+        "shot": 5,
+        "timecode": "00:40-00:52",
+        "prompt_en": "Vertical 9:16 video, cinematic drama style. The wealthy man in the tailored suit snaps his fingers with an authoritative gesture, motioning to two stern bodyguards who immediately grab the panicked female influencer by the arms to drag her out of the luxurious building.",
+        "camera_motion": "Rapid pan following the bodyguards dragging the influencer away from the center frame.",
+        "sound_fx": "Finger snap sound, echoing footsteps, and frantic screaming."
+      },
+      {
+        "shot": 6,
+        "timecode": "00:52-01:00",
+        "prompt_en": "Vertical 9:16 video, cinematic drama style. The distressed female influencer is kneeling and crying on the pavement next to a simple street food cart, holding her smartphone to record a tearful public apology. The vendor stands calmly beside her, unbothered, wiping down his clean cart.",
+        "camera_motion": "High angle shot looking down at the kneeling influencer, slowly pulling back to reveal the peaceful vendor.",
+        "sound_fx": "Sobbing, soft street ambience, and camera notification chimes."
+      }
+    ]
+  },
+  "distribusi": {
+    "teks_thumbnail": "BAKSO BERURIAT BERLIAN?! JUALANNYA MALAH BIKIN WARGA GEMPAR!",
+    "caption_postingan": "Niatnya cuma jualan bakso urat biar laris, eh pembelinya malah nemuin BERLIAN ASLI di dalam bakso! 😱 Seketika hidup pedagang miskin ini berubah jadi kaya raya, tapi malapetaka juga ikut datang... Siapa sebenarnya yang taruh berlian itu?! Tonton kelanjutan drama 'Bakso Urat Berlian' sekarang juga! 🍜💎✨ #DramaIndonesia #BaksoUratBerlian #FullEpisode",
+    "hashtags": [
+      "BaksoUratBerlian",
+      "DramaIndonesia",
+      "ShortsDrama",
+      "FypTikTok",
+      "DramaViral",
+      "CeritaRakyat",
+      "BioskopMini",
+      "DramaTragedi",
+      "RekomendasiFilm",
+      "NontonDrama"
+    ]
+  }
+}
