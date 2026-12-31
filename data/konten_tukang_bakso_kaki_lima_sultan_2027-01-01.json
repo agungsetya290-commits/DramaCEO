@@ -1,0 +1,110 @@
+{
+  "tanggal": "2027-01-01",
+  "jam": "00:43 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "Tukang Bakso Kaki Lima Sultan",
+  "ide": {
+    "judul": "Kuah Kaldu Sang Triliuner",
+    "karakter": {
+      "protagonis": "Bima, pria bersahaja penjual bakso gerobak kaki lima yang ternyata pewaris tunggal konsorsium bisnis Mahardika Group.",
+      "antagonis": "Riko, manajer arogan dari perusahaan properti ternama, beserta kekasihnya yang matre, Siska."
+    },
+    "situasi_penghinaan": "Riko memarkir mobil mewahnya sembarangan hingga menghalangi gerobak Bima. Saat Bima menegur dengan sopan, Riko justru menendang ember cucian mangkok, menumpahkan kuah panas ke tanah, dan melempar beberapa lembar uang receh ke wajah Bima sambil mencacinya sebagai manusia kotor tak berguna yang masa depannya hanya seharga pentol bakso.",
+    "plot_twist": "Iring-iringan mobil mewah hitam tiba-tiba datang dan jajaran direksi dari Mahardika Group keluar untuk membungkuk hormat kepada Bima. Asisten pribadinya menyerahkan jas serta dokumen kepemilikan kawasan elit tempat mereka berdiri, sekaligus mengungkap fakta bahwa Bima adalah pemegang saham pengendali di perusahaan tempat Riko bekerja.",
+    "ending": "Bima langsung memerintahkan pemecatan Riko di tempat dan membatalkan seluruh bonus serta proyeknya hingga Riko jatuh miskin dan mengemis ampun di lututnya. Bima mengabaikannya, lalu membagikan seluruh baksonya secara gratis kepada masyarakat sekitar sambil kembali tersenyum ramah."
+  },
+  "naskah": {
+    "hook_awal": "Menghina penjual bakso demi pamer kekayaan, pria arogan ini tidak tahu dia sedang menantang pemilik sah perusahaan tempatnya bekerja!",
+    "naskah_voiceover_lengkap": "Bima tampak sederhana sebagai penjual bakso, tapi di balik gerobaknya tersimpan rahasia besar. Saat Riko, seorang manajer arogan, dengan sengaja menendang kuah kaldu Bima dan menghinanya dengan uang receh, Riko merasa berada di atas angin. Namun karma datang seketika. Iring-iringan mobil mewah tiba, dan seluruh jajaran direksi membungkuk hormat kepada Bima, sang pewaris tunggal Mahardika Group. Seketika itu juga, Bima memecat Riko dan mencabut seluruh proyeknya hingga pria arogan tersebut jatuh miskin dan memohon di kaki Bima. Bima hanya tersenyum tenang, mengabaikannya, dan membagikan baksonya gratis untuk kebahagiaan sesama.",
+    "timeline": [
+      {
+        "detik": "00:00-00:06",
+        "dialog_narasi": "Riko memarkir mobil mewahnya sembarangan, menghalangi gerobak bakso sederhana milik Bima.",
+        "visual_aksi": "Riko dan kekasihnya, Siska, turun dari mobil mewah dengan gaya angkuh di depan gerobak Bima.",
+        "teks_layar": "JANGAN LIHAT ORANG DARI GEROBAKNYA!"
+      },
+      {
+        "detik": "00:06-00:18",
+        "dialog_narasi": "Saat Bima menegur sopan, Riko justru menendang ember cucian dan menumpahkan kuah kaldu panas ke tanah.",
+        "visual_aksi": "Riko menendang wadah air, lalu melempar uang receh ke wajah Bima sambil mencacinya habis-habisan.",
+        "teks_layar": "HINAAN PALING KETERLALUAN!"
+      },
+      {
+        "detik": "00:18-00:35",
+        "dialog_narasi": "Tiba-tiba, iring-iringan mobil mewah hitam berhenti. Para petinggi perusahaan keluar dan membungkuk hormat pada Bima.",
+        "visual_aksi": "Sekelompok eksekutif berjas rapi menghampiri Bima, menyerahkan jas mahal dan dokumen kepemilikan kawasan elit.",
+        "teks_layar": "PLOT TWIST: PEWARIS TRILIUNAN!"
+      },
+      {
+        "detik": "00:35-00:48",
+        "dialog_narasi": "Bima adalah pemegang saham pengendali di perusahaan tempat Riko bekerja. Seketika, Riko langsung dipecat di tempat.",
+        "visual_aksi": "Riko pucat pasi dan gemetar saat asisten Bima membacakan surat pemecatan dan pembatalan seluruh proyek Riko.",
+        "teks_layar": "DISEKOLAHKAN OLEH KARMA!"
+      },
+      {
+        "detik": "00:48-01:00",
+        "dialog_narasi": "Riko mengemis di lutut Bima, namun diabaikan. Bima justru membagikan baksonya gratis kepada warga sekitar.",
+        "visual_aksi": "Riko bersujud menangis tersedu-sedu sementara Bima tersenyum ramah melayani warga yang antre bakso gratis.",
+        "teks_layar": "KEREN! KEKAYAAN SEJATI ADALAH KERENDAHAN HATI"
+      }
+    ]
+  },
+  "visual_prompts": [
+    {
+      "character_consistency": "Consistent characters: Riko (arrogant man in a sharp suit with slicked hair), Siska (stylish woman in luxury dress), Bima (humble man in a simple t-shirt and apron)",
+      "shots": [
+        {
+          "shot": 1,
+          "timecode": "00:00-00:06",
+          "prompt_en": "Vertical 9:16 cinematic shot, an arrogant rich man Riko and his girlfriend Siska stepping out of a luxury sports car, parking carelessly and blocking a humble meatball street food cart belonging to Bima. Dramatic lighting, photorealistic, 4k.",
+          "camera_motion": "Slow pan down from the luxury car to the street cart, medium shot.",
+          "sound_fx": "Car door closing, street ambiance."
+        },
+        {
+          "shot": 2,
+          "timecode": "00:06-00:18",
+          "prompt_en": "Vertical 9:16 cinematic shot, Riko angrily kicking a bucket of water and spilling hot meatball broth onto the dusty ground, then rudely throwing coins at Bima's face with a scornful expression. Tense atmosphere, photorealistic.",
+          "camera_motion": "Dynamic handheld tracking shot moving closer to the conflict.",
+          "sound_fx": "Water splashing, metallic coins clinking, angry shouting."
+        },
+        {
+          "shot": 3,
+          "timecode": "00:18-00:35",
+          "prompt_en": "Vertical 9:16 cinematic shot, a convoy of black luxury sedans arrives. A group of wealthy corporate executives in sharp suits step out and deeply bow in extreme respect toward the humble Bima. Cinematic golden hour lighting.",
+          "camera_motion": "Wide angle zooming into Bima as the executives bow.",
+          "sound_fx": "Luxury car doors closing, suspenseful dramatic music swelling."
+        },
+        {
+          "shot": 4,
+          "timecode": "00:35-00:48",
+          "prompt_en": "Vertical 9:16 cinematic shot, Riko turns pale and trembles in absolute shock while Bima's assistant hands over an immediate termination letter and contract cancellation documents. High contrast emotional drama.",
+          "camera_motion": "Close up push-in on Riko's terrified face.",
+          "sound_fx": "Paper rustling, sharp dramatic sting sound effect."
+        },
+        {
+          "shot": 5,
+          "timecode": "00:48-01:00",
+          "prompt_en": "Vertical 9:16 cinematic shot, Riko crying and begging on his knees, grabbing Bima's legs. Bima completely ignores him, smiling warmly and serving free meatballs to local residents lining up at his cart. Heartwarming ending.",
+          "camera_motion": "High angle establishing shot panning from the begging Riko to the joyful crowd.",
+          "sound_fx": "Crying, crowd cheering, uplifting emotional music."
+        }
+      ]
+    }
+  ],
+  "distribusi": {
+    "teks_thumbnail": "Mertua Hina Tukang Cuci, Nyatanya Pewaris Tunggal Triliuner!",
+    "caption_postingan": "Dihina karena cuma jadi tukang cuci mangkuk kaldu, wanita ini ternyata simpan rahasia mengejutkan! Siapa sangka mertua yang paling galak langsung sujud-sujud pas tahu identitas aslinya? 😱💸 Makanya jangan suka nilai orang dari penampilannya! Nonton kelanjutannya di bio ya! 👇✨ #DramaTriliuner #KuahKalduSangTriliuner",
+    "hashtags": [
+      "#KuahKalduSangTriliuner",
+      "#DrakorLokal",
+      "#DramaTrending",
+      "#MertuaDurhaka",
+      "#BalasDendam",
+      "#ShortMovieIndonesia",
+      "#fyp",
+      "#TikTokInformatif",
+      "#DramaViral",
+      "#PewarisKaya"
+    ]
+  }
+}

@@ -1,121 +1,110 @@
 {
-  "tanggal": "2026-12-31",
-  "jam": "14:33 WIB",
+  "tanggal": "2027-01-01",
+  "jam": "00:43 WIB",
   "mode": "AI Live Generation (Gemini)",
   "kategori": "Tukang Bakso Kaki Lima Sultan",
   "ide": {
-    "judul": "Bakso Urat Berlian",
+    "judul": "Kuah Kaldu Sang Triliuner",
     "karakter": {
-      "protagonis": "Mang Dadang, tukang bakso kaki lima yang sederhana, murah senyum, dan selalu memakai kaos oblong serta celana pendek.",
-      "antagonis": "Siska, selebgram sombong yang hobi merendahkan rakyat kecil demi konten media sosial."
+      "protagonis": "Bima, pria bersahaja penjual bakso gerobak kaki lima yang ternyata pewaris tunggal konsorsium bisnis Mahardika Group.",
+      "antagonis": "Riko, manajer arogan dari perusahaan properti ternama, beserta kekasihnya yang matre, Siska."
     },
-    "situasi_penghinaan": "Siska tidak sengaja menabrak gerobak bakso Mang Dadang hingga tumpah. Alih-alih ganti rugi, Siska malah memaki-maki, mengusir Mang Dadang, dan menyiram sisa mangkuk bakso ke kaki Mang Dadang sambil merekamnya untuk konten 'pengusiran gelandangan'.",
-    "plot_twist": "Keesokan harinya, Siska datang ke sebuah jamuan lelang perhiasan eksklusif untuk kalangan ultra-kaya demi mencari investor. Betapa terkejutnya Siska saat melihat Mang Dadang hadir bukan sebagai tamu biasa, melainkan sebagai pemilik tunggal gedung hotel bintang lima tempat acara itu berlangsung sekaligus pemilik saham mayoritas dari brand-brand mewah yang diandalkan Siska.",
-    "ending": "Mang Dadang membatalkan seluruh kerja sama bisnis keluarga Siska dalam waktu 5 detik. Siska diusir dari gedung dan harus membuat video permintaan maaf terbuka sambil berlutut di depan gerobak bakso Mang Dadang."
+    "situasi_penghinaan": "Riko memarkir mobil mewahnya sembarangan hingga menghalangi gerobak Bima. Saat Bima menegur dengan sopan, Riko justru menendang ember cucian mangkok, menumpahkan kuah panas ke tanah, dan melempar beberapa lembar uang receh ke wajah Bima sambil mencacinya sebagai manusia kotor tak berguna yang masa depannya hanya seharga pentol bakso.",
+    "plot_twist": "Iring-iringan mobil mewah hitam tiba-tiba datang dan jajaran direksi dari Mahardika Group keluar untuk membungkuk hormat kepada Bima. Asisten pribadinya menyerahkan jas serta dokumen kepemilikan kawasan elit tempat mereka berdiri, sekaligus mengungkap fakta bahwa Bima adalah pemegang saham pengendali di perusahaan tempat Riko bekerja.",
+    "ending": "Bima langsung memerintahkan pemecatan Riko di tempat dan membatalkan seluruh bonus serta proyeknya hingga Riko jatuh miskin dan mengemis ampun di lututnya. Bima mengabaikannya, lalu membagikan seluruh baksonya secara gratis kepada masyarakat sekitar sambil kembali tersenyum ramah."
   },
   "naskah": {
-    "hook_awal": "Artis sombong injak harga diri tukang bakso, berujung hancur dalam 5 detik!",
-    "naskah_voiceover_lengkap": "Mang Dadang cuma pedagang bakso sederhana, tapi Siska si selebgram tega menumpahkan gerobaknya dan menyiram kakinya demi konten. Siska bahkan mengusirnya seperti gelandangan. Tapi siapa sangka, keesokan harinya di lelang eksklusif, Mang Dadang ternyata pemilik tunggal hotel bintang lima dan bos besar brand mewah tempat Siska mencari investor. Hanya dalam 5 detik, Mang Dadang memutus semua kontrak keluarga Siska. Siska pun diusir dan terpaksa berlutut meminta maaf di depan gerobak bakso.",
+    "hook_awal": "Menghina penjual bakso demi pamer kekayaan, pria arogan ini tidak tahu dia sedang menantang pemilik sah perusahaan tempatnya bekerja!",
+    "naskah_voiceover_lengkap": "Bima tampak sederhana sebagai penjual bakso, tapi di balik gerobaknya tersimpan rahasia besar. Saat Riko, seorang manajer arogan, dengan sengaja menendang kuah kaldu Bima dan menghinanya dengan uang receh, Riko merasa berada di atas angin. Namun karma datang seketika. Iring-iringan mobil mewah tiba, dan seluruh jajaran direksi membungkuk hormat kepada Bima, sang pewaris tunggal Mahardika Group. Seketika itu juga, Bima memecat Riko dan mencabut seluruh proyeknya hingga pria arogan tersebut jatuh miskin dan memohon di kaki Bima. Bima hanya tersenyum tenang, mengabaikannya, dan membagikan baksonya gratis untuk kebahagiaan sesama.",
     "timeline": [
       {
         "detik": "00:00-00:06",
-        "dialog_narasi": "Mang Dadang cuma pedagang bakso sederhana, tapi Siska si selebgram tega menghinanya demi konten.",
-        "visual_aksi": "Siska menabrak gerobak Mang Dadang hingga tumpah, lalu memaki dan menyiram sisa kuah ke kaki Mang Dadang sambil merekam.",
-        "teks_layار": "HINA TUKANG BAKSO DEMI KONTEN!"
+        "dialog_narasi": "Riko memarkir mobil mewahnya sembarangan, menghalangi gerobak bakso sederhana milik Bima.",
+        "visual_aksi": "Riko dan kekasihnya, Siska, turun dari mobil mewah dengan gaya angkuh di depan gerobak Bima.",
+        "teks_layar": "JANGAN LIHAT ORANG DARI GEROBAKNYA!"
       },
       {
-        "detik": "00:06-00:15",
-        "dialog_narasi": "Alih-alih ganti rugi, Siska mengusir Mang Dadang dengan sombongnya.",
-        "visual_aksi": "Siska mendorong Mang Dadang dan melenggang pergi dengan gaya angkuh sambil tertawa bersama kamera HP-nya.",
-        "teks_layار": "MENGUSIR RAKYAT KECIL"
+        "detik": "00:06-00:18",
+        "dialog_narasi": "Saat Bima menegur sopan, Riko justru menendang ember cucian dan menumpahkan kuah kaldu panas ke tanah.",
+        "visual_aksi": "Riko menendang wadah air, lalu melempar uang receh ke wajah Bima sambil mencacinya habis-habisan.",
+        "teks_layar": "HINAAN PALING KETERLALUAN!"
       },
       {
-        "detik": "00:15-00:25",
-        "dialog_narasi": "Keesokan harinya, Siska datang ke lelang perhiasan eksklusif demi mencari investor kaya.",
-        "visual_aksi": "Siska berpakaian mewah, masuk ke ballroom hotel bintang lima yang megah, menebar senyum kepada para elite.",
-        "teks_layار": "BURU INVESTOR KAYA"
+        "detik": "00:18-00:35",
+        "dialog_narasi": "Tiba-tiba, iring-iringan mobil mewah hitam berhenti. Para petinggi perusahaan keluar dan membungkuk hormat pada Bima.",
+        "visual_aksi": "Sekelompok eksekutif berjas rapi menghampiri Bima, menyerahkan jas mahal dan dokumen kepemilikan kawasan elit.",
+        "teks_layar": "PLOT TWIST: PEWARIS TRILIUNAN!"
       },
       {
-        "detik": "00:25-00:40",
-        "dialog_narasi": "Betapa terkejutnya Siska saat tahu siapa pemilik gedung dan brand mewah ini sebenarnya.",
-        "visual_aksi": "Mang Dadang muncul memakai jas rapi, disambut hormat oleh seluruh direktur, lalu menatap tajam ke arah Siska.",
-        "teks_layار": "PLOT TWIST: PEMILIK ASLI!"
+        "detik": "00:35-00:48",
+        "dialog_narasi": "Bima adalah pemegang saham pengendali di perusahaan tempat Riko bekerja. Seketika, Riko langsung dipecat di tempat.",
+        "visual_aksi": "Riko pucat pasi dan gemetar saat asisten Bima membacakan surat pemecatan dan pembatalan seluruh proyek Riko.",
+        "teks_layar": "DISEKOLAHKAN OLEH KARMA!"
       },
       {
-        "detik": "00:40-00:52",
-        "dialog_narasi": "Hanya dalam 5 detik, Mang Dadang membatalkan seluruh kerja sama bisnis keluarga Siska!",
-        "visual_aksi": "Mang Dadang menjentikkan jari dan memberi isyarat pada bodyguard untuk menyeret Siska keluar gedung.",
-        "teks_layار": "BANGKRUT DALAM 5 DETIK"
-      },
-      {
-        "detik": "00:52-01:00",
-        "dialog_narasi": "Karma instan! Siska harus berlutut menangis meminta maaf di depan gerobak bakso Mang Dadang.",
-        "visual_aksi": "Siska bersimpuh sambil menangis memegang HP, membuat video permintaan maaf di samping Mang Dadang yang tetap santai.",
-        "teks_layار": "AKHIRNYA: BERLUTUT MINTA MAAF!"
+        "detik": "00:48-01:00",
+        "dialog_narasi": "Riko mengemis di lutut Bima, namun diabaikan. Bima justru membagikan baksonya gratis kepada warga sekitar.",
+        "visual_aksi": "Riko bersujud menangis tersedu-sedu sementara Bima tersenyum ramah melayani warga yang antre bakso gratis.",
+        "teks_layar": "KEREN! KEKAYAAN SEJATI ADALAH KERENDAHAN HATI"
       }
     ]
   },
-  "visual_prompts": {
-    "character_consistency": "Consistent characters: Mang Dadang, an older humble man with weathered face, wearing a simple vendor shirt changing into an expensive tailored suit; Siska, a trendy arrogant young female influencer with full makeup and stylish outfits.",
-    "shots": [
-      {
-        "shot": 1,
-        "timecode": "00:00-00:06",
-        "prompt_en": "Vertical 9:16 video, cinematic drama style. An arrogant young female influencer deliberately knocking over a simple street food cart, spilling meatball broth, then pouring the remaining broth onto an old humble vendor's feet while holding her smartphone to record a video. Dramatic lighting, emotional tension.",
-        "camera_motion": "Dynamic handheld camera tracking the action closely, fast zoom on the spilling bowl.",
-        "sound_fx": "Sound of ceramic breaking, spilling broth, and cruel laughter."
-      },
-      {
-        "shot": 2,
-        "timecode": "00:06-00:15",
-        "prompt_en": "Vertical 9:16 video, cinematic drama style. The arrogant female influencer aggressively shoving the old humble vendor, then walking away with an arrogant swagger, laughing directly into her smartphone front camera. Urban street background, daylight.",
-        "camera_motion": "Medium shot panning with the influencer as she walks away proudly.",
-        "sound_fx": "Harsh pushing sound, mocking laughter, and smartphone camera shutter click."
-      },
-      {
-        "shot": 3,
-        "timecode": "00:15-00:25",
-        "prompt_en": "Vertical 9:16 video, cinematic luxury style. The stylish female influencer dressed in an expensive glamorous gown, walking confidently into a luxurious five-star hotel ballroom for an exclusive jewelry auction, flashing smiles at wealthy elites. Golden hour lighting, elegant atmosphere.",
-        "camera_motion": "Slow-motion tracking shot moving backward in front of the influencer, emphasizing her grand entrance.",
-        "sound_fx": "Chic ballroom ambient chatter and soft classical background music."
-      },
-      {
-        "shot": 4,
-        "timecode": "00:25-00:40",
-        "prompt_en": "Vertical 9:16 video, cinematic drama style. The old humble vendor from before is now transformed, wearing an expensive, impeccably tailored dark suit. He is greeted with deep bows and utmost respect by a row of corporate directors, turning his head to shoot a cold, piercing glare directly at the shocked female influencer. Luxurious modern interior.",
-        "camera_motion": "Dramatic push-in close up on the vendor's stern face, then rack focus to the influencer's horrified expression.",
-        "sound_fx": "Stinger sound effect, sudden bass drop, gasps from the crowd."
-      },
-      {
-        "shot": 5,
-        "timecode": "00:40-00:52",
-        "prompt_en": "Vertical 9:16 video, cinematic drama style. The wealthy man in the tailored suit snaps his fingers with an authoritative gesture, motioning to two stern bodyguards who immediately grab the panicked female influencer by the arms to drag her out of the luxurious building.",
-        "camera_motion": "Rapid pan following the bodyguards dragging the influencer away from the center frame.",
-        "sound_fx": "Finger snap sound, echoing footsteps, and frantic screaming."
-      },
-      {
-        "shot": 6,
-        "timecode": "00:52-01:00",
-        "prompt_en": "Vertical 9:16 video, cinematic drama style. The distressed female influencer is kneeling and crying on the pavement next to a simple street food cart, holding her smartphone to record a tearful public apology. The vendor stands calmly beside her, unbothered, wiping down his clean cart.",
-        "camera_motion": "High angle shot looking down at the kneeling influencer, slowly pulling back to reveal the peaceful vendor.",
-        "sound_fx": "Sobbing, soft street ambience, and camera notification chimes."
-      }
-    ]
-  },
+  "visual_prompts": [
+    {
+      "character_consistency": "Consistent characters: Riko (arrogant man in a sharp suit with slicked hair), Siska (stylish woman in luxury dress), Bima (humble man in a simple t-shirt and apron)",
+      "shots": [
+        {
+          "shot": 1,
+          "timecode": "00:00-00:06",
+          "prompt_en": "Vertical 9:16 cinematic shot, an arrogant rich man Riko and his girlfriend Siska stepping out of a luxury sports car, parking carelessly and blocking a humble meatball street food cart belonging to Bima. Dramatic lighting, photorealistic, 4k.",
+          "camera_motion": "Slow pan down from the luxury car to the street cart, medium shot.",
+          "sound_fx": "Car door closing, street ambiance."
+        },
+        {
+          "shot": 2,
+          "timecode": "00:06-00:18",
+          "prompt_en": "Vertical 9:16 cinematic shot, Riko angrily kicking a bucket of water and spilling hot meatball broth onto the dusty ground, then rudely throwing coins at Bima's face with a scornful expression. Tense atmosphere, photorealistic.",
+          "camera_motion": "Dynamic handheld tracking shot moving closer to the conflict.",
+          "sound_fx": "Water splashing, metallic coins clinking, angry shouting."
+        },
+        {
+          "shot": 3,
+          "timecode": "00:18-00:35",
+          "prompt_en": "Vertical 9:16 cinematic shot, a convoy of black luxury sedans arrives. A group of wealthy corporate executives in sharp suits step out and deeply bow in extreme respect toward the humble Bima. Cinematic golden hour lighting.",
+          "camera_motion": "Wide angle zooming into Bima as the executives bow.",
+          "sound_fx": "Luxury car doors closing, suspenseful dramatic music swelling."
+        },
+        {
+          "shot": 4,
+          "timecode": "00:35-00:48",
+          "prompt_en": "Vertical 9:16 cinematic shot, Riko turns pale and trembles in absolute shock while Bima's assistant hands over an immediate termination letter and contract cancellation documents. High contrast emotional drama.",
+          "camera_motion": "Close up push-in on Riko's terrified face.",
+          "sound_fx": "Paper rustling, sharp dramatic sting sound effect."
+        },
+        {
+          "shot": 5,
+          "timecode": "00:48-01:00",
+          "prompt_en": "Vertical 9:16 cinematic shot, Riko crying and begging on his knees, grabbing Bima's legs. Bima completely ignores him, smiling warmly and serving free meatballs to local residents lining up at his cart. Heartwarming ending.",
+          "camera_motion": "High angle establishing shot panning from the begging Riko to the joyful crowd.",
+          "sound_fx": "Crying, crowd cheering, uplifting emotional music."
+        }
+      ]
+    }
+  ],
   "distribusi": {
-    "teks_thumbnail": "BAKSO BERURIAT BERLIAN?! JUALANNYA MALAH BIKIN WARGA GEMPAR!",
-    "caption_postingan": "Niatnya cuma jualan bakso urat biar laris, eh pembelinya malah nemuin BERLIAN ASLI di dalam bakso! 😱 Seketika hidup pedagang miskin ini berubah jadi kaya raya, tapi malapetaka juga ikut datang... Siapa sebenarnya yang taruh berlian itu?! Tonton kelanjutan drama 'Bakso Urat Berlian' sekarang juga! 🍜💎✨ #DramaIndonesia #BaksoUratBerlian #FullEpisode",
+    "teks_thumbnail": "Mertua Hina Tukang Cuci, Nyatanya Pewaris Tunggal Triliuner!",
+    "caption_postingan": "Dihina karena cuma jadi tukang cuci mangkuk kaldu, wanita ini ternyata simpan rahasia mengejutkan! Siapa sangka mertua yang paling galak langsung sujud-sujud pas tahu identitas aslinya? 😱💸 Makanya jangan suka nilai orang dari penampilannya! Nonton kelanjutannya di bio ya! 👇✨ #DramaTriliuner #KuahKalduSangTriliuner",
     "hashtags": [
-      "BaksoUratBerlian",
-      "DramaIndonesia",
-      "ShortsDrama",
-      "FypTikTok",
-      "DramaViral",
-      "CeritaRakyat",
-      "BioskopMini",
-      "DramaTragedi",
-      "RekomendasiFilm",
-      "NontonDrama"
+      "#KuahKalduSangTriliuner",
+      "#DrakorLokal",
+      "#DramaTrending",
+      "#MertuaDurhaka",
+      "#BalasDendam",
+      "#ShortMovieIndonesia",
+      "#fyp",
+      "#TikTokInformatif",
+      "#DramaViral",
+      "#PewarisKaya"
     ]
   }
 }
