@@ -1,0 +1,121 @@
+{
+  "tanggal": "2027-01-02",
+  "jam": "00:57 WIB",
+  "mode": "AI Live Generation (Gemini)",
+  "kategori": "POV Warteg / Angkringan",
+  "ide": {
+    "judul": "Sultan Tempe Orek: Bos Besar di Balik Kaos Lusuh",
+    "karakter": {
+      "protagonis": "Aris (35 tahun), pria santai berkaos oblong pudar dan bersandal jepit yang terlihat menghitung recehan di warteg.",
+      "antagonis": "Rendy (26 tahun), eksekutif muda necis yang arogan, gemar pamer kunci mobil mewah dan meremehkan orang kecil."
+    },
+    "situasi_penghinaan": "Saat Aris sibuk menghitung uang koin untuk membayar nasi tempe orek dan sayur lodeh, Rendy mendesaknya dengan kasar, melempar uang seratus ribu ke muka Aris, lalu menghinanya sebagai sampah masyarakat yang bikin sempit dan kumuh warteg.",
+    "plot_twist": "Sekretaris berstelan jas masuk ke warteg membawakan tablet untuk tanda tangan dokumen darurat, mengungkap bahwa Aris sengaja makan di warteg nostalgia itu karena ia adalah pemilik kawasan perkantoran elit di seberang jalan sekaligus pemilik perusahaan tempat Rendy bekerja.",
+    "ending": "Rendy gemetar dan berlutut memohon ampun saat ponselnya berdering dengan kabar pemecatan langsung dari direktur utama, sementara Aris dengan tenang menyerahkan uang lemparan Rendy kepada pemilik warteg sebagai sedekah lalu pergi dijemput konvoi mobil kepresidenan."
+  },
+  "naskah": {
+    "hook_awal": "Dilempar uang dan dihina gembel di warteg, pria berkaos lusuh ini ternyata pemilik gedung pencakar langit tempat si sombong bekerja!",
+    "naskah_voiceover_lengkap": "Jangan pernah menilai naga dari sisiknya yang lusuh. Saat asyik bernostalgia makan tempe orek sambil menghitung uang receh, Aris justru dipermalukan oleh seorang eksekutif muda arogan bernama Rendy. Lembaran seratus ribu melayang tepat ke wajah Aris, disertai hinaan bahwa ia hanyalah sampah masyarakat pengotor warteg. Namun tawa congkak Rendy seketika lenyap saat sekretaris berjas mewah tiba-tiba menerobos masuk, berlutut hormat, dan meminta tanda tangan sang pemilik seluruh kawasan perkantoran elit. Seketika, telepon Rendy berdering membawa vonis pemecatan mutlak. Aris tersenyum tenang, menyerahkan uang hinaan itu untuk sedekah pemilik warteg, lalu melangkah santai menuju deretan mobil mewah pengawalnya. Si sombong pun tersungkur memohon ampun di atas lantai warteg yang basah.",
+    "timeline": [
+      {
+        "detik": "00:00-00:07",
+        "dialog_narasi": "Rendy: 'Heh gembel! Cuma beli tempe orek aja lama banget ngitung receh! Bikin sempit warteg aja lu!'",
+        "visual_aksi": "Close-up tangan Aris yang menyusun uang koin di etalase warteg. Rendy mendobrak meja dengan kunci mobil BMW dan menatap jijik pakaian pudar Aris.",
+        "teks_layar": "DIHINA GEMBEL DI WARTEG!"
+      },
+      {
+        "detik": "00:08-00:16",
+        "dialog_narasi": "Rendy: 'Nih seratus ribu buat lu! Makan tuh kembaliannya, sampah masyarakat kayak lu gak pantes ada di depan gue!'",
+        "visual_aksi": "Rendy melempar selembar uang Rp 100.000 ke wajah Aris. Pemilik warteg dan pelanggan lain terkesiap tegang. Aris hanya menatap uang itu dengan ekspresi sangat tenang.",
+        "teks_layar": "DILEMPAR DUIT KARENA KAOS LUSUH"
+      },
+      {
+        "detik": "00:17-00:28",
+        "dialog_narasi": "Sekretaris: 'Permisi, Pak Aris! Maaf mengganggu waktu santai Bapak. Dokumen akuisisi kawasan seberang butuh tanda tangan darurat Anda sekarang.'",
+        "visual_aksi": "Dua pria berbadan tegap membukakan pintu warteg. Seorang sekretaris elegan berjas rapi melangkah masuk, membungkuk 90 derajat di depan Aris sambil menyodorkan tablet digital.",
+        "teks_layar": "PLOT TWIST: SANG BOS BESAR!"
+      },
+      {
+        "detik": "00:29-00:40",
+        "dialog_narasi": "Rendy: 'B... Bu Maya? Sekretaris Utama Holding? Ke-kenapa manggil gembel ini Pak Aris?!'",
+        "visual_aksi": "Wajah Rendy pucat pasi, kunci mobilnya terlepas dan jatuh ke lantai. Aris menandatangani dokumen di tablet dengan gerakan santai lalu menatap Rendy dengan senyum tipis.",
+        "teks_layar": "TERNYATA PEMILIK KAWASAN ELIT!"
+      },
+      {
+        "detik": "00:41-00:50",
+        "dialog_narasi": "Telepon Rendy: 'Halo Rendy, Anda dipecat tidak hormat atas perintah langsung pemilik holding! Blacklist seluruh industri!'\nRendy: 'Pak Aris, ampun Pak! Saya khilaf!'",
+        "visual_aksi": "Ponsel Rendy berdering keras di loudspeaker. Rendy jatuh berlutut di lantai warteg, merapatkan kedua tangan memohon ampun dengan mata berkaca-kaca.",
+        "teks_layar": "LANGSUNG DIPECAT & DIBLACKLIST!"
+      },
+      {
+        "detik": "00:51-01:00",
+        "dialog_narasi": "Aris: 'Ibu warteg, seratus ribu ini buat sedekah ya. Makanan Ibu tetap yang terbaik.'",
+        "visual_aksi": "Aris mengambil uang 100 ribu di lantai, memberikannya ke kasir warteg sambil tersenyum ramah, lalu berjalan santai keluar menuju iring-iringan konvoi Alphard hitam berpelat dinas khusus.",
+        "teks_layar": "JANGAN PERNAH MERENDAHKAN ORANG LAIN!"
+      }
+    ]
+  },
+  "visual_prompts": {
+    "character_consistency": "Consistent characters: Aris (a wealthy billionaire in disguise, wearing a faded casual t-shirt, calm demeanor, short dark hair), Rendy (an arrogant man in a trendy jacket, sleek hairstyle, holding BMW car keys, expressive panicked face), Maya (an elegant female secretary in a sharp business suit).",
+    "shots": [
+      {
+        "shot": 1,
+        "timecode": "00:00-00:07",
+        "prompt_en": "Vertical 9:16 cinematic close-up shot inside a local Indonesian warteg. A man in a faded t-shirt carefully stacking loose coins on the glass counter. An arrogant man in a stylish jacket slams his hand holding BMW keys on the wooden table, glaring with disgust. Dramatic lighting, gritty realistic textures.",
+        "camera_motion": "Slow push-in on the hands stacking coins, then quick tilt up to the angry face.",
+        "sound_fx": "Sound of coins clinking, loud table slam."
+      },
+      {
+        "shot": 2,
+        "timecode": "00:08-00:16",
+        "prompt_en": "Vertical 9:16 medium shot in a cramped warteg. An arrogant man throws a hundred thousand rupiah banknote directly into the face of a calm man wearing a faded shirt. Other customers gasp in shock in the blurry background. High tension, dramatic expression.",
+        "camera_motion": "Dynamic slow motion as the money flies toward the camera.",
+        "sound_fx": "Sharp whoosh sound and gasping crowd."
+      },
+      {
+        "shot": 3,
+        "timecode": "00:17-00:28",
+        "prompt_en": "Vertical 9:16 wide shot. Two burly bodyguards open the warteg door. An elegant female secretary in a sharp formal business suit walks in, immediately bowing 90 degrees respectfully toward the man in the faded shirt, handing him a digital tablet. Cinematic lighting, sharp focus.",
+        "camera_motion": "Panning down from the bodyguards to the bowing secretary.",
+        "sound_fx": "Door creaking open, footsteps, respectful bowing murmur."
+      },
+      {
+        "shot": 4,
+        "timecode": "00:29-00:40",
+        "prompt_en": "Vertical 9:16 medium close-up. The arrogant man's face turns completely pale, eyes wide in utter terror, his luxury car keys slipping and dropping to the floor. The man in the faded shirt calmly signs on the digital tablet with a subtle, confident smirk. Dramatic rim lighting.",
+        "camera_motion": "Rapid zoom in on the terrified face, then dropping down following the falling keys.",
+        "sound_fx": "Metallic clatter of keys hitting the ceramic floor."
+      },
+      {
+        "shot": 5,
+        "timecode": "00:41-00:50",
+        "prompt_en": "Vertical 9:16 medium shot. The arrogant man drops heavily to his knees on the warteg floor, holding his ringing smartphone near his ear, begging with teary eyes and clasped hands. Desperate and pathetic expression.",
+        "camera_motion": "Slight handheld shake for emotional intensity, orbiting around the kneeling man.",
+        "sound_fx": "Loud smartphone ringing and desperate crying voice."
+      },
+      {
+        "shot": 6,
+        "timecode": "00:51-01:00",
+        "prompt_en": "Vertical 9:16 cinematic wide outdoor shot. The calm billionaire in the faded shirt hands a banknote to the smiling warteg owner, then walks out casually toward a luxurious convoy of black Alphard vans with special government license plates parked on the street.",
+        "camera_motion": "Tracking shot following the man walking outside into the bright daylight.",
+        "sound_fx": "Calm inspiring background music, car door closing."
+      }
+    ]
+  },
+  "distribusi": {
+    "teks_thumbnail": "DIHINA KARENA KAOS LUSUH?! PAS BUKA DOMPET SEMUA LANGSUNG SUJUD!",
+    "caption_postingan": "Jangan pernah nilai orang cuma dari penampilannya! Dikira gembel cuma gara-gara makan tempe orek dan pake baju robek, pas bos aslinya nunjukin siapa dia sebenarnya, langsung pada pucat kedinginan! 😱🔥 Tonton sampai habis buat lihat pembalasan paling memuaskan. Menurut kalian, pelayan sombong kayak gini enaknya langsung dipecat apa diapain?",
+    "hashtags": [
+      "#dramapendek",
+      "#dramatiktok",
+      "#sultantempeorek",
+      "#bosmenyamar",
+      "#undercoverboss",
+      "#dramaindonesia",
+      "#alurcerita",
+      "#drama",
+      "#viral",
+      "#fyp"
+    ]
+  }
+}

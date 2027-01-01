@@ -1,129 +1,121 @@
 {
-  "tanggal": "2027-01-01",
-  "jam": "14:46 WIB",
+  "tanggal": "2027-01-02",
+  "jam": "00:57 WIB",
   "mode": "AI Live Generation (Gemini)",
-  "kategori": "Tukang Bakso Kaki Lima Sultan",
+  "kategori": "POV Warteg / Angkringan",
   "ide": {
-    "judul": "Bakso Urat Berlian",
+    "judul": "Sultan Tempe Orek: Bos Besar di Balik Kaos Lusuh",
     "karakter": {
-      "protagonis": "Bram, seorang tukang bakso keliling berpakaian sederhana yang selalu ramah dan murah senyum.",
-      "antagonis": "Siska, pelanggan sombong yang berprofesi sebagai selebgram dan sering merendahkan rakyat kecil."
+      "protagonis": "Aris (35 tahun), pria santai berkaos oblong pudar dan bersandal jepit yang terlihat menghitung recehan di warteg.",
+      "antagonis": "Rendy (26 tahun), eksekutif muda necis yang arogan, gemar pamer kunci mobil mewah dan meremehkan orang kecil."
     },
-    "situasi_penghinaan": "Siska tidak sengaja menumpahkan mangkuk bakso Bram karena jijik dan menuduh bakso tersebut menggunakan bahan murahan, lalu menghina Bram habis-habisan di depan umum serta merekamnya untuk konten media sosial.",
-    "plot_twist": "Saat satpam mal datang untuk mengusir Bram, sang pemilik gedung mewah tersebut datang dan langsung bersujud mencium tangan Bram karena Bram adalah pemegang saham mayoritas dan pemilik asli seluruh kawasan niaga elit tersebut.",
-    "ending": "Siska ketakutan dan meminta maaf sambil bersujud setelah tahu siapa Bram sebenarnya, namun Bram hanya tersenyum, membelikan Siska seporsi bakso, lalu pergi meninggalkan kartu nama khusus."
+    "situasi_penghinaan": "Saat Aris sibuk menghitung uang koin untuk membayar nasi tempe orek dan sayur lodeh, Rendy mendesaknya dengan kasar, melempar uang seratus ribu ke muka Aris, lalu menghinanya sebagai sampah masyarakat yang bikin sempit dan kumuh warteg.",
+    "plot_twist": "Sekretaris berstelan jas masuk ke warteg membawakan tablet untuk tanda tangan dokumen darurat, mengungkap bahwa Aris sengaja makan di warteg nostalgia itu karena ia adalah pemilik kawasan perkantoran elit di seberang jalan sekaligus pemilik perusahaan tempat Rendy bekerja.",
+    "ending": "Rendy gemetar dan berlutut memohon ampun saat ponselnya berdering dengan kabar pemecatan langsung dari direktur utama, sementara Aris dengan tenang menyerahkan uang lemparan Rendy kepada pemilik warteg sebagai sedekah lalu pergi dijemput konvoi mobil kepresidenan."
   },
   "naskah": {
-    "hook_awal": "Artis sosmed sombong ini jijik sama bakso gerobak, tapi langsung lemas saat tahu pemilik mal ini adalah tukang bakso keliling!",
-    "naskah_voiceover_lengkap": "Bram si tukang bakso keliling selalu ramah pada siapa saja. Suatu hari, Siska, seorang selebgram sombong, sengaja menumpahkan mangkuk bakso Bram karena jijik dan merekamnya untuk konten sambil menghina habis-habisan. Saat satpam datang untuk mengusir Bram, tiba-tiba pemilik gedung mewah itu datang, berlari, dan langsung bersujud mencium tangan Bram! Ternyata, Bram adalah pemegang saham mayoritas dan pemilik asli seluruh kawasan niaga elit ini. Siska yang ketakutan langsung bersujud meminta maaf. Bram hanya tersenyum, membelikan Siska seporsi bakso, lalu pergi meninggalkan kartu nama khusus.",
+    "hook_awal": "Dilempar uang dan dihina gembel di warteg, pria berkaos lusuh ini ternyata pemilik gedung pencakar langit tempat si sombong bekerja!",
+    "naskah_voiceover_lengkap": "Jangan pernah menilai naga dari sisiknya yang lusuh. Saat asyik bernostalgia makan tempe orek sambil menghitung uang receh, Aris justru dipermalukan oleh seorang eksekutif muda arogan bernama Rendy. Lembaran seratus ribu melayang tepat ke wajah Aris, disertai hinaan bahwa ia hanyalah sampah masyarakat pengotor warteg. Namun tawa congkak Rendy seketika lenyap saat sekretaris berjas mewah tiba-tiba menerobos masuk, berlutut hormat, dan meminta tanda tangan sang pemilik seluruh kawasan perkantoran elit. Seketika, telepon Rendy berdering membawa vonis pemecatan mutlak. Aris tersenyum tenang, menyerahkan uang hinaan itu untuk sedekah pemilik warteg, lalu melangkah santai menuju deretan mobil mewah pengawalnya. Si sombong pun tersungkur memohon ampun di atas lantai warteg yang basah.",
     "timeline": [
       {
-        "detik": "00:00-00:06",
-        "dialog_narasi": "Bram si tukang bakso keliling selalu ramah pada siapa saja.",
-        "visual_aksi": "Bram tersenyum ramah melayani pembeli di pinggir jalan dengan gerobaknya yang sederhana.",
-        "teks_layar": "Bakso Urat Berlian"
+        "detik": "00:00-00:07",
+        "dialog_narasi": "Rendy: 'Heh gembel! Cuma beli tempe orek aja lama banget ngitung receh! Bikin sempit warteg aja lu!'",
+        "visual_aksi": "Close-up tangan Aris yang menyusun uang koin di etalase warteg. Rendy mendobrak meja dengan kunci mobil BMW dan menatap jijik pakaian pudar Aris.",
+        "teks_layar": "DIHINA GEMBEL DI WARTEG!"
       },
       {
-        "detik": "00:06-00:15",
-        "dialog_narasi": "Suatu hari, Siska, seorang selebgram sombong, sengaja menumpahkan mangkuk bakso Bram.",
-        "visual_aksi": "Siska menepis mangkuk bakso dengan jijik hingga tumpah ke lantai, lalu memasang muka meremehkan.",
-        "teks_layar": "Jijik!"
+        "detik": "00:08-00:16",
+        "dialog_narasi": "Rendy: 'Nih seratus ribu buat lu! Makan tuh kembaliannya, sampah masyarakat kayak lu gak pantes ada di depan gue!'",
+        "visual_aksi": "Rendy melempar selembar uang Rp 100.000 ke wajah Aris. Pemilik warteg dan pelanggan lain terkesiap tegang. Aris hanya menatap uang itu dengan ekspresi sangat tenang.",
+        "teks_layar": "DILEMPAR DUIT KARENA KAOS LUSUH"
       },
       {
-        "detik": "00:15-00:25",
-        "dialog_narasi": "Ia menuduh bakso itu murahan dan menghina Bram habis-habisan untuk konten media sosialnya.",
-        "visual_aksi": "Siska menunjuk-nunjuk wajah Bram sambil merekam menggunakan ponselnya, sementara orang-orang sekitar melihat."
+        "detik": "00:17-00:28",
+        "dialog_narasi": "Sekretaris: 'Permisi, Pak Aris! Maaf mengganggu waktu santai Bapak. Dokumen akuisisi kawasan seberang butuh tanda tangan darurat Anda sekarang.'",
+        "visual_aksi": "Dua pria berbadan tegap membukakan pintu warteg. Seorang sekretaris elegan berjas rapi melangkah masuk, membungkuk 90 derajat di depan Aris sambil menyodorkan tablet digital.",
+        "teks_layar": "PLOT TWIST: SANG BOS BESAR!"
       },
       {
-        "detik": "00:25-00:35",
-        "dialog_narasi": "Saat satpam mal datang untuk mengusir Bram, hal tak terduga terjadi.",
-        "visual_aksi": "Satpam datang dan menarik kerah baju Bram dengan kasar, menyuruhnya pergi dari kawasan elit tersebut."
+        "detik": "00:29-00:40",
+        "dialog_narasi": "Rendy: 'B... Bu Maya? Sekretaris Utama Holding? Ke-kenapa manggil gembel ini Pak Aris?!'",
+        "visual_aksi": "Wajah Rendy pucat pasi, kunci mobilnya terlepas dan jatuh ke lantai. Aris menandatangani dokumen di tablet dengan gerakan santai lalu menatap Rendy dengan senyum tipis.",
+        "teks_layar": "TERNYATA PEMILIK KAWASAN ELIT!"
       },
       {
-        "detik": "00:35-00:48",
-        "dialog_narasi": "Pemilik gedung mewah itu datang, berlari, dan langsung bersujud mencium tangan Bram!",
-        "visual_aksi": "Bos besar berjas rapi menerobos kerumunan, mengabaikan satpam, lalu bersujud dan mencium tangan Bram dengan takzim."
+        "detik": "00:41-00:50",
+        "dialog_narasi": "Telepon Rendy: 'Halo Rendy, Anda dipecat tidak hormat atas perintah langsung pemilik holding! Blacklist seluruh industri!'\nRendy: 'Pak Aris, ampun Pak! Saya khilaf!'",
+        "visual_aksi": "Ponsel Rendy berdering keras di loudspeaker. Rendy jatuh berlutut di lantai warteg, merapatkan kedua tangan memohon ampun dengan mata berkaca-kaca.",
+        "teks_layar": "LANGSUNG DIPECAT & DIBLACKLIST!"
       },
       {
-        "detik": "00:48-00:55",
-        "dialog_narasi": "Ternyata, Bram adalah pemegang saham mayoritas dan pemilik asli seluruh kawasan niaga elit ini.",
-        "visual_aksi": "Bos gedung membungkuk hormat menyerahkan dokumen kepada Bram, sementara Siska membelalakkan mata kaget."
-      },
-      {
-        "detik": "00:55-01:00",
-        "dialog_narasi": "Siska ketakutan minta maaf. Bram hanya tersenyum, memberinya seporsi bakso, dan kartu nama.",
-        "visual_aksi": "Siska bersujud ketakutan, Bram tersenyum hangat, menaruh sebungkus bakso dan kartu nama di depan Siska, lalu mendorong gerobaknya pergi."
+        "detik": "00:51-01:00",
+        "dialog_narasi": "Aris: 'Ibu warteg, seratus ribu ini buat sedekah ya. Makanan Ibu tetap yang terbaik.'",
+        "visual_aksi": "Aris mengambil uang 100 ribu di lantai, memberikannya ke kasir warteg sambil tersenyum ramah, lalu berjalan santai keluar menuju iring-iringan konvoi Alphard hitam berpelat dinas khusus.",
+        "teks_layar": "JANGAN PERNAH MERENDAHKAN ORANG LAIN!"
       }
     ]
   },
   "visual_prompts": {
-    "character_consistency": "Consistent characters: Bram, a kind-tempered, middle-aged Indonesian street meatball (bakso) vendor wearing a simple faded shirt and apron; Siska, an arrogant young female influencer dressed in trendy, flashy modern clothes with heavy makeup; and the Building Owner, an elderly wealthy man in an expensive tailored business suit.",
+    "character_consistency": "Consistent characters: Aris (a wealthy billionaire in disguise, wearing a faded casual t-shirt, calm demeanor, short dark hair), Rendy (an arrogant man in a trendy jacket, sleek hairstyle, holding BMW car keys, expressive panicked face), Maya (an elegant female secretary in a sharp business suit).",
     "shots": [
       {
         "shot": 1,
-        "timecode": "00:00-00:06",
-        "prompt_en": "Vertical 9:16 cinematic shot, Bram the friendly street food vendor smiling warmly while serving customers from his simple wooden pushcart on a busy sidewalk. Warm afternoon lighting, highly detailed, photorealistic, 4k.",
-        "camera_motion": "Slow steady zoom in on Bram's smiling face.",
-        "sound_fx": "Ambient street sounds, cheerful vendor chatter, clinking bowls."
+        "timecode": "00:00-00:07",
+        "prompt_en": "Vertical 9:16 cinematic close-up shot inside a local Indonesian warteg. A man in a faded t-shirt carefully stacking loose coins on the glass counter. An arrogant man in a stylish jacket slams his hand holding BMW keys on the wooden table, glaring with disgust. Dramatic lighting, gritty realistic textures.",
+        "camera_motion": "Slow push-in on the hands stacking coins, then quick tilt up to the angry face.",
+        "sound_fx": "Sound of coins clinking, loud table slam."
       },
       {
         "shot": 2,
-        "timecode": "00:06-00:15",
-        "prompt_en": "Vertical 9:16 dramatic shot, Siska the arrogant influencer with a look of disgust deliberately knocking over a bowl of hot meatballs from the cart onto the pavement, making a messy splash, giving a condescending smirk. Cinematic lighting.",
-        "camera_motion": "Dynamic handheld camera tracking the falling bowl.",
-        "sound_fx": "Sound of ceramic breaking, splashing broth, gasps from the crowd."
+        "timecode": "00:08-00:16",
+        "prompt_en": "Vertical 9:16 medium shot in a cramped warteg. An arrogant man throws a hundred thousand rupiah banknote directly into the face of a calm man wearing a faded shirt. Other customers gasp in shock in the blurry background. High tension, dramatic expression.",
+        "camera_motion": "Dynamic slow motion as the money flies toward the camera.",
+        "sound_fx": "Sharp whoosh sound and gasping crowd."
       },
       {
         "shot": 3,
-        "timecode": "00:15-00:25",
-        "prompt_en": "Vertical 9:16 medium shot, Siska aggressively pointing her finger at calm Bram's face while holding her smartphone up recording a video for social media, surrounded by staring onlookers in an upscale area.",
-        "camera_motion": "Push in slightly on Siska's angry expression.",
-        "sound_fx": "Camera shutter click, muffled murmurs of the crowd."
+        "timecode": "00:17-00:28",
+        "prompt_en": "Vertical 9:16 wide shot. Two burly bodyguards open the warteg door. An elegant female secretary in a sharp formal business suit walks in, immediately bowing 90 degrees respectfully toward the man in the faded shirt, handing him a digital tablet. Cinematic lighting, sharp focus.",
+        "camera_motion": "Panning down from the bodyguards to the bowing secretary.",
+        "sound_fx": "Door creaking open, footsteps, respectful bowing murmur."
       },
       {
         "shot": 4,
-        "timecode": "00:25-00:35",
-        "prompt_en": "Vertical 9:16 dramatic close-up, a stern security guard in a uniform aggressively grabbing Bram's collar, forcing him to leave the luxurious mall exterior. Bram remains calm and polite.",
-        "camera_motion": "Slight shake to emphasize the aggressive pull.",
-        "sound_fx": "Fabric ripping sound, harsh voice of the security guard."
+        "timecode": "00:29-00:40",
+        "prompt_en": "Vertical 9:16 medium close-up. The arrogant man's face turns completely pale, eyes wide in utter terror, his luxury car keys slipping and dropping to the floor. The man in the faded shirt calmly signs on the digital tablet with a subtle, confident smirk. Dramatic rim lighting.",
+        "camera_motion": "Rapid zoom in on the terrified face, then dropping down following the falling keys.",
+        "sound_fx": "Metallic clatter of keys hitting the ceramic floor."
       },
       {
         "shot": 5,
-        "timecode": "00:35-00:48",
-        "prompt_en": "Vertical 9:16 cinematic wide shot, a wealthy building owner in an elegant business suit running frantically through the crowd, completely ignoring the stunned security guard, and dramatically bowing down to kiss Bram's hand with utmost respect.",
-        "camera_motion": "Fast tracking pan following the rich boss running into the frame.",
-        "sound_fx": "Footsteps running on pavement, gasps of astonishment."
+        "timecode": "00:41-00:50",
+        "prompt_en": "Vertical 9:16 medium shot. The arrogant man drops heavily to his knees on the warteg floor, holding his ringing smartphone near his ear, begging with teary eyes and clasped hands. Desperate and pathetic expression.",
+        "camera_motion": "Slight handheld shake for emotional intensity, orbiting around the kneeling man.",
+        "sound_fx": "Loud smartphone ringing and desperate crying voice."
       },
       {
         "shot": 6,
-        "timecode": "00:48-00:55",
-        "prompt_en": "Vertical 9:16 medium shot, the wealthy boss bowing deeply and handing important corporate documents to Bram, while Siska stands in the background with her eyes wide open and mouth dropped in absolute shock.",
-        "camera_motion": "Slow pan from the shocked face of Siska to Bram.",
-        "sound_fx": "Dramatic musical swell, paper rustling."
-      },
-      {
-        "shot": 7,
-        "timecode": "00:55-01:00",
-        "prompt_en": "Vertical 9:16 emotional final shot, Siska kneeling in fear apologizing, while Bram smiles warmly, places a fresh bowl of bakso and a business card on the ground, turns around, and pushes his cart away into the sunset.",
-        "camera_motion": "Wide angle static shot fading out slowly.",
-        "sound_fx": "Soft wheels rolling on pavement, gentle uplifting cinematic music."
+        "timecode": "00:51-01:00",
+        "prompt_en": "Vertical 9:16 cinematic wide outdoor shot. The calm billionaire in the faded shirt hands a banknote to the smiling warteg owner, then walks out casually toward a luxurious convoy of black Alphard vans with special government license plates parked on the street.",
+        "camera_motion": "Tracking shot following the man walking outside into the bright daylight.",
+        "sound_fx": "Calm inspiring background music, car door closing."
       }
     ]
   },
   "distribusi": {
-    "teks_thumbnail": "BAKSO BERLIAN ASLI ATAU PALSU?! JURAGANNYA DIUSIR!",
-    "caption_postingan": "Nggak nyangka banget! Gara-gara sebutir bakso, rahasia besar juragan terbongkar! 😱 Siapa nih yang dari kemarin ikutan emosi nonton episode ini? Coba komen di bawah! 👇✨ #DramaJatuhBangun #BaksoUratBerlian",
+    "teks_thumbnail": "DIHINA KARENA KAOS LUSUH?! PAS BUKA DOMPET SEMUA LANGSUNG SUJUD!",
+    "caption_postingan": "Jangan pernah nilai orang cuma dari penampilannya! Dikira gembel cuma gara-gara makan tempe orek dan pake baju robek, pas bos aslinya nunjukin siapa dia sebenarnya, langsung pada pucat kedinginan! 😱🔥 Tonton sampai habis buat lihat pembalasan paling memuaskan. Menurut kalian, pelayan sombong kayak gini enaknya langsung dipecat apa diapain?",
     "hashtags": [
-      "#BaksoUratBerlian",
-      "#DramaIndonesia",
-      "#ShortsDrama",
-      "#DrakorLokal",
-      "#FypTikTok",
-      "#RekomendasiDrama",
-      "#DramaTrending",
-      "#KisahNyata",
-      "#ViralVideo",
-      "#NontonDrama"
+      "#dramapendek",
+      "#dramatiktok",
+      "#sultantempeorek",
+      "#bosmenyamar",
+      "#undercoverboss",
+      "#dramaindonesia",
+      "#alurcerita",
+      "#drama",
+      "#viral",
+      "#fyp"
     ]
   }
 }
