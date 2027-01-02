@@ -1,121 +1,115 @@
 {
   "tanggal": "2027-01-02",
-  "jam": "00:57 WIB",
+  "jam": "14:22 WIB",
   "mode": "AI Live Generation (Gemini)",
   "kategori": "POV Warteg / Angkringan",
   "ide": {
-    "judul": "Sultan Tempe Orek: Bos Besar di Balik Kaos Lusuh",
+    "judul": "Sultan Kopi Joss",
     "karakter": {
-      "protagonis": "Aris (35 tahun), pria santai berkaos oblong pudar dan bersandal jepit yang terlihat menghitung recehan di warteg.",
-      "antagonis": "Rendy (26 tahun), eksekutif muda necis yang arogan, gemar pamer kunci mobil mewah dan meremehkan orang kecil."
+      "protagonis": "Mang Ujang (Penjual Angkringan sederhana berkaos oblong robek)",
+      "antagonis": "Doni (Pelanggan sombong yang datang pakai mobil sport pinjaman)"
     },
-    "situasi_penghinaan": "Saat Aris sibuk menghitung uang koin untuk membayar nasi tempe orek dan sayur lodeh, Rendy mendesaknya dengan kasar, melempar uang seratus ribu ke muka Aris, lalu menghinanya sebagai sampah masyarakat yang bikin sempit dan kumuh warteg.",
-    "plot_twist": "Sekretaris berstelan jas masuk ke warteg membawakan tablet untuk tanda tangan dokumen darurat, mengungkap bahwa Aris sengaja makan di warteg nostalgia itu karena ia adalah pemilik kawasan perkantoran elit di seberang jalan sekaligus pemilik perusahaan tempat Rendy bekerja.",
-    "ending": "Rendy gemetar dan berlutut memohon ampun saat ponselnya berdering dengan kabar pemecatan langsung dari direktur utama, sementara Aris dengan tenang menyerahkan uang lemparan Rendy kepada pemilik warteg sebagai sedekah lalu pergi dijemput konvoi mobil kepresidenan."
+    "situasi_penghinaan": "Doni mengejek Mang Ujang habis-habisan karena hanya berjualan nasi kucing di pinggir jalan, lalu menghina menu angkringan sebagai makanan sampah dan mengusir Mang Ujang dari trotoar tempat mangkal.",
+    "plot_twist": "Saat Doni hendak membayar kopi jahe dan sate usus, QRIS miliknya ditolak karena saldo habis. Mang Ujang dengan santai menelepon manajer bank lokal dan menyebutkan bahwa dirinya adalah pemilik tanah serta gedung mal tempat Doni bekerja.",
+    "ending": "Doni bersujud minta ampun di emperan angkringan saat tahu Mang Ujang adalah pemilik sah mal tempat kantornya berada, sementara Mang Ujang hanya tersenyum sambil menuang segelas teh Poci."
   },
   "naskah": {
-    "hook_awal": "Dilempar uang dan dihina gembel di warteg, pria berkaos lusuh ini ternyata pemilik gedung pencakar langit tempat si sombong bekerja!",
-    "naskah_voiceover_lengkap": "Jangan pernah menilai naga dari sisiknya yang lusuh. Saat asyik bernostalgia makan tempe orek sambil menghitung uang receh, Aris justru dipermalukan oleh seorang eksekutif muda arogan bernama Rendy. Lembaran seratus ribu melayang tepat ke wajah Aris, disertai hinaan bahwa ia hanyalah sampah masyarakat pengotor warteg. Namun tawa congkak Rendy seketika lenyap saat sekretaris berjas mewah tiba-tiba menerobos masuk, berlutut hormat, dan meminta tanda tangan sang pemilik seluruh kawasan perkantoran elit. Seketika, telepon Rendy berdering membawa vonis pemecatan mutlak. Aris tersenyum tenang, menyerahkan uang hinaan itu untuk sedekah pemilik warteg, lalu melangkah santai menuju deretan mobil mewah pengawalnya. Si sombong pun tersungkur memohon ampun di atas lantai warteg yang basah.",
+    "hook_awal": "Diejek pedagang pinggir jalan, nggak tahu kalau yang punya mal tempat dia kerja!",
+    "naskah_voiceover_lengkap": "Jangan pernah meremehkan orang sederhana di pinggir jalan. Bisa jadi, dia adalah pemilik tanah tempatmu berpijak.",
     "timeline": [
       {
-        "detik": "00:00-00:07",
-        "dialog_narasi": "Rendy: 'Heh gembel! Cuma beli tempe orek aja lama banget ngitung receh! Bikin sempit warteg aja lu!'",
-        "visual_aksi": "Close-up tangan Aris yang menyusun uang koin di etalase warteg. Rendy mendobrak meja dengan kunci mobil BMW dan menatap jijik pakaian pudar Aris.",
-        "teks_layar": "DIHINA GEMBEL DI WARTEG!"
+        "detik": "00:00-00:06",
+        "dialog_narasi": "Gaya boleh mewah, tapi isi dompet siapa yang tahu?",
+        "visual_aksi": "Doni turun dari mobil sport dengan sombong, menghampiri gerobak angkringan Mang Ujang.",
+        "teks_layar": "GAYA MEWAH, DOMPET LEMAH?"
       },
       {
-        "detik": "00:08-00:16",
-        "dialog_narasi": "Rendy: 'Nih seratus ribu buat lu! Makan tuh kembaliannya, sampah masyarakat kayak lu gak pantes ada di depan gue!'",
-        "visual_aksi": "Rendy melempar selembar uang Rp 100.000 ke wajah Aris. Pemilik warteg dan pelanggan lain terkesiap tegang. Aris hanya menatap uang itu dengan ekspresi sangat tenang.",
-        "teks_layar": "DILEMPAR DUIT KARENA KAOS LUSUH"
+        "detik": "00:06-00:20",
+        "dialog_narasi": "Doni menghina Mang Ujang dan menyebut makanan angkringan adalah sampah.",
+        "visual_aksi": "Doni melotot, menepis piring sate usus, dan menyuruh Mang Ujang pindah dari trotoar.",
+        "teks_layar": "MAKANAN SAMPAH?!"
       },
       {
-        "detik": "00:17-00:28",
-        "dialog_narasi": "Sekretaris: 'Permisi, Pak Aris! Maaf mengganggu waktu santai Bapak. Dokumen akuisisi kawasan seberang butuh tanda tangan darurat Anda sekarang.'",
-        "visual_aksi": "Dua pria berbadan tegap membukakan pintu warteg. Seorang sekretaris elegan berjas rapi melangkah masuk, membungkuk 90 derajat di depan Aris sambil menyodorkan tablet digital.",
-        "teks_layar": "PLOT TWIST: SANG BOS BESAR!"
+        "detik": "00:20-00:35",
+        "dialog_narasi": "Saat mau bayar, QRIS Doni ditolak karena saldo habis.",
+        "visual_aksi": "Doni panik melihat layar ponselnya bertuliskan 'Saldo Tidak Cukup', wajahnya pucat pasi.",
+        "teks_layar": "SALDO TIDAK CUKUP!"
       },
       {
-        "detik": "00:29-00:40",
-        "dialog_narasi": "Rendy: 'B... Bu Maya? Sekretaris Utama Holding? Ke-kenapa manggil gembel ini Pak Aris?!'",
-        "visual_aksi": "Wajah Rendy pucat pasi, kunci mobilnya terlepas dan jatuh ke lantai. Aris menandatangani dokumen di tablet dengan gerakan santai lalu menatap Rendy dengan senyum tipis.",
-        "teks_layar": "TERNYATA PEMILIK KAWASAN ELIT!"
+        "detik": "00:35-00:50",
+        "dialog_narasi": "Mang Ujang dengan santai menelepon seseorang dan menyebut dirinya pemilik gedung mal tempat Doni bekerja.",
+        "visual_aksi": "Mang Ujang mengeluarkan ponsel jadul, menelepon manajer bank, sementara Doni terpaku kaget.",
+        "teks_layar": "PEMILIK GEDUNG MAL!"
       },
       {
-        "detik": "00:41-00:50",
-        "dialog_narasi": "Telepon Rendy: 'Halo Rendy, Anda dipecat tidak hormat atas perintah langsung pemilik holding! Blacklist seluruh industri!'\nRendy: 'Pak Aris, ampun Pak! Saya khilaf!'",
-        "visual_aksi": "Ponsel Rendy berdering keras di loudspeaker. Rendy jatuh berlutut di lantai warteg, merapatkan kedua tangan memohon ampun dengan mata berkaca-kaca.",
-        "teks_layar": "LANGSUNG DIPECAT & DIBLACKLIST!"
-      },
-      {
-        "detik": "00:51-01:00",
-        "dialog_narasi": "Aris: 'Ibu warteg, seratus ribu ini buat sedekah ya. Makanan Ibu tetap yang terbaik.'",
-        "visual_aksi": "Aris mengambil uang 100 ribu di lantai, memberikannya ke kasir warteg sambil tersenyum ramah, lalu berjalan santai keluar menuju iring-iringan konvoi Alphard hitam berpelat dinas khusus.",
-        "teks_layar": "JANGAN PERNAH MERENDAHKAN ORANG LAIN!"
+        "detik": "00:50-01:00",
+        "dialog_narasi": "Doni bersujud minta ampun, sementara Mang Ujang tersenyum tenang.",
+        "visual_aksi": "Doni bersimpuh di kaki Mang Ujang. Mang Ujang hanya tersenyum tipis sambil menuang teh Poci.",
+        "teks_layar": "JANGAN REMEHKAN ORANG KECIL!"
       }
     ]
   },
   "visual_prompts": {
-    "character_consistency": "Consistent characters: Aris (a wealthy billionaire in disguise, wearing a faded casual t-shirt, calm demeanor, short dark hair), Rendy (an arrogant man in a trendy jacket, sleek hairstyle, holding BMW car keys, expressive panicked face), Maya (an elegant female secretary in a sharp business suit).",
+    "character_consistency": "Consistent characters: Doni, a proud arrogant young man in a luxury casual suit with slicked-back hair; Mang Ujang, an humble elderly street food vendor wearing a simple checkered shirt and apron.",
     "shots": [
       {
         "shot": 1,
-        "timecode": "00:00-00:07",
-        "prompt_en": "Vertical 9:16 cinematic close-up shot inside a local Indonesian warteg. A man in a faded t-shirt carefully stacking loose coins on the glass counter. An arrogant man in a stylish jacket slams his hand holding BMW keys on the wooden table, glaring with disgust. Dramatic lighting, gritty realistic textures.",
-        "camera_motion": "Slow push-in on the hands stacking coins, then quick tilt up to the angry face.",
-        "sound_fx": "Sound of coins clinking, loud table slam."
+        "timecode": "00:00-00:06",
+        "prompt_en": "Vertical 9:16 video, cinematic lighting. Arrogant young man Doni steps out of a modern luxury sports car with a smug face, walking towards a traditional Indonesian street food cart (angkringan) run by an elderly vendor named Mang Ujang. Photorealistic, 4k resolution.",
+        "camera_motion": "Tracking shot moving backward as Doni approaches the cart.",
+        "sound_fx": "Engine revving, car door closing, ambient city street noise."
       },
       {
         "shot": 2,
-        "timecode": "00:08-00:16",
-        "prompt_en": "Vertical 9:16 medium shot in a cramped warteg. An arrogant man throws a hundred thousand rupiah banknote directly into the face of a calm man wearing a faded shirt. Other customers gasp in shock in the blurry background. High tension, dramatic expression.",
-        "camera_motion": "Dynamic slow motion as the money flies toward the camera.",
-        "sound_fx": "Sharp whoosh sound and gasping crowd."
+        "timecode": "00:06-00:13",
+        "prompt_en": "Vertical 9:16 video, close-up shot. Doni glaring with contempt, aggressively swatting away a plate of chicken intestine skewers from the cart, yelling angrily at the humble elderly vendor Mang Ujang on a city sidewalk. Dramatic lighting, emotional tension.",
+        "camera_motion": "Handheld slight shake to emphasize conflict and aggression.",
+        "sound_fx": "Plate clattering, angry shouting, sharp musical hit."
       },
       {
         "shot": 3,
-        "timecode": "00:17-00:28",
-        "prompt_en": "Vertical 9:16 wide shot. Two burly bodyguards open the warteg door. An elegant female secretary in a sharp formal business suit walks in, immediately bowing 90 degrees respectfully toward the man in the faded shirt, handing him a digital tablet. Cinematic lighting, sharp focus.",
-        "camera_motion": "Panning down from the bodyguards to the bowing secretary.",
-        "sound_fx": "Door creaking open, footsteps, respectful bowing murmur."
+        "timecode": "00:13-00:20",
+        "prompt_en": "Vertical 9:16 video, medium shot. Doni looking extremely arrogant, pointing his finger at the elderly vendor and demanding him to move his street food cart away from the sidewalk. Cinematic depth of field.",
+        "camera_motion": "Slow push-in on Doni's face.",
+        "sound_fx": "Muffled street chatter, tense background music."
       },
       {
         "shot": 4,
-        "timecode": "00:29-00:40",
-        "prompt_en": "Vertical 9:16 medium close-up. The arrogant man's face turns completely pale, eyes wide in utter terror, his luxury car keys slipping and dropping to the floor. The man in the faded shirt calmly signs on the digital tablet with a subtle, confident smirk. Dramatic rim lighting.",
-        "camera_motion": "Rapid zoom in on the terrified face, then dropping down following the falling keys.",
-        "sound_fx": "Metallic clatter of keys hitting the ceramic floor."
+        "timecode": "00:20-00:35",
+        "prompt_en": "Vertical 9:16 video, close-up on smartphone screen showing 'Insufficient Balance' red warning text. Doni's face turns pale, panicked, sweating profusely, looking shocked at his phone screen while trying to pay with QRIS. Dramatic cold lighting.",
+        "camera_motion": "Fast zoom-in to the smartphone screen, then to Doni's panicked face.",
+        "sound_fx": "Transaction error beep, heartbeat sound effect."
       },
       {
         "shot": 5,
-        "timecode": "00:41-00:50",
-        "prompt_en": "Vertical 9:16 medium shot. The arrogant man drops heavily to his knees on the warteg floor, holding his ringing smartphone near his ear, begging with teary eyes and clasped hands. Desperate and pathetic expression.",
-        "camera_motion": "Slight handheld shake for emotional intensity, orbiting around the kneeling man.",
-        "sound_fx": "Loud smartphone ringing and desperate crying voice."
+        "timecode": "00:35-00:50",
+        "prompt_en": "Vertical 9:16 video, medium shot. Mang Ujang calmly holding an old-fashioned vintage mobile phone to his ear, making a phone call with a confident smile. In the background, Doni is frozen in shock with a wide-open mouth. Cinematic warm lighting.",
+        "camera_motion": "Slow pan from Doni's shocked face to Mang Ujang's calm expression.",
+        "sound_fx": "Phone dialing tone, mysterious upbeat background music."
       },
       {
         "shot": 6,
-        "timecode": "00:51-01:00",
-        "prompt_en": "Vertical 9:16 cinematic wide outdoor shot. The calm billionaire in the faded shirt hands a banknote to the smiling warteg owner, then walks out casually toward a luxurious convoy of black Alphard vans with special government license plates parked on the street.",
-        "camera_motion": "Tracking shot following the man walking outside into the bright daylight.",
-        "sound_fx": "Calm inspiring background music, car door closing."
+        "timecode": "00:50-01:00",
+        "prompt_en": "Vertical 9:16 video, wide cinematic shot. Doni desperately kneeling and begging for forgiveness on the pavement, clutching Mang Ujang's legs. Mang Ujang calmly smiles, pouring traditional tea from a ceramic teapot. Cinematic golden hour lighting.",
+        "camera_motion": "High angle slow crane down, focusing on the contrast between the begging man and the calm vendor.",
+        "sound_fx": "Teatime pouring sound, dramatic cinematic resolution chord."
       }
     ]
   },
   "distribusi": {
-    "teks_thumbnail": "DIHINA KARENA KAOS LUSUH?! PAS BUKA DOMPET SEMUA LANGSUNG SUJUD!",
-    "caption_postingan": "Jangan pernah nilai orang cuma dari penampilannya! Dikira gembel cuma gara-gara makan tempe orek dan pake baju robek, pas bos aslinya nunjukin siapa dia sebenarnya, langsung pada pucat kedinginan! 😱🔥 Tonton sampai habis buat lihat pembalasan paling memuaskan. Menurut kalian, pelayan sombong kayak gini enaknya langsung dipecat apa diapain?",
+    "teks_thumbnail": "DIHINA JADI BUDAK, TERNYATA DIA SULTAN ASLI!",
+    "caption_postingan": "Nggak nyangka banget! Dihina dan disiksa tiap hari, ternyata cowok ini adalah pemilik tunggal kerajaan bisnis kopi terbesar! 😱 Emang gak boleh ngerendahin orang lain. Tonton kisah lengkapnya di drama 'Sultan Kopi Joss' sekarang juga! ☕🔥 #SultanKopiJoss #DramaIndonesia #Puas",
     "hashtags": [
-      "#dramapendek",
-      "#dramatiktok",
-      "#sultantempeorek",
-      "#bosmenyamar",
-      "#undercoverboss",
-      "#dramaindonesia",
-      "#alurcerita",
-      "#drama",
-      "#viral",
-      "#fyp"
+      "SultanKopiJoss",
+      "DramaIndonesia",
+      "ShortsDrama",
+      "TrendingDrama",
+      "DrakorLokal",
+      "KarmaItuAda",
+      "FullEpisode",
+      "NontonDrama",
+      "RekomendasiFilm",
+      "FypIndonesia"
     ]
   }
 }
